@@ -1704,10 +1704,16 @@
     ]
   },
   {
-    "source": "deep-learning",
-    "target": "neural-networks",
+    "source": "neural-networks",
+    "target": "deep-learning",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Deep learning",
+        "url": "https://en.wikipedia.org/w/index.php?title=Deep_learning&oldid=1392845319"
+      }
+    ]
   },
   {
     "source": "backpropagation",
@@ -3396,10 +3402,16 @@
     ]
   },
   {
-    "source": "circuit-breaker",
-    "target": "fuse",
+    "source": "fuse",
+    "target": "circuit-breaker",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Fuse (electrical)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Fuse_(electrical)&oldid=1383078704"
+      }
+    ]
   },
   {
     "source": "electricity",
@@ -4446,10 +4458,16 @@
     ]
   },
   {
-    "source": "recombinant-dna",
-    "target": "restriction-enzyme",
+    "source": "restriction-enzyme",
+    "target": "recombinant-dna",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Restriction enzyme",
+        "url": "https://en.wikipedia.org/w/index.php?title=Restriction_enzyme&oldid=1392931588#History"
+      }
+    ]
   },
   {
     "source": "dna-sequencing",
@@ -4860,10 +4878,16 @@
     "weight": 8
   },
   {
-    "source": "pasteurization",
-    "target": "canning",
+    "source": "canning",
+    "target": "pasteurization",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Canning",
+        "url": "https://en.wikipedia.org/w/index.php?title=Canning&oldid=1391729518#French_experiments"
+      }
+    ]
   },
   {
     "source": "refrigeration",
