@@ -92,9 +92,9 @@ export const exportToSVG = (nodes, edges, clusters, filename = 'neuro-chain.svg'
 };
 
 /**
- * Shareable link that restores a selected node, a path, the timeline year and the zoom
+ * Shareable link that restores a selected node, a path, the timeline year, the zoom and the 3D view
  */
-export const generateShareLink = ({ nodeId, from, to, year, zoom }) => {
+export const generateShareLink = ({ nodeId, from, to, year, zoom, view3d }) => {
   const params = new URLSearchParams();
   if (from && to) {
     params.set('from', from);
@@ -104,6 +104,7 @@ export const generateShareLink = ({ nodeId, from, to, year, zoom }) => {
   }
   if (year !== null && year !== undefined) params.set('year', year);
   if (zoom) params.set('z', zoom.toFixed(2));
+  if (view3d) params.set('view', '3d');
 
   return `${window.location.origin}${window.location.pathname}?${params}`;
 };
@@ -126,5 +127,6 @@ export const parseShareLink = (search, nodes) => {
     to: id('to'),
     year: numberOrNull(params.get('year')),
     zoom: zoom === null ? null : Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, zoom)),
+    view3d: params.get('view') === '3d',
   };
 };

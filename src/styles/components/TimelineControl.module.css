@@ -103,6 +103,6 @@
   .container {
     width: 90%;
     padding: 0.6rem 1rem;
-    bottom: 7rem; /* above the control buttons */
+    bottom: 10.5rem; /* above the control buttons */
   }
 }

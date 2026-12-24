@@ -48,6 +48,7 @@ const HelpModal = React.memo(() => {
               <li><span className={styles.key}>Scroll</span> Zoom In/Out</li>
               <li><span className={styles.key}>Click Node</span> Focus & Details</li>
               <li><span className={styles.key}>Arrow Keys</span> Pan View</li>
+              <li><span className={styles.key}>3D button</span> Then drag or use arrows to turn, Shift + drag to move</li>
             </ul>
           </section>
           

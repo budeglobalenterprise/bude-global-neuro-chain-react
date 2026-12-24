@@ -15,6 +15,8 @@ const Controls = React.memo(({
   onToggleTimeline,
   pathOpen,
   onTogglePath,
+  view3d,
+  onToggle3D,
   canvasRef
 }) => {
   const [showExportMenu, setShowExportMenu] = useState(false);
@@ -99,6 +101,16 @@ const Controls = React.memo(({
         aria-label="Find a path between two innovations"
       >
         <span className={styles.icon}>🧭</span>
+      </button>
+
+      <button
+        className={`${styles.controlBtn} ${view3d ? styles.active : ''}`}
+        onClick={onToggle3D}
+        aria-pressed={view3d}
+        title="3D view"
+        aria-label="3D view"
+      >
+        <strong>3D</strong>
       </button>
 
       <div className={styles.separator} />

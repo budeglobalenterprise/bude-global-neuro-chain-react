@@ -1,6 +1,7 @@
 import './styles/global.css';
 import { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import CanvasNetwork from './components/CanvasNetwork';
+import Network3D from './components/Network3D';
 import TitleBlock from './components/TitleBlock';
 import Legend from './components/Legend';
 import Panel from './components/Panel';
@@ -48,6 +49,8 @@ function App() {
   });
   const [shared] = useState(() => parseShareLink(window.location.search, nodesData));
 
+  const [view3d, setView3d] = useState(shared.view3d);
+  const Network = view3d ? Network3D : CanvasNetwork;
   const [hoveredNode, setHoveredNode] = useState(null);
   const [selectedId, setSelectedId] = useState(shared.nodeId);
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
@@ -201,7 +204,8 @@ function App() {
       nodeId: selectedId,
       ...(path ? route : {}),
       year,
-      zoom: view.zoom
+      zoom: view.zoom,
+      view3d
     });
     window.history.replaceState(null, '', link); // still copyable from the address bar if the clipboard is blocked
     await navigator.clipboard.writeText(link);
@@ -234,7 +238,7 @@ function App() {
 
   return (
     <>
-      <CanvasNetwork
+      <Network
         data={data}
         hoveredNode={hoveredNode}
         setHoveredNode={setHoveredNode}
@@ -311,6 +315,11 @@ function App() {
         timelineOpen={year !== null}
         onToggleTimeline={() => setYear(year === null ? years[years.length - 1] : null)}
         pathOpen={route !== null}
+        view3d={view3d}
+        onToggle3D={() => {
+          setHoveredNode(null);
+          setView3d(!view3d);
+        }}
         onTogglePath={() => setRoute(route ? null : { from: selectedId, to: null })}
         canvasRef={canvasRef}
       />
@@ -341,16 +350,18 @@ function App() {
         defaultCollapsed={isMobile}
       />
       
-      <Minimap
-        isLight={isLight}
-        nodes={view.nodes}
-        clusters={data.clusters}
-        camera={view}
-        zoom={view.zoom}
-        onNavigate={(x, y) => setFocus({ x, y })}
-        hoveredNode={hoveredNode}
-        selectedNode={selectedNode}
-      />
+      {!view3d && (
+        <Minimap
+          isLight={isLight}
+          nodes={view.nodes}
+          clusters={data.clusters}
+          camera={view}
+          zoom={view.zoom}
+          onNavigate={(x, y) => setFocus({ x, y })}
+          hoveredNode={hoveredNode}
+          selectedNode={selectedNode}
+        />
+      )}
       
       <HelpModal />
 

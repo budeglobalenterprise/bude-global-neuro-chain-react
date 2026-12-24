@@ -8,10 +8,10 @@ const nodes = [
 const searchOf = (link) => new URL(link).search;
 
 describe('share links', () => {
-  it('round-trips a selected node, year and zoom', () => {
-    const link = generateShareLink({ nodeId: 'fire', year: -3000, zoom: 1.5 });
+  it('round-trips a selected node, year, zoom and the 3D view', () => {
+    const link = generateShareLink({ nodeId: 'fire', year: -3000, zoom: 1.5, view3d: true });
     expect(parseShareLink(searchOf(link), nodes)).toEqual({
-      nodeId: 'fire', from: null, to: null, year: -3000, zoom: 1.5,
+      nodeId: 'fire', from: null, to: null, year: -3000, zoom: 1.5, view3d: true,
     });
   });
 
@@ -22,7 +22,7 @@ describe('share links', () => {
 
   it('ignores unknown ids and bad numbers, and clamps zoom', () => {
     expect(parseShareLink('?node=nope&year=abc&z=999', nodes)).toMatchObject({ nodeId: null, year: null, zoom: 4 });
-    expect(parseShareLink('', nodes)).toEqual({ nodeId: null, from: null, to: null, year: null, zoom: null });
+    expect(parseShareLink('', nodes)).toEqual({ nodeId: null, from: null, to: null, year: null, zoom: null, view3d: false });
   });
 });
 

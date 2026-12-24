@@ -89,9 +89,11 @@
 
 @media (max-width: 768px) {
   .controls {
+    left: 1rem;
     right: 1rem;
-    bottom: 3.5rem; /* Clear footer */
-    gap: 0.5rem;
+    bottom: 7rem; /* above the collapsed statistics panel */
+    gap: 0.25rem;
+    justify-content: flex-end;
   }
   
   .controlBtn {

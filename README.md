@@ -122,7 +122,8 @@ This project makes those relationships visible. It's for anyone curious about ho
 - **Path finder**: Pick two innovations and see the chain that links them, such as Fire → Cooking → Agriculture → Selective Breeding → Genetics → CRISPR
 - **Dependency tracing**: Select an innovation to see what it was built on and what it led to
 - **Timeline**: Play history from the first stone tools to today
-- **Share links**: Copy a link that restores the innovation or path, year and zoom
+- **3D view**: Turn the network around in perspective, with each cluster as its own cloud. Open it directly with `?view=3d`
+- **Share links**: Copy a link that restores the innovation or path, year, zoom and 3D view
 - **Search**: Find an innovation and move the camera to it
 - **Light, dark and system appearance**: Follows your device by default; change it under View Settings
 - **13 map styles** with force-directed, grid and radial layouts
@@ -228,6 +229,7 @@ bude-global-neuro-chain-react/
 - **⏸/▶ button** — pause/resume animation
 - **⏳ button** — open the timeline
 - **🧭 button** — find a path between two innovations
+- **3D button** — switch to the 3D view: drag or use the arrow keys to turn, Shift + drag (or two fingers) to move, scroll or pinch to zoom
 - **↓ button** — export PNG, SVG or JSON, or copy a share link
 - **Keyboard** — Ctrl+K search, Space pause, R reset, arrows pan, Esc close, ? help
 - **Gesture Status** — click the status badge to open the "How it Works" guide
