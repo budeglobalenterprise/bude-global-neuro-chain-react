@@ -50,9 +50,6 @@
     "size": 14,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -70,9 +67,6 @@
     "size": 14,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -91,9 +85,6 @@
     "year": -29000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -112,9 +103,6 @@
     "year": -5000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -132,9 +120,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -153,9 +138,6 @@
     "year": -3500,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -173,9 +155,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -194,9 +173,6 @@
     "year": -3300000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -214,9 +190,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -234,9 +207,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -254,9 +224,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -275,9 +242,6 @@
     "year": 1300,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Medieval Artisans"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -295,9 +259,6 @@
     "size": 15,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -316,9 +277,6 @@
     "year": 1751,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -337,9 +295,6 @@
     "year": 1961,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -358,9 +313,6 @@
     "year": 1983,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Tools",
       "Printing",
@@ -380,9 +332,6 @@
     "year": -3500,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -400,9 +349,6 @@
     "size": 14,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -420,9 +366,6 @@
     "size": 13,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -440,9 +383,6 @@
     "size": 14,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -461,9 +401,6 @@
     "year": 1300,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Medieval Artisans"
-    ],
     "technologies": [
       "Tools",
       "Clock",
@@ -483,9 +420,6 @@
     "year": 1712,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Energy",
       "Engine",
@@ -528,9 +462,6 @@
     "year": 1882,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Grid",
@@ -550,9 +481,6 @@
     "year": 1876,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Engine",
@@ -572,9 +500,6 @@
     "year": 1954,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -593,9 +518,6 @@
     "year": 1954,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -613,9 +535,6 @@
     "size": 14,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -634,9 +553,6 @@
     "year": 1800,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -654,9 +570,6 @@
     "size": 13,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -675,9 +588,6 @@
     "year": 1821,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Energy",
       "Motor",
@@ -697,9 +607,6 @@
     "year": -10000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -717,9 +624,6 @@
     "size": 13,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Breeding",
@@ -739,9 +643,6 @@
     "year": -7000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -759,9 +660,6 @@
     "size": 17,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -780,9 +678,6 @@
     "year": 1865,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -801,9 +696,6 @@
     "year": 2012,
     "status": "Emerging",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -822,9 +714,6 @@
     "year": 2010,
     "status": "Emerging",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Biology",
@@ -844,9 +733,6 @@
     "year": 2016,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Interfaces",
@@ -932,9 +818,6 @@
     "year": -6000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -998,9 +881,6 @@
     "year": -100000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -1019,9 +899,6 @@
     "year": -3400,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -1040,9 +917,6 @@
     "year": 1440,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Info",
       "Press",
@@ -1062,9 +936,6 @@
     "year": 1837,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -1152,9 +1023,6 @@
     "year": 1959,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Learning",
@@ -1174,9 +1042,6 @@
     "year": 2008,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -1194,9 +1059,6 @@
     "size": 13,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -1258,9 +1120,6 @@
     "year": 1927,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -1279,9 +1138,6 @@
     "year": 2007,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -1324,9 +1180,6 @@
     "year": 2017,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Language",
@@ -1370,9 +1223,6 @@
     "year": 1991,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Wide",
@@ -1392,9 +1242,6 @@
     "year": -3300,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -1413,9 +1260,6 @@
     "year": -1200,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -1434,9 +1278,6 @@
     "year": 1856,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -1455,9 +1296,6 @@
     "year": -300,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -1476,9 +1314,6 @@
     "year": 1907,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -1497,9 +1332,6 @@
     "year": 1947,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -1518,9 +1350,6 @@
     "year": 2004,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -1538,9 +1367,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -1559,9 +1385,6 @@
     "year": 1844,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -1579,9 +1402,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -1600,9 +1420,6 @@
     "year": 1970,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Materials",
       "Optics",
@@ -1622,9 +1439,6 @@
     "year": 1991,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Materials",
       "Nanotubes",
@@ -1643,9 +1457,6 @@
     "size": 13,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Social",
       "Keeping",
@@ -1663,9 +1474,6 @@
     "year": -600,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -1683,9 +1491,6 @@
     "size": 14,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -1704,9 +1509,6 @@
     "year": 1600,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -1725,9 +1527,6 @@
     "year": -500,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -1745,9 +1544,6 @@
     "size": 13,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Social",
       "Systems",
@@ -1767,9 +1563,6 @@
     "year": 1088,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Medieval Artisans"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -1788,9 +1581,6 @@
     "year": -4241,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -1809,9 +1599,6 @@
     "year": 1472,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -1829,9 +1616,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -1850,9 +1634,6 @@
     "year": 1608,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -1871,9 +1652,6 @@
     "year": 1590,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -1914,9 +1692,6 @@
     "year": 1957,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -1935,9 +1710,6 @@
     "year": 1978,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -1956,9 +1728,6 @@
     "year": 1971,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Stations",
@@ -1978,9 +1747,6 @@
     "year": 1040,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Medieval Artisans"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -1998,9 +1764,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -2018,9 +1781,6 @@
     "size": 13,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -2039,9 +1799,6 @@
     "year": 1935,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -2106,9 +1863,6 @@
     "year": 2014,
     "status": "Emerging",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Chips",
@@ -2127,9 +1881,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -2147,9 +1898,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -2167,9 +1915,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -2188,9 +1933,6 @@
     "year": 2020,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Models",
@@ -2210,9 +1952,6 @@
     "year": 1992,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Agi",
       "Learning",
@@ -2232,9 +1971,6 @@
     "year": 2021,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "AI",
@@ -2254,9 +1990,6 @@
     "year": 2016,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Reality",
@@ -2275,9 +2008,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -2295,9 +2025,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Code",
@@ -2316,9 +2043,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Cards",
@@ -2337,9 +2061,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -2357,9 +2078,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -2377,9 +2095,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -2397,9 +2112,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Engine",
@@ -2418,9 +2130,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Media",
@@ -2439,9 +2148,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -2459,9 +2165,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -2479,9 +2182,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -2499,9 +2199,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Data",
@@ -2512,27 +2209,6 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Big_data"
   },
   {
-    "id": "virtual-reality",
-    "label": "Virtual Reality",
-    "cluster": "info",
-    "x": 502,
-    "y": 126,
-    "size": 9,
-    "status": "Unknown",
-    "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
-    "technologies": [
-      "Info",
-      "Reality",
-      "Digital",
-      "Communication"
-    ],
-    "description": "Virtual reality (VR) is a simulated experience that employs 3D head-mounted displays and pose tracking to give the user an immersive feel of a virtual world. Applications of virtual reality include entertainment, education, research and business.",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Virtual_reality"
-  },
-  {
     "id": "augmented-reality",
     "label": "Augmented Reality",
     "cluster": "info",
@@ -2541,9 +2217,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Reality",
@@ -2562,9 +2235,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Contracts",
@@ -2583,9 +2253,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -2603,9 +2270,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -2624,9 +2288,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -2645,9 +2306,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -2668,9 +2326,6 @@
     "description": "The Internet of things (IoT) describes physical objects that are embedded with sensors, processing ability, software, and other technologies that connect and exchange data with other devices and systems over the Internet or other communication networks. The IoT encompasses electronics, communication, and computer science engineering. \"Internet of things\" has been considered a misnomer because devices do not need to be connected to the public Internet; they only need to be connected to a network and be individually addressable.",
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -2710,9 +2365,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -2730,9 +2382,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -2750,9 +2399,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -2770,9 +2416,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -2790,9 +2433,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Networks",
@@ -2811,9 +2451,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -2831,9 +2468,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -2852,9 +2486,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -2872,9 +2503,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -2893,9 +2521,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Mechanism",
@@ -2914,9 +2539,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -2934,9 +2556,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -2954,9 +2573,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Systems",
@@ -2975,9 +2591,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Vision",
@@ -2996,9 +2609,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -3016,9 +2626,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Recognition",
@@ -3037,9 +2644,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "AI",
@@ -3058,9 +2662,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -3078,9 +2679,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "AI",
@@ -3099,9 +2697,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Learning",
@@ -3120,9 +2715,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "AI",
@@ -3139,9 +2731,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -3159,9 +2748,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -3180,9 +2766,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -3200,9 +2783,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Scan",
@@ -3221,9 +2801,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -3241,9 +2818,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -3261,9 +2835,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -3281,9 +2852,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -3301,9 +2869,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Transplant",
@@ -3322,9 +2887,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Cells",
@@ -3343,9 +2905,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -3363,9 +2922,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Therapy",
@@ -3384,9 +2940,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -3404,9 +2957,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -3424,9 +2974,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -3444,9 +2991,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -3464,9 +3008,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Interface",
@@ -3485,9 +3026,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -3505,9 +3043,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -3525,9 +3060,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -3545,9 +3077,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -3565,9 +3094,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -3585,9 +3111,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Energy",
       "Fuel",
@@ -3606,9 +3129,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Energy",
       "State",
@@ -3627,9 +3147,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -3647,9 +3164,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -3667,9 +3181,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Energy",
       "Grid",
@@ -3688,9 +3199,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Energy",
       "Capture",
@@ -3709,9 +3217,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Suit",
@@ -3730,9 +3235,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Lander",
@@ -3751,9 +3253,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Rover",
@@ -3772,9 +3271,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -3792,9 +3288,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -3813,9 +3306,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Webb",
@@ -3834,9 +3324,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Shuttle",
@@ -3856,9 +3343,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Rockets",
@@ -3875,9 +3359,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -3895,9 +3376,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Tourism",
@@ -3916,9 +3394,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Mining",
@@ -3937,16 +3412,14 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
       "Manufacturing"
     ],
     "description": "A sextant is a doubly reflecting navigation instrument that measures the angular distance between two visible objects. The primary use of a sextant is to measure the angle between an astronomical object and the horizon for the purposes of celestial navigation.",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Sextant"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Sextant",
+    "year": 1731
   },
   {
     "id": "gyroscope",
@@ -3957,9 +3430,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -3977,9 +3447,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -3998,9 +3465,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -4018,9 +3482,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -4038,9 +3499,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -4058,9 +3516,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Tools",
       "Vehicles",
@@ -4079,9 +3534,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -4099,16 +3551,14 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
       "Physics"
     ],
     "description": "Paper is a thin sheet of matted cellulose fibers. Largely derived from lignocellulose, paper is created from a pulp dissolved into a slurry that is drained and dried into sheets. Different types of paper are defined by constituent fiber, paper pulp, sizing, coating, paper size, paper density and ...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Paper"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Paper",
+    "year": 105
   },
   {
     "id": "silk",
@@ -4119,16 +3569,14 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
       "Physics"
     ],
     "description": "Silk is a natural protein fiber, some forms of which can be woven into textiles. The protein fiber of silk is composed mainly of fibroin. It is most commonly produced by certain insect larvae to form cocoons. The best-known silk is obtained from the cocoons of the larvae of the mulberry silkworm ...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Silk"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Silk",
+    "year": -3000
   },
   {
     "id": "gunpowder",
@@ -4139,9 +3587,6 @@
     "size": 9,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -4159,16 +3604,14 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
       "Physics"
     ],
     "description": "Aluminium or aluminum is a chemical element; it has symbol Al and atomic number 13. It has a density lower than other common metals, about one-third that of steel. Aluminium has a great affinity toward oxygen, forming a protective layer of oxide on the surface when exposed to air. It visually res...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Aluminium"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Aluminium",
+    "year": 1825
   },
   {
     "id": "titanium",
@@ -4179,16 +3622,14 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
       "Physics"
     ],
     "description": "Titanium is a chemical element; it has symbol Ti and atomic number 22. Found in nature only as an oxide, it can be reduced to produce a lustrous transition metal with a silver color, low density, and high strength that is resistant to corrosion in sea water, aqua regia, and chlorine.",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Titanium"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Titanium",
+    "year": 1791
   },
   {
     "id": "silicon",
@@ -4199,9 +3640,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -4219,9 +3657,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Materials",
       "Fiber",
@@ -4229,7 +3664,8 @@
       "Physics"
     ],
     "description": "Carbon fiber-reinforced polymers, carbon-fibre-reinforced polymers, carbon-fiber-reinforced plastics, carbon-fiber reinforced-thermoplastic, also known as carbon fiber, carbon composite, or just carbon, are extremely strong and light fiber-reinforced plastics that contain carbon fibers. CFRPs can...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Carbon-fiber_reinforced_polymer"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Carbon-fiber_reinforced_polymer",
+    "year": 1958
   },
   {
     "id": "aerogel",
@@ -4240,16 +3676,14 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
       "Physics"
     ],
     "description": "Aerogels are a class of synthetic porous ultralight material derived from a gel, in which the liquid component for the gel has been replaced with a gas, without significant collapse of the gel structure. The result is a solid with extremely low density and extremely low thermal conductivity. Aero...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Aerogel"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Aerogel",
+    "year": 1931
   },
   {
     "id": "bioplastics",
@@ -4260,9 +3694,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -4280,9 +3711,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Social",
       "Routes",
@@ -4290,7 +3718,8 @@
       "Organization"
     ],
     "description": "A trade route is a logistical network identified as a series of pathways and stoppages used for the commercial transport of cargo. The term can also be used to refer to trade over land or water. Allowing goods to reach distant markets, a single trade route contains long-distance arteries, which m...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Trade_route"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Trade_route",
+    "year": -3000
   },
   {
     "id": "currency",
@@ -4301,9 +3730,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -4321,9 +3747,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Social",
       "Market",
@@ -4331,7 +3754,8 @@
       "Organization"
     ],
     "description": "A stock market, equity market, or share market is the aggregation of buyers and sellers of stocks, which represent ownership claims on businesses; these may include securities listed on a public stock exchange as well as stock that is only traded privately, such as shares of private companies tha...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Stock_market"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Stock_market",
+    "year": 1602
   },
   {
     "id": "human-rights",
@@ -4342,9 +3766,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Social",
       "Rights",
@@ -4363,9 +3784,6 @@
     "size": 10,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -4383,9 +3801,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Social",
       "Security",
@@ -4404,9 +3819,6 @@
     "size": 12,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Social",
       "Healthcare",
@@ -4425,9 +3837,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -4445,9 +3854,6 @@
     "size": 8,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -4465,9 +3871,6 @@
     "size": 11,
     "status": "Unknown",
     "maturity": 50,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -4486,9 +3889,6 @@
     "year": -70000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -4507,9 +3907,6 @@
     "year": -10000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Fire",
       "Lamp",
@@ -4529,9 +3926,6 @@
     "year": -3000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -4550,9 +3944,6 @@
     "year": -500,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -4571,9 +3962,6 @@
     "year": -280,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -4592,9 +3980,6 @@
     "year": -800,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -4613,9 +3998,6 @@
     "year": -1500,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -4634,9 +4016,6 @@
     "year": 1340,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Medieval Artisans"
-    ],
     "technologies": [
       "Fire",
       "Furnace",
@@ -4656,9 +4035,6 @@
     "year": 1540,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Fire",
       "Furnace",
@@ -4678,9 +4054,6 @@
     "year": -6000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -4699,9 +4072,6 @@
     "year": -1200,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -4720,9 +4090,6 @@
     "year": -700,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -4741,9 +4108,6 @@
     "year": 900,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Medieval Artisans"
-    ],
     "technologies": [
       "Fire",
       "Hardening",
@@ -4763,9 +4127,6 @@
     "year": 1589,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -4784,9 +4145,6 @@
     "year": 1792,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Fire",
       "Lighting",
@@ -4806,9 +4164,6 @@
     "year": 1826,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -4827,9 +4182,6 @@
     "year": 1823,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -4848,9 +4200,6 @@
     "year": 1879,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Fire",
       "Bulb",
@@ -4870,9 +4219,6 @@
     "year": 1926,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Fire",
       "Lamp",
@@ -4892,9 +4238,6 @@
     "year": 1962,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -4913,9 +4256,6 @@
     "year": 1987,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -4934,9 +4274,6 @@
     "year": 1900,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Fire",
       "Furnace",
@@ -4956,9 +4293,6 @@
     "year": 1916,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Fire",
       "Heating",
@@ -4978,9 +4312,6 @@
     "year": -800,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Fire",
       "Treatment",
@@ -5000,9 +4331,6 @@
     "year": -1500,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -5021,9 +4349,6 @@
     "year": -10000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -5042,9 +4367,6 @@
     "year": -3000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -5063,9 +4385,6 @@
     "year": 1728,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -5084,9 +4403,6 @@
     "year": -29000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -5105,9 +4421,6 @@
     "year": 1945,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Fire",
       "Oven",
@@ -5127,9 +4440,6 @@
     "year": 1950,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Fire",
       "Torch",
@@ -5138,27 +4448,6 @@
     ],
     "description": "A plasma torch is a device for generating a directed flow of plasma.",
     "wikiUrl": "https://en.wikipedia.org/wiki/Plasma_torch"
-  },
-  {
-    "id": "laser-1",
-    "label": "Laser",
-    "cluster": "fire",
-    "x": -15,
-    "y": 140,
-    "size": 15,
-    "year": 1960,
-    "status": "Mature",
-    "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
-    "technologies": [
-      "Fire",
-      "Thermal",
-      "Chemical"
-    ],
-    "description": "A laser is a device that emits light through a process of optical amplification based on the stimulated emission of electromagnetic radiation. The word laser originated as an acronym for light amplification by stimulated emission of radiation. The first laser was built in 1960 by Theodore Maiman ...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Laser"
   },
   {
     "id": "laser-cutting",
@@ -5170,9 +4459,6 @@
     "year": 1967,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Fire",
       "Cutting",
@@ -5192,9 +4478,6 @@
     "year": -1500,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -5213,9 +4496,6 @@
     "year": 1881,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Fire",
       "Welding",
@@ -5235,9 +4515,6 @@
     "year": 1903,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Fire",
       "Welding",
@@ -5255,9 +4532,6 @@
     "year": -3000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -5276,9 +4550,6 @@
     "year": -3000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -5297,9 +4568,6 @@
     "year": -5000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -5318,9 +4586,6 @@
     "year": 1897,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Fire",
       "Thermal",
@@ -5339,9 +4604,6 @@
     "year": 600,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Medieval Artisans"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -5360,9 +4622,6 @@
     "year": -100,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Energy",
       "Wheel",
@@ -5382,9 +4641,6 @@
     "year": 787,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Medieval Artisans"
-    ],
     "technologies": [
       "Energy",
       "Mill",
@@ -5404,9 +4660,6 @@
     "year": -4000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -5425,9 +4678,6 @@
     "year": -100000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -5446,9 +4696,6 @@
     "year": 1832,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -5467,9 +4714,6 @@
     "year": 1891,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -5488,9 +4732,6 @@
     "year": 1886,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -5509,9 +4750,6 @@
     "year": 1831,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -5530,9 +4768,6 @@
     "year": 1884,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -5551,9 +4786,6 @@
     "year": 1884,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Turbine",
@@ -5573,9 +4805,6 @@
     "year": 1903,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Turbine",
@@ -5595,9 +4824,6 @@
     "year": 1827,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Energy",
       "Turbine",
@@ -5617,9 +4843,6 @@
     "year": 1887,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Turbine",
@@ -5639,9 +4862,6 @@
     "year": 1910,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -5660,9 +4880,6 @@
     "year": -400000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -5681,9 +4898,6 @@
     "year": 1859,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -5702,9 +4916,6 @@
     "year": 1826,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Energy",
       "Fuel",
@@ -5724,9 +4935,6 @@
     "year": 1893,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -5745,9 +4953,6 @@
     "year": 1970,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Economy",
@@ -5767,9 +4972,6 @@
     "year": 1838,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Energy",
       "Cell",
@@ -5789,9 +4991,6 @@
     "year": 1991,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Battery",
@@ -5811,9 +5010,6 @@
     "year": 1859,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Battery",
@@ -5833,9 +5029,6 @@
     "year": 1899,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Battery",
@@ -5855,9 +5048,6 @@
     "year": 1954,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Battery",
@@ -5877,9 +5067,6 @@
     "year": 1964,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Storage",
@@ -5899,9 +5086,6 @@
     "year": 1957,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -5920,9 +5104,6 @@
     "year": 1880,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Storage",
@@ -5942,9 +5123,6 @@
     "year": 1890,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Hydro",
@@ -5964,9 +5142,6 @@
     "year": 1978,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Air",
@@ -5986,9 +5161,6 @@
     "year": 1954,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Cell",
@@ -6008,9 +5180,6 @@
     "year": 1767,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Energy",
       "Thermal",
@@ -6030,9 +5199,6 @@
     "year": 1973,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Solar",
@@ -6052,9 +5218,6 @@
     "year": 1942,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Reactor",
@@ -6074,9 +5237,6 @@
     "year": 1951,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Reactor",
@@ -6096,9 +5256,6 @@
     "year": 1938,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Fission",
@@ -6118,9 +5275,6 @@
     "year": 1952,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Fusion",
@@ -6140,9 +5294,6 @@
     "year": 1956,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -6161,9 +5312,6 @@
     "year": 1951,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -6182,9 +5330,6 @@
     "year": 1972,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Confinement",
@@ -6204,9 +5349,6 @@
     "year": 1882,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Plant",
@@ -6226,9 +5368,6 @@
     "year": 1894,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -6247,9 +5386,6 @@
     "year": 1925,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -6268,9 +5404,6 @@
     "year": 1904,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -6289,9 +5422,6 @@
     "year": 1896,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Regulator",
@@ -6311,9 +5441,6 @@
     "year": 1879,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Breaker",
@@ -6333,9 +5460,6 @@
     "year": 1820,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -6354,9 +5478,6 @@
     "year": 1745,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -6375,9 +5496,6 @@
     "year": 1831,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Energy",
       "Power",
@@ -6396,9 +5514,6 @@
     "year": 1884,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Car",
@@ -6418,9 +5533,6 @@
     "year": 1997,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Vehicle",
@@ -6440,9 +5552,6 @@
     "year": 1904,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Plant",
@@ -6462,9 +5571,6 @@
     "year": 1852,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Pump",
@@ -6484,9 +5590,6 @@
     "year": 1821,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Energy",
       "Generator",
@@ -6506,9 +5609,6 @@
     "year": 1880,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Energy",
       "Generator",
@@ -6526,9 +5626,6 @@
     "year": 1959,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Generator",
@@ -6548,9 +5645,6 @@
     "year": 2008,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Energy",
       "Charging",
@@ -6570,9 +5664,6 @@
     "year": 2010,
     "status": "Emerging",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Energy",
       "Charging",
@@ -6592,9 +5683,6 @@
     "year": 1999,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Harvesting",
@@ -6614,9 +5702,6 @@
     "year": 1967,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Energy",
       "Braking",
@@ -6636,9 +5721,6 @@
     "year": -5000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -6657,9 +5739,6 @@
     "year": -35000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -6678,9 +5757,6 @@
     "year": -1200,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -6699,9 +5775,6 @@
     "year": -1500,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -6720,9 +5793,6 @@
     "year": 1226,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Medieval Artisans"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -6741,9 +5811,6 @@
     "year": -1500,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -6761,9 +5828,6 @@
     "year": -1500,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -6782,9 +5846,6 @@
     "year": -3000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -6803,9 +5864,6 @@
     "year": -2000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -6824,9 +5882,6 @@
     "year": -1500,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Hammer",
@@ -6844,9 +5899,6 @@
     "year": -200,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Tools",
       "Hammer",
@@ -6866,9 +5918,6 @@
     "year": 1839,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Tools",
       "Hammer",
@@ -6888,9 +5937,6 @@
     "year": 1818,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Tools",
       "Machine",
@@ -6910,9 +5956,6 @@
     "year": 1775,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Tools",
       "Press",
@@ -6932,9 +5975,6 @@
     "year": -8000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -6953,9 +5993,6 @@
     "year": 1836,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -6974,9 +6011,6 @@
     "year": 1817,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -6995,9 +6029,6 @@
     "year": 1568,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Tools",
       "Cutting",
@@ -7015,9 +6046,6 @@
     "year": 1845,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Tools",
       "Lathe",
@@ -7037,9 +6065,6 @@
     "year": 1952,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Tools",
       "Machine",
@@ -7057,9 +6082,6 @@
     "year": 1958,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Tools",
       "Mill",
@@ -7078,9 +6100,6 @@
     "year": 1958,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Tools",
       "Lathe",
@@ -7098,9 +6117,6 @@
     "year": 1943,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7119,9 +6135,6 @@
     "year": 1933,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Tools",
       "Cutter",
@@ -7141,9 +6154,6 @@
     "year": 1954,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Tools",
       "Cutter",
@@ -7163,9 +6173,6 @@
     "year": 1808,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Tools",
       "Saw",
@@ -7185,9 +6192,6 @@
     "year": 1777,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Tools",
       "Saw",
@@ -7206,9 +6210,6 @@
     "year": 1830,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7227,9 +6228,6 @@
     "year": 1946,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7240,7 +6238,7 @@
   },
   {
     "id": "router",
-    "label": "Router",
+    "label": "Router (Woodworking)",
     "cluster": "tools",
     "x": -473,
     "y": -45,
@@ -7248,9 +6246,6 @@
     "year": 1915,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7269,9 +6264,6 @@
     "year": 1926,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7290,9 +6282,6 @@
     "year": 1950,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Tools",
       "Gun",
@@ -7311,9 +6300,6 @@
     "year": 1871,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Tools",
       "Tool",
@@ -7332,9 +6318,6 @@
     "year": 1795,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Tools",
       "Press",
@@ -7353,9 +6336,6 @@
     "year": -200,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Tools",
       "Press",
@@ -7375,9 +6355,6 @@
     "year": -600,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7396,9 +6373,6 @@
     "year": 1772,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7417,9 +6391,6 @@
     "year": 1631,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Tools",
       "Scale",
@@ -7439,9 +6410,6 @@
     "year": 1661,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Tools",
       "Level",
@@ -7461,9 +6429,6 @@
     "year": -2000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7482,9 +6447,6 @@
     "year": 1801,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7501,9 +6463,6 @@
     "year": -3000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "(Tool)",
@@ -7521,9 +6480,6 @@
     "year": -2000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7541,9 +6497,6 @@
     "year": 1475,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7562,9 +6515,6 @@
     "year": 1835,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7581,9 +6531,6 @@
     "year": -2000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7602,9 +6549,6 @@
     "year": -200,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7623,9 +6567,6 @@
     "year": -3400,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7643,9 +6584,6 @@
     "year": -3000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7662,9 +6600,6 @@
     "year": 1430,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7683,9 +6618,6 @@
     "year": 1794,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Tools",
       "Bearing",
@@ -7703,9 +6635,6 @@
     "year": 1869,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Tools",
       "Bearing",
@@ -7724,9 +6653,6 @@
     "year": -1000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7744,9 +6670,6 @@
     "year": -300,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7763,9 +6686,6 @@
     "year": -200,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7782,9 +6702,6 @@
     "year": 1597,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7801,9 +6718,6 @@
     "year": -1000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7820,9 +6734,6 @@
     "year": -3000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7841,9 +6752,6 @@
     "year": -1500,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Tools",
       "Pump",
@@ -7861,9 +6769,6 @@
     "year": 1475,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Tools",
       "Pump",
@@ -7881,9 +6786,6 @@
     "year": 1650,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Tools",
       "Pump",
@@ -7901,9 +6803,6 @@
     "year": 1650,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Tools",
       "Mechanical",
@@ -7920,9 +6819,6 @@
     "year": 1795,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Tools",
       "Belt",
@@ -7940,9 +6836,6 @@
     "year": 1901,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Tools",
       "Line",
@@ -7960,9 +6853,6 @@
     "year": 1954,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Tools",
       "Robot",
@@ -7980,9 +6870,6 @@
     "year": -6500,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8000,9 +6887,6 @@
     "year": 1867,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8021,9 +6905,6 @@
     "year": 1881,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8040,9 +6921,6 @@
     "year": 1818,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Bio",
       "Transfusion",
@@ -8060,9 +6938,6 @@
     "year": 1901,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Type",
@@ -8080,9 +6955,6 @@
     "year": 1940,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Therapy",
@@ -8100,9 +6972,6 @@
     "year": 1943,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8120,9 +6989,6 @@
     "year": 1928,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8140,9 +7006,6 @@
     "year": 1947,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8161,9 +7024,6 @@
     "year": 1903,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8180,9 +7040,6 @@
     "year": 1924,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8199,9 +7056,6 @@
     "year": 1805,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8220,9 +7074,6 @@
     "year": 1816,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8239,9 +7090,6 @@
     "year": 1866,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Thermometer",
@@ -8261,9 +7109,6 @@
     "year": 1881,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Pressure",
@@ -8281,9 +7126,6 @@
     "year": 1961,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Scan",
@@ -8301,9 +7143,6 @@
     "year": 1990,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8320,9 +7159,6 @@
     "year": 1983,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8339,9 +7175,6 @@
     "year": 1931,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Electrophoresis",
@@ -8359,9 +7192,6 @@
     "year": 1864,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8379,9 +7209,6 @@
     "year": 1859,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8400,9 +7227,6 @@
     "year": 1912,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Spectrometry",
@@ -8421,9 +7245,6 @@
     "year": 1900,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8441,9 +7262,6 @@
     "year": 1881,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Media",
@@ -8461,9 +7279,6 @@
     "year": 1887,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Dish",
@@ -8482,9 +7297,6 @@
     "year": 1882,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Culture",
@@ -8502,9 +7314,6 @@
     "year": 1972,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "DNA",
@@ -8524,9 +7333,6 @@
     "year": 1952,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8545,9 +7351,6 @@
     "year": 1970,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Enzyme",
@@ -8565,9 +7368,6 @@
     "year": 1984,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Fingerprinting",
@@ -8586,9 +7386,6 @@
     "year": 1996,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Editing",
@@ -8607,9 +7404,6 @@
     "year": 2009,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8628,9 +7422,6 @@
     "year": 1996,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Finger",
@@ -8648,9 +7439,6 @@
     "year": 1899,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8667,9 +7455,6 @@
     "year": 1922,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "(Drug)",
@@ -8687,9 +7472,6 @@
     "year": 1804,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8706,9 +7488,6 @@
     "year": 1820,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8725,9 +7504,6 @@
     "year": 1946,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8765,9 +7541,6 @@
     "year": 1997,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Therapy",
@@ -8785,9 +7558,6 @@
     "year": 1975,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Antibody",
@@ -8807,9 +7577,6 @@
     "year": 1987,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8828,9 +7595,6 @@
     "year": 1987,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8847,9 +7611,6 @@
     "year": 1960,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Pill",
@@ -8868,9 +7629,6 @@
     "year": 1978,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8888,9 +7646,6 @@
     "year": 1884,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Insemination",
@@ -8909,9 +7664,6 @@
     "year": 1985,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8929,9 +7681,6 @@
     "year": 1966,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Testing",
@@ -8950,9 +7699,6 @@
     "year": 1982,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -8969,9 +7715,6 @@
     "year": 1996,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Cotton",
@@ -8989,9 +7732,6 @@
     "year": 2000,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Bio",
       "Rice",
@@ -9009,9 +7749,6 @@
     "year": 1999,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Farming",
@@ -9030,9 +7767,6 @@
     "year": 1970,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -9049,9 +7783,6 @@
     "year": 1942,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -9069,9 +7800,6 @@
     "year": 1959,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Irrigation",
@@ -9090,9 +7818,6 @@
     "year": -6000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Bio",
       "Rotation",
@@ -9110,9 +7835,6 @@
     "year": -6000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -9129,9 +7851,6 @@
     "year": -2500,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -9149,9 +7868,6 @@
     "year": 1896,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -9168,9 +7884,6 @@
     "year": 1892,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -9187,9 +7900,6 @@
     "year": 1835,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Bio",
       "Harvester",
@@ -9209,9 +7919,6 @@
     "year": 1701,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Bio",
       "Drill",
@@ -9230,9 +7937,6 @@
     "year": 1831,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Bio",
       "Reaper",
@@ -9251,9 +7955,6 @@
     "year": 1784,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Bio",
       "Machine",
@@ -9272,9 +7973,6 @@
     "year": 30,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -9293,9 +7991,6 @@
     "year": 1748,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -9314,9 +8009,6 @@
     "year": 1864,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -9334,9 +8026,6 @@
     "year": 1809,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Bio",
       "Life Science",
@@ -9354,9 +8043,6 @@
     "year": 1906,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Bio",
       "Drying",
@@ -9374,9 +8060,6 @@
     "year": 1963,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Bio",
       "Irradiation",
@@ -9395,9 +8078,6 @@
     "year": -2700,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9416,9 +8096,6 @@
     "year": 1622,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Info",
       "Rule",
@@ -9437,9 +8114,6 @@
     "year": 1642,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Info",
       "Calculator",
@@ -9459,9 +8133,6 @@
     "year": 1890,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Info",
       "Machine",
@@ -9481,9 +8152,6 @@
     "year": 1822,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Info",
       "Engine",
@@ -9502,9 +8170,6 @@
     "year": 1837,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Info",
       "Engine",
@@ -9524,9 +8189,6 @@
     "year": 1945,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9544,9 +8206,6 @@
     "year": 1951,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9564,9 +8223,6 @@
     "year": 1952,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9584,9 +8240,6 @@
     "year": 1965,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9603,9 +8256,6 @@
     "year": 1971,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9624,9 +8274,6 @@
     "year": 1975,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Computer",
@@ -9646,9 +8293,6 @@
     "year": 1980,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9667,9 +8311,6 @@
     "year": 1981,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9688,9 +8329,6 @@
     "year": 1989,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9707,9 +8345,6 @@
     "year": 1971,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9727,9 +8362,6 @@
     "year": 1999,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9747,9 +8379,6 @@
     "year": 1968,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9767,9 +8396,6 @@
     "year": 1956,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9786,9 +8412,6 @@
     "year": 1991,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9805,9 +8428,6 @@
     "year": 1956,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9826,9 +8446,6 @@
     "year": 1971,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Disk",
@@ -9848,9 +8465,6 @@
     "year": 1982,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9869,9 +8483,6 @@
     "year": 1995,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9890,9 +8501,6 @@
     "year": 2006,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9910,9 +8518,6 @@
     "year": 1996,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9931,9 +8536,6 @@
     "year": 2002,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9950,9 +8552,6 @@
     "year": 1992,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -9969,9 +8568,6 @@
     "year": 1981,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Card",
@@ -9990,9 +8586,6 @@
     "year": 1958,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10002,7 +8595,7 @@
   },
   {
     "id": "router-network",
-    "label": "Router",
+    "label": "Router (Network)",
     "cluster": "info",
     "x": 450,
     "y": -104,
@@ -10010,9 +8603,6 @@
     "year": 1969,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10031,9 +8621,6 @@
     "year": 1989,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Switch",
@@ -10053,9 +8640,6 @@
     "year": 1973,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10073,9 +8657,6 @@
     "year": 1997,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10092,9 +8673,6 @@
     "year": 1999,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10113,9 +8691,6 @@
     "year": 2002,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10134,9 +8709,6 @@
     "year": 1974,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10155,9 +8727,6 @@
     "year": 1989,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10176,9 +8745,6 @@
     "year": 1991,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10195,9 +8761,6 @@
     "year": 1996,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10214,9 +8777,6 @@
     "year": 1995,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10235,9 +8795,6 @@
     "year": 1995,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10255,9 +8812,6 @@
     "year": 1991,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10275,9 +8829,6 @@
     "year": 1972,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10296,9 +8847,6 @@
     "year": 1985,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10316,9 +8864,6 @@
     "year": 1957,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10335,9 +8880,6 @@
     "year": 1959,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10354,9 +8896,6 @@
     "year": 1949,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Info",
       "Language",
@@ -10374,9 +8913,6 @@
     "year": 1946,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Info",
       "Code",
@@ -10394,9 +8930,6 @@
     "year": 1952,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10413,9 +8946,6 @@
     "year": 1958,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10434,9 +8964,6 @@
     "year": 1956,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "System",
@@ -10454,9 +8981,6 @@
     "year": 1969,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10474,9 +8998,6 @@
     "year": 1991,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10494,9 +9015,6 @@
     "year": 1985,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10513,9 +9031,6 @@
     "year": 1984,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10532,9 +9047,6 @@
     "year": 2008,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10551,9 +9063,6 @@
     "year": 2007,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10570,9 +9079,6 @@
     "year": 1970,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Database",
@@ -10591,9 +9097,6 @@
     "year": 1974,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10610,9 +9113,6 @@
     "year": 1998,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10631,9 +9131,6 @@
     "year": 1976,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Database",
@@ -10651,9 +9148,6 @@
     "year": 1990,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Warehouse",
@@ -10671,9 +9165,6 @@
     "year": 2006,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10690,9 +9181,6 @@
     "year": 2014,
     "status": "Emerging",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Spark",
@@ -10710,9 +9198,6 @@
     "year": 1967,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Machine",
@@ -10730,9 +9215,6 @@
     "year": 2013,
     "status": "Emerging",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Container",
@@ -10750,9 +9232,6 @@
     "year": 2014,
     "status": "Emerging",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10769,9 +9248,6 @@
     "year": 1968,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10790,9 +9266,6 @@
     "year": 2000,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10809,9 +9282,6 @@
     "year": 2015,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10830,9 +9300,6 @@
     "year": 1996,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10849,9 +9316,6 @@
     "year": 2001,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10868,9 +9332,6 @@
     "year": 1951,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Expression",
@@ -10888,9 +9349,6 @@
     "year": 2005,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10908,9 +9366,6 @@
     "year": 1972,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Control",
@@ -10928,9 +9383,6 @@
     "year": 1975,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10947,9 +9399,6 @@
     "year": 1946,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10966,9 +9415,6 @@
     "year": 1970,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Info",
       "Digital",
@@ -10985,9 +9431,6 @@
     "year": -90000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Tools",
@@ -11005,9 +9448,6 @@
     "year": -400000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11024,9 +9464,6 @@
     "year": -5000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11045,9 +9482,6 @@
     "year": -3000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11066,35 +9500,11 @@
     "year": -300,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
       "Physics"
     ]
-  },
-  {
-    "id": "paper-1",
-    "label": "Paper",
-    "cluster": "materials",
-    "x": -14,
-    "y": 320,
-    "size": 14,
-    "year": 105,
-    "status": "Foundational",
-    "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
-    "technologies": [
-      "Materials",
-      "Chemistry",
-      "Physics"
-    ],
-    "description": "Paper is a thin sheet of matted cellulose fibers. Largely derived from lignocellulose, paper is created from a pulp dissolved into a slurry that is drained and dried into sheets. Different types of paper are defined by constituent fiber, paper pulp, sizing, coating, paper size, paper density and ...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Paper"
   },
   {
     "id": "cardboard",
@@ -11106,9 +9516,6 @@
     "year": 1817,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11125,9 +9532,6 @@
     "year": 620,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Medieval Artisans"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11144,9 +9548,6 @@
     "year": -1400,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11164,9 +9565,6 @@
     "year": -6000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11183,9 +9581,6 @@
     "year": -3000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11202,9 +9597,6 @@
     "year": -7000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11223,9 +9615,6 @@
     "year": -9000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11244,9 +9633,6 @@
     "year": -3000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11263,9 +9649,6 @@
     "year": 1824,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Materials",
       "Cement",
@@ -11283,9 +9666,6 @@
     "year": 1849,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Materials",
       "Concrete",
@@ -11303,9 +9683,6 @@
     "year": 1932,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Fiber",
@@ -11323,9 +9700,6 @@
     "year": 1938,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11342,9 +9716,6 @@
     "year": -5000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11361,35 +9732,11 @@
     "year": -6000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
       "Physics"
     ]
-  },
-  {
-    "id": "silk-1",
-    "label": "Silk",
-    "cluster": "materials",
-    "x": 75,
-    "y": 304,
-    "size": 14,
-    "year": -3000,
-    "status": "Foundational",
-    "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
-    "technologies": [
-      "Materials",
-      "Chemistry",
-      "Physics"
-    ],
-    "description": "Silk is a natural protein fiber, some forms of which can be woven into textiles. The protein fiber of silk is composed mainly of fibroin. It is most commonly produced by certain insect larvae to form cocoons. The best-known silk is obtained from the cocoons of the larvae of the mulberry silkworm ...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Silk"
   },
   {
     "id": "linen",
@@ -11401,9 +9748,6 @@
     "year": -7000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11422,9 +9766,6 @@
     "year": 1935,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11441,9 +9782,6 @@
     "year": 1941,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11460,9 +9798,6 @@
     "year": 1855,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11479,56 +9814,11 @@
     "year": 1958,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
       "Physics"
     ]
-  },
-  {
-    "id": "aluminum-1",
-    "label": "Aluminum",
-    "cluster": "materials",
-    "x": 236,
-    "y": 297,
-    "size": 14,
-    "year": 1825,
-    "status": "Foundational",
-    "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
-    "technologies": [
-      "Materials",
-      "Chemistry",
-      "Physics"
-    ],
-    "description": "Aluminium or aluminum is a chemical element; it has symbol Al and atomic number 13. It has a density lower than other common metals, about one-third that of steel. Aluminium has a great affinity toward oxygen, forming a protective layer of oxide on the surface when exposed to air. It visually res...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Aluminium"
-  },
-  {
-    "id": "titanium-1",
-    "label": "Titanium",
-    "cluster": "materials",
-    "x": -63,
-    "y": 299,
-    "size": 13,
-    "year": 1791,
-    "status": "Foundational",
-    "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
-    "technologies": [
-      "Materials",
-      "Chemistry",
-      "Physics"
-    ],
-    "description": "Titanium is a chemical element; it has symbol Ti and atomic number 22. Found in nature only as an oxide, it can be reduced to produce a lustrous transition metal with a silver color, low density, and high strength that is resistant to corrosion in sea water, aqua regia, and chlorine.",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Titanium"
   },
   {
     "id": "tungsten",
@@ -11540,9 +9830,6 @@
     "year": 1783,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11559,9 +9846,6 @@
     "year": 1797,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11578,9 +9862,6 @@
     "year": 1751,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11597,9 +9878,6 @@
     "year": -9000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11618,9 +9896,6 @@
     "year": -3000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11639,9 +9914,6 @@
     "year": 1374,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Medieval Artisans"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11658,9 +9930,6 @@
     "year": -6500,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11678,9 +9947,6 @@
     "year": -1500,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11697,9 +9963,6 @@
     "year": -5000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11717,9 +9980,6 @@
     "year": -6000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11738,9 +9998,6 @@
     "year": 1557,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11757,9 +10014,6 @@
     "year": 1794,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Materials",
       "Earth",
@@ -11777,9 +10031,6 @@
     "year": 1982,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Materials",
       "Magnet",
@@ -11797,57 +10048,11 @@
     "year": 1965,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
       "Physics"
     ]
-  },
-  {
-    "id": "carbon-fiber-1",
-    "label": "Carbon Fiber",
-    "cluster": "materials",
-    "x": -95,
-    "y": 378,
-    "size": 14,
-    "year": 1958,
-    "status": "Mature",
-    "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
-    "technologies": [
-      "Materials",
-      "Fiber",
-      "Chemistry",
-      "Physics"
-    ],
-    "description": "Carbon fiber-reinforced polymers, carbon-fibre-reinforced polymers, carbon-fiber-reinforced plastics, carbon-fiber reinforced-thermoplastic, also known as carbon fiber, carbon composite, or just carbon, are extremely strong and light fiber-reinforced plastics that contain carbon fibers. CFRPs can...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Carbon-fiber_reinforced_polymer"
-  },
-  {
-    "id": "aerogel-1",
-    "label": "Aerogel",
-    "cluster": "materials",
-    "x": 219,
-    "y": 360,
-    "size": 12,
-    "year": 1931,
-    "status": "Mature",
-    "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
-    "technologies": [
-      "Materials",
-      "Chemistry",
-      "Physics"
-    ],
-    "description": "Aerogels are a class of synthetic porous ultralight material derived from a gel, in which the liquid component for the gel has been replaced with a gas, without significant collapse of the gel structure. The result is a solid with extremely low density and extremely low thermal conductivity. Aero...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Aerogel"
   },
   {
     "id": "buckyballs",
@@ -11859,9 +10064,6 @@
     "year": 1985,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11878,9 +10080,6 @@
     "year": 1985,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11899,9 +10098,6 @@
     "year": 1932,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Memory",
@@ -11919,9 +10115,6 @@
     "year": 1888,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Crystal",
@@ -11939,9 +10132,6 @@
     "year": 1930,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11958,9 +10148,6 @@
     "year": 1938,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11977,9 +10164,6 @@
     "year": 1943,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -11996,9 +10180,6 @@
     "year": 1934,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -12017,9 +10198,6 @@
     "year": 1953,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -12036,9 +10214,6 @@
     "year": 1978,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -12055,9 +10230,6 @@
     "year": 1935,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Material",
@@ -12076,9 +10248,6 @@
     "year": 1913,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -12096,9 +10265,6 @@
     "year": -3500,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -12115,9 +10281,6 @@
     "year": 1966,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -12134,9 +10297,6 @@
     "year": 1887,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -12154,9 +10314,6 @@
     "year": 1926,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Materials",
       "Chemistry",
@@ -12173,9 +10330,6 @@
     "year": -3100,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -12192,9 +10346,6 @@
     "year": -800,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -12213,9 +10364,6 @@
     "year": -509,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -12232,9 +10380,6 @@
     "year": 1215,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Medieval Artisans"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -12251,9 +10396,6 @@
     "year": 1787,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -12270,9 +10412,6 @@
     "year": 1689,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Social",
       "of",
@@ -12290,9 +10429,6 @@
     "year": 1215,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Medieval Artisans"
-    ],
     "technologies": [
       "Social",
       "Carta",
@@ -12310,36 +10446,12 @@
     "year": 1893,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Social",
       "Suffrage",
       "Society",
       "Organization"
     ]
-  },
-  {
-    "id": "trade-route",
-    "label": "Trade Routes",
-    "cluster": "social",
-    "x": 212,
-    "y": -184,
-    "size": 13,
-    "year": -3000,
-    "status": "Foundational",
-    "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
-    "technologies": [
-      "Social",
-      "Routes",
-      "Society",
-      "Organization"
-    ],
-    "wikiUrl": "https://en.wikipedia.org/wiki/Trade_route"
   },
   {
     "id": "silk-road",
@@ -12351,9 +10463,6 @@
     "year": -200,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Social",
       "Road",
@@ -12371,37 +10480,12 @@
     "year": 1100,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Medieval Artisans"
-    ],
     "technologies": [
       "Social",
       "Guild",
       "Society",
       "Organization"
     ]
-  },
-  {
-    "id": "stock-market-1",
-    "label": "Stock Market",
-    "cluster": "social",
-    "x": 472,
-    "y": -153,
-    "size": 14,
-    "year": 1602,
-    "status": "Foundational",
-    "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
-    "technologies": [
-      "Social",
-      "Market",
-      "Society",
-      "Organization"
-    ],
-    "description": "A stock market, equity market, or share market is the aggregation of buyers and sellers of stocks, which represent ownership claims on businesses; these may include securities listed on a public stock exchange as well as stock that is only traded privately, such as shares of private companies tha...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Stock_market"
   },
   {
     "id": "stock-exchange",
@@ -12413,9 +10497,6 @@
     "year": 1531,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Social",
       "Exchange",
@@ -12433,9 +10514,6 @@
     "year": 1730,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Social",
       "Market",
@@ -12453,9 +10531,6 @@
     "year": 1973,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Social",
       "Trading",
@@ -12474,9 +10549,6 @@
     "year": 1971,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -12493,9 +10565,6 @@
     "year": 1950,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Social",
       "Card",
@@ -12514,9 +10583,6 @@
     "year": 1966,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Social",
       "Card",
@@ -12536,9 +10602,6 @@
     "year": 1960,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -12556,9 +10619,6 @@
     "year": 1994,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Social",
       "Banking",
@@ -12577,9 +10637,6 @@
     "year": 2009,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -12598,9 +10655,6 @@
     "year": 2009,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -12619,9 +10673,6 @@
     "year": 2015,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -12640,9 +10691,6 @@
     "year": 1668,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Social",
       "Bank",
@@ -12661,9 +10709,6 @@
     "year": 1913,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Social",
       "Reserve",
@@ -12683,9 +10728,6 @@
     "year": 1635,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Social",
       "School",
@@ -12703,9 +10745,6 @@
     "year": 1387,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Medieval Artisans"
-    ],
     "technologies": [
       "Social",
       "School",
@@ -12724,9 +10763,6 @@
     "year": -300,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Social",
       "Library",
@@ -12745,9 +10781,6 @@
     "year": 1731,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Social",
       "Library",
@@ -12765,9 +10798,6 @@
     "year": -3000,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -12784,9 +10814,6 @@
     "year": -550,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Social",
       "Service",
@@ -12805,9 +10832,6 @@
     "year": -2400,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Ancient Civilizations"
-    ],
     "technologies": [
       "Social",
       "Service",
@@ -12826,9 +10850,6 @@
     "year": 1840,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Social",
       "Stamp",
@@ -12848,9 +10869,6 @@
     "year": 1605,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -12869,9 +10887,6 @@
     "year": 1663,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -12890,9 +10905,6 @@
     "year": 1665,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Social",
       "Journal",
@@ -12912,9 +10924,6 @@
     "year": 1752,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Social",
       "Review",
@@ -12934,9 +10943,6 @@
     "year": 1421,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -12955,9 +10961,6 @@
     "year": 1710,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -12975,9 +10978,6 @@
     "year": 1266,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Medieval Artisans"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -12996,9 +10996,6 @@
     "year": 1851,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -13017,9 +11014,6 @@
     "year": 1855,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Social",
       "Liability",
@@ -13039,9 +11033,6 @@
     "year": 1553,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Social",
       "Company",
@@ -13060,9 +11051,6 @@
     "year": 1794,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Social",
       "Union",
@@ -13082,9 +11070,6 @@
     "year": 1844,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -13103,9 +11088,6 @@
     "year": 1945,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -13123,9 +11105,6 @@
     "year": 1831,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Social",
       "Tank",
@@ -13143,9 +11122,6 @@
     "year": 1901,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Social",
       "Society",
@@ -13164,9 +11140,6 @@
     "year": 1795,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Social",
       "System",
@@ -13185,9 +11158,6 @@
     "year": 1884,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Social",
       "Zones",
@@ -13206,35 +11176,11 @@
     "year": -200,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
       "Astronomy"
     ]
-  },
-  {
-    "id": "sextant-1",
-    "label": "Sextant",
-    "cluster": "space",
-    "x": -458,
-    "y": -255,
-    "size": 12,
-    "year": 1731,
-    "status": "Foundational",
-    "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
-    "technologies": [
-      "Space",
-      "Aerospace",
-      "Astronomy"
-    ],
-    "description": "A sextant is a doubly reflecting navigation instrument that measures the angular distance between two visible objects. The primary use of a sextant is to measure the angle between an astronomical object and the horizon for the purposes of celestial navigation.",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Sextant"
   },
   {
     "id": "quadrant",
@@ -13246,9 +11192,6 @@
     "year": 1450,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -13267,9 +11210,6 @@
     "year": 1735,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -13288,9 +11228,6 @@
     "year": -300,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Space",
       "Almanac",
@@ -13310,9 +11247,6 @@
     "year": -300,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Classical Era Scholars"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -13331,9 +11265,6 @@
     "year": 1923,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -13352,9 +11283,6 @@
     "year": 1704,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -13373,9 +11301,6 @@
     "year": 1608,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Space",
       "Telescope",
@@ -13395,9 +11320,6 @@
     "year": 1668,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Renaissance Polymaths"
-    ],
     "technologies": [
       "Space",
       "Telescope",
@@ -13439,9 +11361,6 @@
     "year": 1968,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Telescope",
@@ -13461,9 +11380,6 @@
     "year": 1948,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Space",
       "Telescope",
@@ -13481,9 +11397,6 @@
     "year": 1961,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Telescope",
@@ -13501,9 +11414,6 @@
     "year": 1977,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Optics",
@@ -13523,9 +11433,6 @@
     "year": 1891,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -13543,9 +11450,6 @@
     "year": 1859,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -13562,9 +11466,6 @@
     "year": 1969,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Camera",
@@ -13582,9 +11483,6 @@
     "year": 1848,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Industrial Revolutionaries"
-    ],
     "technologies": [
       "Space",
       "Discovery",
@@ -13602,9 +11500,6 @@
     "year": 1964,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Microwave",
@@ -13624,9 +11519,6 @@
     "year": 1961,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Program",
@@ -13646,9 +11538,6 @@
     "year": 1969,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Landing",
@@ -13668,9 +11557,6 @@
     "year": 1998,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -13689,9 +11575,6 @@
     "year": 1986,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -13710,9 +11593,6 @@
     "year": 1973,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -13731,9 +11611,6 @@
     "year": 1958,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Program",
@@ -13752,9 +11629,6 @@
     "year": 1961,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Program",
@@ -13774,9 +11648,6 @@
     "year": 1967,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -13794,9 +11665,6 @@
     "year": 2010,
     "status": "Emerging",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Capsule",
@@ -13815,9 +11683,6 @@
     "year": 2014,
     "status": "Emerging",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -13835,9 +11700,6 @@
     "year": 2011,
     "status": "Emerging",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Rover",
@@ -13856,9 +11718,6 @@
     "year": 2020,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Rover",
@@ -13877,9 +11736,6 @@
     "year": 2021,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Helicopter",
@@ -13898,9 +11754,6 @@
     "year": 1997,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -13919,9 +11772,6 @@
     "year": 2011,
     "status": "Emerging",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -13939,9 +11789,6 @@
     "year": 2006,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Horizons",
@@ -13961,9 +11808,6 @@
     "year": 2018,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Solar",
@@ -13983,9 +11827,6 @@
     "year": 2009,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -14004,9 +11845,6 @@
     "year": 2018,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -14025,9 +11863,6 @@
     "year": 1992,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Discovery",
@@ -14047,9 +11882,6 @@
     "year": 2015,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Waves",
@@ -14068,9 +11900,6 @@
     "year": 1992,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Aerospace",
@@ -14089,9 +11918,6 @@
     "year": 2006,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Horizon",
@@ -14111,9 +11937,6 @@
     "year": 2019,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Space",
       "Hole",
@@ -14132,9 +11955,6 @@
     "year": 1933,
     "status": "Mature",
     "maturity": 95,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Space",
       "Matter",
@@ -14154,9 +11974,6 @@
     "year": 1998,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Energy",
@@ -14176,9 +11993,6 @@
     "year": 1980,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Inflation",
@@ -14198,9 +12012,6 @@
     "year": 1895,
     "status": "Foundational",
     "maturity": 100,
-    "contributors": [
-      "Modern Scientists"
-    ],
     "technologies": [
       "Space",
       "Elevator",
@@ -14219,9 +12030,6 @@
     "year": 1959,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Thruster",
@@ -14240,9 +12048,6 @@
     "year": 1963,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Space",
       "Thruster",
@@ -14261,9 +12066,6 @@
     "year": 1950,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Agi",
       "Test",
@@ -14283,9 +12085,6 @@
     "year": 1956,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Agi",
       "Conference",
@@ -14305,9 +12104,6 @@
     "year": 1956,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Agi",
       "AI",
@@ -14327,9 +12123,6 @@
     "year": 1958,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -14348,9 +12141,6 @@
     "year": 1972,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -14369,9 +12159,6 @@
     "year": 1965,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Agi",
       "System",
@@ -14390,9 +12177,6 @@
     "year": 1965,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Agi",
       "Logic",
@@ -14411,9 +12195,6 @@
     "year": 1975,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Agi",
       "Algorithm",
@@ -14433,9 +12214,6 @@
     "year": 1989,
     "status": "Mature",
     "maturity": 90,
-    "contributors": [
-      "Information Age Pioneers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -14453,9 +12231,6 @@
     "year": 2012,
     "status": "Emerging",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -14474,9 +12249,6 @@
     "year": 2015,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Normalization",
@@ -14495,9 +12267,6 @@
     "year": 2015,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -14516,9 +12285,6 @@
     "year": 2012,
     "status": "Emerging",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -14537,9 +12303,6 @@
     "year": 2014,
     "status": "Emerging",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -14557,9 +12320,6 @@
     "year": 2014,
     "status": "Emerging",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -14578,9 +12338,6 @@
     "year": 2018,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -14598,9 +12355,6 @@
     "year": 2018,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -14617,9 +12371,6 @@
     "year": 2023,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -14638,9 +12389,6 @@
     "year": 2022,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Diffusion",
@@ -14659,9 +12407,6 @@
     "year": 2021,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -14678,9 +12423,6 @@
     "year": 2022,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -14698,9 +12440,6 @@
     "year": 2015,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Artificial Intelligence",
@@ -14718,9 +12457,6 @@
     "year": 2016,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Accelerator",
@@ -14738,9 +12474,6 @@
     "year": 2012,
     "status": "Emerging",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Training",
@@ -14758,9 +12491,6 @@
     "year": 2016,
     "status": "Emerging",
     "maturity": 60,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Learning",
@@ -14778,9 +12508,6 @@
     "year": 2008,
     "status": "Mature",
     "maturity": 80,
-    "contributors": [
-      "Contemporary Researchers"
-    ],
     "technologies": [
       "Agi",
       "Learning",

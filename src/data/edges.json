@@ -978,13 +978,7 @@
     "weight": 1
   },
   {
-    "source": "computing",
-    "target": "virtual-reality",
-    "type": "forward",
-    "weight": 8
-  },
-  {
-    "source": "virtual-reality",
+    "source": "vr",
     "target": "telephone",
     "type": "backlink",
     "weight": 2
@@ -3408,20 +3402,14 @@
     "weight": 5
   },
   {
-    "source": "laser-1",
-    "target": "laser-cutting",
-    "type": "forward",
-    "weight": 7
-  },
-  {
     "source": "fluorescent-lamp",
-    "target": "laser-1",
+    "target": "laser",
     "type": "forward",
     "weight": 6
   },
   {
     "source": "induction-heating",
-    "target": "laser-1",
+    "target": "laser",
     "type": "forward",
     "weight": 5
   },
@@ -5046,7 +5034,7 @@
     "weight": 6
   },
   {
-    "source": "silk-1",
+    "source": "silk",
     "target": "papyrus",
     "type": "backlink",
     "weight": 5
@@ -5059,7 +5047,7 @@
   },
   {
     "source": "parchment",
-    "target": "paper-1",
+    "target": "paper",
     "type": "forward",
     "weight": 6
   },
@@ -5071,18 +5059,12 @@
   },
   {
     "source": "concrete",
-    "target": "paper-1",
+    "target": "paper",
     "type": "forward",
     "weight": 7
   },
   {
-    "source": "paper",
-    "target": "paper-1",
-    "type": "backlink",
-    "weight": 6
-  },
-  {
-    "source": "titanium-1",
+    "source": "titanium",
     "target": "cardboard",
     "type": "forward",
     "weight": 7
@@ -5160,7 +5142,7 @@
     "weight": 6
   },
   {
-    "source": "silk-1",
+    "source": "silk",
     "target": "terracotta",
     "type": "backlink",
     "weight": 5
@@ -5202,7 +5184,7 @@
     "weight": 5
   },
   {
-    "source": "silk-1",
+    "source": "silk",
     "target": "cement",
     "type": "backlink",
     "weight": 5
@@ -5214,7 +5196,7 @@
     "weight": 7
   },
   {
-    "source": "titanium-1",
+    "source": "titanium",
     "target": "portland-cement",
     "type": "forward",
     "weight": 6
@@ -5292,7 +5274,7 @@
     "weight": 6
   },
   {
-    "source": "aerogel-1",
+    "source": "aerogel",
     "target": "nylon",
     "type": "forward",
     "weight": 5
@@ -5353,31 +5335,31 @@
   },
   {
     "source": "cardboard",
-    "target": "aluminum-1",
+    "target": "aluminum",
     "type": "forward",
     "weight": 7
   },
   {
     "source": "portland-cement",
-    "target": "aluminum-1",
+    "target": "aluminum",
     "type": "forward",
     "weight": 6
   },
   {
-    "source": "titanium-1",
-    "target": "aluminum-1",
+    "source": "titanium",
+    "target": "aluminum",
     "type": "forward",
     "weight": 5
   },
   {
     "source": "tungsten",
-    "target": "titanium-1",
+    "target": "titanium",
     "type": "forward",
     "weight": 7
   },
   {
     "source": "nickel",
-    "target": "titanium-1",
+    "target": "titanium",
     "type": "forward",
     "weight": 6
   },
@@ -5388,7 +5370,7 @@
     "weight": 7
   },
   {
-    "source": "titanium-1",
+    "source": "titanium",
     "target": "chromium",
     "type": "forward",
     "weight": 7
@@ -5508,7 +5490,7 @@
     "weight": 5
   },
   {
-    "source": "titanium-1",
+    "source": "titanium",
     "target": "rare-earth",
     "type": "forward",
     "weight": 7
@@ -5563,37 +5545,37 @@
   },
   {
     "source": "glass-fiber",
-    "target": "carbon-fiber-1",
+    "target": "carbon-fiber",
     "type": "forward",
     "weight": 7
   },
   {
-    "source": "carbon-fiber-1",
+    "source": "carbon-fiber",
     "target": "fiber-optics",
     "type": "forward",
     "weight": 6
   },
   {
-    "source": "carbon-fiber-1",
+    "source": "carbon-fiber",
     "target": "nanotubes",
     "type": "forward",
     "weight": 5
   },
   {
     "source": "plastics",
-    "target": "aerogel-1",
+    "target": "aerogel",
     "type": "forward",
     "weight": 7
   },
   {
     "source": "liquid-crystal",
-    "target": "aerogel-1",
+    "target": "aerogel",
     "type": "forward",
     "weight": 6
   },
   {
     "source": "ferrite",
-    "target": "aerogel-1",
+    "target": "aerogel",
     "type": "forward",
     "weight": 5
   },
@@ -5640,7 +5622,7 @@
     "weight": 7
   },
   {
-    "source": "aerogel-1",
+    "source": "aerogel",
     "target": "shape-memory-alloy",
     "type": "forward",
     "weight": 6
@@ -5736,7 +5718,7 @@
     "weight": 6
   },
   {
-    "source": "aerogel-1",
+    "source": "aerogel",
     "target": "epoxy",
     "type": "forward",
     "weight": 5
@@ -5790,7 +5772,7 @@
     "weight": 6
   },
   {
-    "source": "aerogel-1",
+    "source": "aerogel",
     "target": "composite-material",
     "type": "forward",
     "weight": 5
@@ -5887,7 +5869,7 @@
   },
   {
     "source": "monarchy",
-    "target": "trade-route",
+    "target": "trade-routes",
     "type": "forward",
     "weight": 7
   },
@@ -6024,14 +6006,8 @@
     "weight": 5
   },
   {
-    "source": "trade-routes",
-    "target": "trade-route",
-    "type": "forward",
-    "weight": 7
-  },
-  {
     "source": "archive",
-    "target": "trade-route",
+    "target": "trade-routes",
     "type": "backlink",
     "weight": 6
   },
@@ -6061,18 +6037,18 @@
   },
   {
     "source": "stock-exchange",
-    "target": "stock-market-1",
+    "target": "stock-market",
     "type": "forward",
     "weight": 7
   },
   {
     "source": "corporations",
-    "target": "stock-market-1",
+    "target": "stock-market",
     "type": "forward",
     "weight": 6
   },
   {
-    "source": "stock-market-1",
+    "source": "stock-market",
     "target": "futures-market",
     "type": "forward",
     "weight": 5
@@ -6300,7 +6276,7 @@
     "weight": 7
   },
   {
-    "source": "stock-market-1",
+    "source": "stock-market",
     "target": "primary-school",
     "type": "forward",
     "weight": 6
@@ -6420,7 +6396,7 @@
     "weight": 7
   },
   {
-    "source": "stock-market-1",
+    "source": "stock-market",
     "target": "newspaper",
     "type": "forward",
     "weight": 6
@@ -6553,7 +6529,7 @@
   },
   {
     "source": "joint-stock-company",
-    "target": "stock-market-1",
+    "target": "stock-market",
     "type": "forward",
     "weight": 5
   },
@@ -6685,19 +6661,19 @@
   },
   {
     "source": "orrery",
-    "target": "sextant-1",
+    "target": "sextant",
     "type": "forward",
     "weight": 7
   },
   {
-    "source": "sextant-1",
+    "source": "sextant",
     "target": "chronometer",
     "type": "forward",
     "weight": 6
   },
   {
     "source": "telescope",
-    "target": "sextant-1",
+    "target": "sextant",
     "type": "forward",
     "weight": 5
   },
@@ -8377,12 +8353,6 @@
   },
   {
     "source": "titanium",
-    "target": "titanium-1",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "titanium",
     "target": "bronze",
     "type": "forward",
     "weight": 6
@@ -8402,12 +8372,6 @@
   {
     "source": "currency",
     "target": "writing-social",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "stock-market",
-    "target": "stock-market-1",
     "type": "forward",
     "weight": 6
   },
@@ -10087,7 +10051,7 @@
   },
   {
     "source": "augmented-reality",
-    "target": "virtual-reality",
+    "target": "vr",
     "type": "forward",
     "weight": 6
   },
@@ -10196,30 +10160,6 @@
   {
     "source": "hammers",
     "target": "microchip",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "silk-1",
-    "target": "silk",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "aluminum-1",
-    "target": "aluminum",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "carbon-fiber-1",
-    "target": "carbon-fiber",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "aerogel-1",
-    "target": "aerogel",
     "type": "forward",
     "weight": 6
   },
@@ -10621,12 +10561,6 @@
   },
   {
     "source": "wool",
-    "target": "bt-cotton",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "silk-1",
     "target": "bt-cotton",
     "type": "forward",
     "weight": 5
