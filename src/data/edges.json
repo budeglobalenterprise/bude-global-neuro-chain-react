@@ -105,7 +105,13 @@
     "source": "ceramics",
     "target": "metallurgy",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Smelting",
+        "url": "https://en.wikipedia.org/w/index.php?title=Smelting&oldid=1392208615#Copper_and_bronze"
+      }
+    ]
   },
   {
     "source": "charcoal",
@@ -249,7 +255,13 @@
     "source": "machine-tools",
     "target": "3d-printing",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "3D printing",
+        "url": "https://en.wikipedia.org/w/index.php?title=3D_printing&oldid=1391050425#Applications"
+      }
+    ]
   },
   {
     "source": "precision",
@@ -315,13 +327,25 @@
     "source": "gear",
     "target": "machine-tools",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Screw-cutting lathe",
+        "url": "https://en.wikipedia.org/w/index.php?title=Screw-cutting_lathe&oldid=1380852442#Modern_screw-cutting_lathes_(late_18th_to_early_19th_centuries)"
+      }
+    ]
   },
   {
     "source": "metallurgy",
     "target": "steam",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "John Wilkinson (industrialist)",
+        "url": "https://en.wikipedia.org/w/index.php?title=John_Wilkinson_(industrialist)&oldid=1383304304#Inventions"
+      }
+    ]
   },
   {
     "source": "steam",
@@ -435,7 +459,13 @@
     "source": "electricity",
     "target": "computing",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "History of computing hardware",
+        "url": "https://en.wikipedia.org/w/index.php?title=History_of_computing_hardware&oldid=1391408048#Analog_computers"
+      }
+    ]
   },
   {
     "source": "electric-motor",
@@ -495,7 +525,13 @@
     "source": "agriculture",
     "target": "fermentation",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "History of beer",
+        "url": "https://en.wikipedia.org/w/index.php?title=History_of_beer&oldid=1390250301#Early_beers"
+      }
+    ]
   },
   {
     "source": "agriculture",
@@ -513,7 +549,13 @@
     "source": "fermentation",
     "target": "medicine",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Fermentation",
+        "url": "https://en.wikipedia.org/w/index.php?title=Fermentation&oldid=1391612843#Post_1930s"
+      }
+    ]
   },
   {
     "source": "breeding",
@@ -567,7 +609,13 @@
     "source": "medicine",
     "target": "antibiotics",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Antibiotic",
+        "url": "https://en.wikipedia.org/w/index.php?title=Antibiotic&oldid=1391193207#History"
+      }
+    ]
   },
   {
     "source": "medicine",
@@ -585,13 +633,25 @@
     "source": "medicine",
     "target": "germ-theory",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "History of medicine",
+        "url": "https://en.wikipedia.org/w/index.php?title=History_of_medicine&oldid=1390736520#Germ_theory_and_bacteriology"
+      }
+    ]
   },
   {
     "source": "germ-theory",
     "target": "antibiotics",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "In Search of a Germ Theory Equivalent for Chronic Disease",
+        "url": "https://doi.org/10.5888/pcd9.110301"
+      }
+    ]
   },
   {
     "source": "synbio",
@@ -975,7 +1035,13 @@
     "source": "plastics",
     "target": "semiconductors",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Integrated circuit packaging",
+        "url": "https://en.wikipedia.org/w/index.php?title=Integrated_circuit_packaging&oldid=1390121817#Package_materials"
+      }
+    ]
   },
   {
     "source": "plastics",
@@ -1017,13 +1083,25 @@
     "source": "semiconductors",
     "target": "fiber-optics",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Fiber-optic communication",
+        "url": "https://en.wikipedia.org/w/index.php?title=Fiber-optic_communication&oldid=1390386623#History"
+      }
+    ]
   },
   {
     "source": "graphene",
     "target": "metamaterials",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Graphene-Based Multilayered Metamaterials with Phototunable Architecture for on-Chip Photonic Devices",
+        "url": "https://doi.org/10.1021/acsphotonics.9b00060"
+      }
+    ]
   },
   {
     "source": "graphene",
@@ -1071,7 +1149,13 @@
     "source": "money",
     "target": "markets",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Market (economics)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Market_(economics)&oldid=1390057514#Types"
+      }
+    ]
   },
   {
     "source": "money",
@@ -1095,7 +1179,13 @@
     "source": "markets",
     "target": "insurance",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "History of insurance",
+        "url": "https://en.wikipedia.org/w/index.php?title=History_of_insurance&oldid=1379053404#Medieval_era"
+      }
+    ]
   },
   {
     "source": "writing-social",
@@ -1107,13 +1197,25 @@
     "source": "writing-social",
     "target": "calendar",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Calendar",
+        "url": "https://en.wikipedia.org/w/index.php?title=Calendar&oldid=1392249946#History"
+      }
+    ]
   },
   {
     "source": "democracy",
     "target": "law",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Rule of law",
+        "url": "https://en.wikipedia.org/w/index.php?title=Rule_of_law&oldid=1390940811#Ancient_Greece"
+      }
+    ]
   },
   {
     "source": "law",
@@ -1251,13 +1353,25 @@
     "source": "radar",
     "target": "satellites",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Seasat",
+        "url": "https://en.wikipedia.org/w/index.php?title=Seasat&oldid=1349710102"
+      }
+    ]
   },
   {
     "source": "ml",
     "target": "agi",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Artificial general intelligence",
+        "url": "https://en.wikipedia.org/w/index.php?title=Artificial_general_intelligence&oldid=1392753332#Terminology"
+      }
+    ]
   },
   {
     "source": "deep-learning",
@@ -1317,7 +1431,13 @@
     "source": "semiconductors",
     "target": "neuromorphic",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Neuromorphic computing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Neuromorphic_computing&oldid=1391511632#History"
+      }
+    ]
   },
   {
     "source": "neuromorphic",
@@ -1353,7 +1473,13 @@
     "source": "diffusion-models",
     "target": "multimodal-ai",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Text-to-image model",
+        "url": "https://en.wikipedia.org/w/index.php?title=Text-to-image_model&oldid=1392480940"
+      }
+    ]
   },
   {
     "source": "llm",
@@ -1383,7 +1509,13 @@
     "source": "reinforcement-learning",
     "target": "agi",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Deep Reinforcement Learning as Foundation for Artificial General Intelligence",
+        "url": "https://doi.org/10.2991/978-94-91216-62-6_6"
+      }
+    ]
   },
   {
     "source": "multimodal-ai",
@@ -1437,7 +1569,13 @@
     "source": "computing",
     "target": "punch-cards",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Punched card",
+        "url": "https://en.wikipedia.org/w/index.php?title=Punched_card&oldid=1391429787"
+      }
+    ]
   },
   {
     "source": "punch-cards",
@@ -1497,7 +1635,13 @@
     "source": "social-media",
     "target": "television",
     "type": "backlink",
-    "weight": 3
+    "weight": 3,
+    "refs": [
+      {
+        "title": "Social television",
+        "url": "https://en.wikipedia.org/w/index.php?title=Social_television&oldid=1391274978#Twitter"
+      }
+    ]
   },
   {
     "source": "www",
@@ -1515,7 +1659,13 @@
     "source": "e-commerce",
     "target": "telephone",
     "type": "backlink",
-    "weight": 3
+    "weight": 3,
+    "refs": [
+      {
+        "title": "Mobile commerce",
+        "url": "https://en.wikipedia.org/w/index.php?title=Mobile_commerce&oldid=1392869557#History"
+      }
+    ]
   },
   {
     "source": "internet",
@@ -1671,7 +1821,13 @@
     "source": "cloud-computing",
     "target": "microservices",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Cloud-native computing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Cloud-native_computing&oldid=1392922563"
+      }
+    ]
   },
   {
     "source": "cloud-computing",
@@ -1797,7 +1953,13 @@
     "source": "robotics",
     "target": "embodied-ai",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Embodied cognition",
+        "url": "https://en.wikipedia.org/w/index.php?title=Embodied_cognition&oldid=1388266850#AI_and_robotics"
+      }
+    ]
   },
   {
     "source": "medicine",
@@ -1959,7 +2121,13 @@
     "source": "neural-interface",
     "target": "brain-computer-interface",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Brain–computer interface",
+        "url": "https://en.wikipedia.org/w/index.php?title=Brain%E2%80%93computer_interface&oldid=1391264170#Neuroprosthetics"
+      }
+    ]
   },
   {
     "source": "electricity",
@@ -2043,7 +2211,13 @@
     "source": "electricity",
     "target": "superconductors",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Superconductivity",
+        "url": "https://en.wikipedia.org/w/index.php?title=Superconductivity&oldid=1390699964#History"
+      }
+    ]
   },
   {
     "source": "grid",
@@ -2091,7 +2265,13 @@
     "source": "rocketry",
     "target": "mars-rover",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Mars 2020",
+        "url": "https://en.wikipedia.org/w/index.php?title=Mars_2020&oldid=1384603490"
+      }
+    ]
   },
   {
     "source": "satellites",
@@ -2481,7 +2661,13 @@
     "source": "oil-lamp",
     "target": "candle",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Candle",
+        "url": "https://en.wikipedia.org/w/index.php?title=Candle&oldid=1386051323#History"
+      }
+    ]
   },
   {
     "source": "candle",
@@ -2499,7 +2685,13 @@
     "source": "gas-lighting",
     "target": "incandescent-bulb",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Gas lighting",
+        "url": "https://en.wikipedia.org/w/index.php?title=Gas_lighting&oldid=1387889905#Types_of_lighting_instruments"
+      }
+    ]
   },
   {
     "source": "incandescent-bulb",
@@ -2757,13 +2949,25 @@
     "source": "welding",
     "target": "brazing",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Brazing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Brazing&oldid=1391455039"
+      }
+    ]
   },
   {
     "source": "welding",
     "target": "soldering",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Welding",
+        "url": "https://en.wikipedia.org/w/index.php?title=Welding&oldid=1392882668"
+      }
+    ]
   },
   {
     "source": "charcoal",
@@ -2865,7 +3069,13 @@
     "source": "induction-heating",
     "target": "plasma-torch",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Inductively coupled plasma",
+        "url": "https://en.wikipedia.org/w/index.php?title=Inductively_coupled_plasma&oldid=1306796851"
+      }
+    ]
   },
   {
     "source": "laser",
@@ -2883,13 +3093,25 @@
     "source": "human-power",
     "target": "animal-power",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Horse mill",
+        "url": "https://en.wikipedia.org/w/index.php?title=Horse_mill&oldid=1345667913#History"
+      }
+    ]
   },
   {
     "source": "animal-power",
     "target": "water-wheel",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Water wheel",
+        "url": "https://en.wikipedia.org/w/index.php?title=Water_wheel&oldid=1385065013#History"
+      }
+    ]
   },
   {
     "source": "water-wheel",
@@ -3021,7 +3243,13 @@
     "source": "power-plant",
     "target": "smart-grid",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Smart grid",
+        "url": "https://en.wikipedia.org/w/index.php?title=Smart_grid&oldid=1392241117#Historical_development_of_the_electricity_grid"
+      }
+    ]
   },
   {
     "source": "batteries",
@@ -3039,7 +3267,13 @@
     "source": "lead-acid-battery",
     "target": "nickel-cadmium-battery",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Nickel–cadmium battery",
+        "url": "https://en.wikipedia.org/w/index.php?title=Nickel%E2%80%93cadmium_battery&oldid=1391694896#History"
+      }
+    ]
   },
   {
     "source": "nickel-cadmium-battery",
@@ -3087,7 +3321,13 @@
     "source": "grid",
     "target": "hydropower",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Hydroelectricity",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hydroelectricity&oldid=1391637097#Wind_power"
+      }
+    ]
   },
   {
     "source": "hydropower",
@@ -3141,7 +3381,13 @@
     "source": "solar",
     "target": "photovoltaic",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Photovoltaics",
+        "url": "https://en.wikipedia.org/w/index.php?title=Photovoltaics&oldid=1392086252#History"
+      }
+    ]
   },
   {
     "source": "solar",
@@ -3243,7 +3489,13 @@
     "source": "hydrogen-fuel",
     "target": "hydrogen-economy",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Hydrogen economy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hydrogen_economy&oldid=1392522050"
+      }
+    ]
   },
   {
     "source": "nuclear",
@@ -3285,7 +3537,13 @@
     "source": "fission",
     "target": "thermonuclear",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "History of the Teller–Ulam design",
+        "url": "https://en.wikipedia.org/w/index.php?title=History_of_the_Teller%E2%80%93Ulam_design&oldid=1387467177#Teller's_%22Super%22"
+      }
+    ]
   },
   {
     "source": "thermonuclear",
@@ -3375,7 +3633,13 @@
     "source": "electricity",
     "target": "rectifier",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Rectifier",
+        "url": "https://en.wikipedia.org/w/index.php?title=Rectifier&oldid=1367200865"
+      }
+    ]
   },
   {
     "source": "rectifier",
@@ -3417,7 +3681,13 @@
     "source": "electricity",
     "target": "voltage-regulator",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Voltage regulator",
+        "url": "https://en.wikipedia.org/w/index.php?title=Voltage_regulator&oldid=1392540554"
+      }
+    ]
   },
   {
     "source": "electric-motor",
@@ -3459,13 +3729,25 @@
     "source": "lithium-ion-battery",
     "target": "wireless-charging",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Power Supply Analysis for a Historical Trolley Battery Trailer with Wireless Charging and Battery Swap Technologies",
+        "url": "https://doi.org/10.3390/app152010947"
+      }
+    ]
   },
   {
     "source": "lithium-ion-battery",
     "target": "fast-charging",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Lithium-ion battery",
+        "url": "https://en.wikipedia.org/w/index.php?title=Lithium-ion_battery&oldid=1393061776#Performance"
+      }
+    ]
   },
   {
     "source": "solar",
@@ -3657,7 +3939,13 @@
     "source": "metallurgy",
     "target": "tongs",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Blacksmith",
+        "url": "https://en.wikipedia.org/w/index.php?title=Blacksmith&oldid=1391051158#Blacksmith's_striker"
+      }
+    ]
   },
   {
     "source": "forge-hammer",
@@ -3693,7 +3981,13 @@
     "source": "screw-cutter",
     "target": "turret-lathe",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Turret lathe",
+        "url": "https://en.wikipedia.org/w/index.php?title=Turret_lathe&oldid=1390471537#History"
+      }
+    ]
   },
   {
     "source": "machine-tools",
@@ -3783,7 +4077,13 @@
     "source": "electricity",
     "target": "edm",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Electrical discharge machining",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electrical_discharge_machining&oldid=1389081487#Generalities"
+      }
+    ]
   },
   {
     "source": "plasma-torch",
@@ -3813,7 +4113,13 @@
     "source": "pneumatic-tool",
     "target": "nail-gun",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Nail gun",
+        "url": "https://en.wikipedia.org/w/index.php?title=Nail_gun&oldid=1393011528#Pneumatic"
+      }
+    ]
   },
   {
     "source": "lever",
@@ -3873,13 +4179,25 @@
     "source": "square",
     "target": "protractor",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Combination square",
+        "url": "https://en.wikipedia.org/w/index.php?title=Combination_square&oldid=1345201480#Heads"
+      }
+    ]
   },
   {
     "source": "compass-tool",
     "target": "divider",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Compass (drawing tool)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Compass_(drawing_tool)&oldid=1382998128#Uses"
+      }
+    ]
   },
   {
     "source": "screw",
@@ -4041,7 +4359,13 @@
     "source": "water-wheel",
     "target": "pump",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Machine de Marly",
+        "url": "https://en.wikipedia.org/w/index.php?title=Machine_de_Marly&oldid=1349638308"
+      }
+    ]
   },
   {
     "source": "pump",
@@ -4125,7 +4449,13 @@
     "source": "assembly-line",
     "target": "industrial-robot",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Unimate",
+        "url": "https://en.wikipedia.org/w/index.php?title=Unimate&oldid=1389401638#History"
+      }
+    ]
   },
   {
     "source": "cnc-machine",
@@ -4173,13 +4503,25 @@
     "source": "antiseptic",
     "target": "sterilization",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Asepsis",
+        "url": "https://en.wikipedia.org/w/index.php?title=Asepsis&oldid=1386991454"
+      }
+    ]
   },
   {
     "source": "medicine",
     "target": "blood-transfusion",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Blood transfusion",
+        "url": "https://en.wikipedia.org/w/index.php?title=Blood_transfusion&oldid=1391489350#Animal_blood"
+      }
+    ]
   },
   {
     "source": "blood-transfusion",
@@ -4191,7 +4533,13 @@
     "source": "medicine",
     "target": "dialysis",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Willem Johan Kolff",
+        "url": "https://en.wikipedia.org/w/index.php?title=Willem_Johan_Kolff&oldid=1366036134#Netherlands"
+      }
+    ]
   },
   {
     "source": "medicine",
@@ -4221,13 +4569,25 @@
     "source": "electricity",
     "target": "ecg",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Electrocardiography",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electrocardiography&oldid=1392103475"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "eeg",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Electroencephalography",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electroencephalography&oldid=1390283089"
+      }
+    ]
   },
   {
     "source": "medicine",
@@ -4299,7 +4659,13 @@
     "source": "x-ray",
     "target": "pet-scan",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "PET–CT",
+        "url": "https://en.wikipedia.org/w/index.php?title=PET%E2%80%93CT&oldid=1374834180"
+      }
+    ]
   },
   {
     "source": "electricity",
@@ -4341,7 +4707,13 @@
     "source": "medicine",
     "target": "neuroplasticity",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Neuroplasticity",
+        "url": "https://en.wikipedia.org/w/index.php?title=Neuroplasticity&oldid=1391910974#Treatment_of_brain_damage"
+      }
+    ]
   },
   {
     "source": "genetics",
@@ -4395,7 +4767,13 @@
     "source": "microscope",
     "target": "spectroscopy",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Raman microscope",
+        "url": "https://en.wikipedia.org/w/index.php?title=Raman_microscope&oldid=1388890331"
+      }
+    ]
   },
   {
     "source": "spectroscopy",
@@ -4407,7 +4785,13 @@
     "source": "germ-theory",
     "target": "culture-media",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Robert Koch",
+        "url": "https://en.wikipedia.org/w/index.php?title=Robert_Koch&oldid=1392883981"
+      }
+    ]
   },
   {
     "source": "culture-media",
@@ -4611,25 +4995,49 @@
     "source": "medicine",
     "target": "statins",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Statin",
+        "url": "https://en.wikipedia.org/w/index.php?title=Statin&oldid=1389282773"
+      }
+    ]
   },
   {
     "source": "medicine",
     "target": "ssri",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Selective serotonin reuptake inhibitor",
+        "url": "https://en.wikipedia.org/w/index.php?title=Selective_serotonin_reuptake_inhibitor&oldid=1392064707"
+      }
+    ]
   },
   {
     "source": "medicine",
     "target": "contraceptive",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Combined oral contraceptive pill",
+        "url": "https://en.wikipedia.org/w/index.php?title=Combined_oral_contraceptive_pill&oldid=1390210774#Progesterone_to_prevent_ovulation"
+      }
+    ]
   },
   {
     "source": "medicine",
     "target": "ivf",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "In vitro fertilisation",
+        "url": "https://en.wikipedia.org/w/index.php?title=In_vitro_fertilisation&oldid=1392671008#History"
+      }
+    ]
   },
   {
     "source": "breeding",
@@ -4923,7 +5331,13 @@
     "source": "electricity",
     "target": "x-ray",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "X-ray",
+        "url": "https://en.wikipedia.org/w/index.php?title=X-ray&oldid=1392954163#Pre-R%C3%B6ntgen_observations_and_research"
+      }
+    ]
   },
   {
     "source": "electricity",
@@ -4947,7 +5361,13 @@
     "source": "blast-furnace",
     "target": "reverberatory-furnace",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Reverberatory furnace",
+        "url": "https://en.wikipedia.org/w/index.php?title=Reverberatory_furnace&oldid=1392533125#History"
+      }
+    ]
   },
   {
     "source": "reverberatory-furnace",
@@ -5133,7 +5553,13 @@
     "source": "combustion",
     "target": "cogeneration",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Cogeneration",
+        "url": "https://en.wikipedia.org/w/index.php?title=Cogeneration&oldid=1390974369"
+      }
+    ]
   },
   {
     "source": "generator",
@@ -5493,7 +5919,13 @@
     "source": "transistor",
     "target": "ssd",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Solid-state drive",
+        "url": "https://en.wikipedia.org/w/index.php?title=Solid-state_drive&oldid=1391067481#Architecture_and_function"
+      }
+    ]
   },
   {
     "source": "computing",
@@ -5745,7 +6177,13 @@
     "source": "computing",
     "target": "http",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "HTTP",
+        "url": "https://en.wikipedia.org/w/index.php?title=HTTP&oldid=1387502762#History"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -5805,7 +6243,13 @@
     "source": "internet",
     "target": "css",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "CSS",
+        "url": "https://en.wikipedia.org/w/index.php?title=CSS&oldid=1392712981#History"
+      }
+    ]
   },
   {
     "source": "computing",
@@ -5823,7 +6267,13 @@
     "source": "internet",
     "target": "javascript",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "JavaScript",
+        "url": "https://en.wikipedia.org/w/index.php?title=JavaScript&oldid=1389035408#Creation_at_Netscape"
+      }
+    ]
   },
   {
     "source": "computing",
@@ -6069,7 +6519,13 @@
     "source": "internet",
     "target": "linux",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Linux",
+        "url": "https://en.wikipedia.org/w/index.php?title=Linux&oldid=1392541307#Overview"
+      }
+    ]
   },
   {
     "source": "computing",
@@ -6099,7 +6555,13 @@
     "source": "computing",
     "target": "macos",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "MacOS",
+        "url": "https://en.wikipedia.org/w/index.php?title=MacOS&oldid=1390002288"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -6147,7 +6609,13 @@
     "source": "computing",
     "target": "relational-database",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Edgar F. Codd",
+        "url": "https://en.wikipedia.org/w/index.php?title=Edgar_F._Codd&oldid=1386172667"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -6159,7 +6627,13 @@
     "source": "computing",
     "target": "sql",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "SQL",
+        "url": "https://en.wikipedia.org/w/index.php?title=SQL&oldid=1391036956#History"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -6171,13 +6645,25 @@
     "source": "internet",
     "target": "nosql",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "NoSQL",
+        "url": "https://en.wikipedia.org/w/index.php?title=NoSQL&oldid=1389935252"
+      }
+    ]
   },
   {
     "source": "www",
     "target": "nosql",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "NoSQL",
+        "url": "https://en.wikipedia.org/w/index.php?title=NoSQL&oldid=1389935252"
+      }
+    ]
   },
   {
     "source": "computing",
@@ -6225,13 +6711,25 @@
     "source": "internet",
     "target": "hadoop",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Apache Nutch",
+        "url": "https://en.wikipedia.org/w/index.php?title=Apache_Nutch&oldid=1388533427#History"
+      }
+    ]
   },
   {
     "source": "www",
     "target": "hadoop",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Apache Nutch",
+        "url": "https://en.wikipedia.org/w/index.php?title=Apache_Nutch&oldid=1388533427#History"
+      }
+    ]
   },
   {
     "source": "internet",
@@ -6333,7 +6831,13 @@
     "source": "www",
     "target": "json-format",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "JSON",
+        "url": "https://en.wikipedia.org/w/index.php?title=JSON&oldid=1388817954#History"
+      }
+    ]
   },
   {
     "source": "computing",
@@ -6357,7 +6861,13 @@
     "source": "internet",
     "target": "git",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Git",
+        "url": "https://en.wikipedia.org/w/index.php?title=Git&oldid=1393070193#Design"
+      }
+    ]
   },
   {
     "source": "www",
@@ -6387,7 +6897,13 @@
     "source": "internet",
     "target": "version-control",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Version control",
+        "url": "https://en.wikipedia.org/w/index.php?title=Version_control&oldid=1390247309#History"
+      }
+    ]
   },
   {
     "source": "computing",
@@ -6411,7 +6927,13 @@
     "source": "eniac",
     "target": "debugger",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "ENIAC",
+        "url": "https://en.wikipedia.org/w/index.php?title=ENIAC&oldid=1392977256#Programming"
+      }
+    ]
   },
   {
     "source": "computing",
@@ -6447,7 +6969,13 @@
     "source": "bone-tools",
     "target": "tanning",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Bone tool",
+        "url": "https://en.wikipedia.org/w/index.php?title=Bone_tool&oldid=1377364452"
+      }
+    ]
   },
   {
     "source": "parchment",
@@ -6465,7 +6993,13 @@
     "source": "portland-cement",
     "target": "reinforced-concrete",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Concrete",
+        "url": "https://en.wikipedia.org/w/index.php?title=Concrete&oldid=1392466282#Composition"
+      }
+    ]
   },
   {
     "source": "plastics",
@@ -6609,25 +7143,49 @@
     "source": "oligarchy",
     "target": "democracy",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Athenian democracy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Athenian_democracy&oldid=1386291392#Development"
+      }
+    ]
   },
   {
     "source": "oligarchy",
     "target": "republic",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Roman Republic",
+        "url": "https://en.wikipedia.org/w/index.php?title=Roman_Republic&oldid=1393008865"
+      }
+    ]
   },
   {
     "source": "republic",
     "target": "democracy",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Republic",
+        "url": "https://en.wikipedia.org/w/index.php?title=Republic&oldid=1392519704#United_States"
+      }
+    ]
   },
   {
     "source": "money",
     "target": "republic",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Roman currency",
+        "url": "https://en.wikipedia.org/w/index.php?title=Roman_currency&oldid=1384896045#Roman_Republic%3A_c._500_%26ndash%3B_27_BC"
+      }
+    ]
   },
   {
     "source": "magna-carta",
@@ -6663,13 +7221,25 @@
     "source": "corporations",
     "target": "stock-market",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Stock exchange",
+        "url": "https://en.wikipedia.org/w/index.php?title=Stock_exchange&oldid=1391083749#Facilitating_company_growth"
+      }
+    ]
   },
   {
     "source": "stock-market",
     "target": "futures-market",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Futures contract",
+        "url": "https://en.wikipedia.org/w/index.php?title=Futures_contract&oldid=1390636786"
+      }
+    ]
   },
   {
     "source": "stock-exchange",
@@ -6681,7 +7251,13 @@
     "source": "banking",
     "target": "stock-exchange",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Stock market",
+        "url": "https://en.wikipedia.org/w/index.php?title=Stock_market&oldid=1388027427#History"
+      }
+    ]
   },
   {
     "source": "derivatives",
@@ -6699,7 +7275,13 @@
     "source": "credit-card",
     "target": "debit-card",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Debit card",
+        "url": "https://en.wikipedia.org/w/index.php?title=Debit_card&oldid=1392620371#Canada"
+      }
+    ]
   },
   {
     "source": "atm",
@@ -6753,7 +7335,13 @@
     "source": "monarchy",
     "target": "courier",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Chapar Khaneh",
+        "url": "https://en.wikipedia.org/w/index.php?title=Chapar_Khaneh&oldid=1310921109"
+      }
+    ]
   },
   {
     "source": "magazine",
@@ -6777,13 +7365,25 @@
     "source": "joint-stock-company",
     "target": "stock-market",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Joint-stock company",
+        "url": "https://en.wikipedia.org/w/index.php?title=Joint-stock_company&oldid=1392802656#Europe"
+      }
+    ]
   },
   {
     "source": "time-zone",
     "target": "standardization",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Standard time",
+        "url": "https://en.wikipedia.org/w/index.php?title=Standard_time&oldid=1386002411#History_of_standard_time"
+      }
+    ]
   },
   {
     "source": "observatory",
@@ -6843,13 +7443,25 @@
     "source": "radio-telescope",
     "target": "space-telescope",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Spektr-R",
+        "url": "https://en.wikipedia.org/w/index.php?title=Spektr-R&oldid=1391193438#History_of_the_project"
+      }
+    ]
   },
   {
     "source": "x-ray-telescope",
     "target": "space-telescope",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "X-ray telescope",
+        "url": "https://en.wikipedia.org/w/index.php?title=X-ray_telescope&oldid=1387404017#History_of_X-ray_telescopes"
+      }
+    ]
   },
   {
     "source": "gamma-ray-telescope",
@@ -6867,13 +7479,25 @@
     "source": "x-ray-telescope",
     "target": "gamma-ray-telescope",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Compton Gamma Ray Observatory",
+        "url": "https://en.wikipedia.org/w/index.php?title=Compton_Gamma_Ray_Observatory&oldid=1388916741"
+      }
+    ]
   },
   {
     "source": "spectrograph",
     "target": "interferometry",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Interferometry",
+        "url": "https://en.wikipedia.org/w/index.php?title=Interferometry&oldid=1390544194#Physics_and_astronomy"
+      }
+    ]
   },
   {
     "source": "redshift",
@@ -7011,7 +7635,13 @@
     "source": "gps",
     "target": "iss",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Three Years of Global Positioning System Experience on International Space Station",
+        "url": "https://ntrs.nasa.gov/citations/20060045063"
+      }
+    ]
   },
   {
     "source": "space-stations",
@@ -7149,7 +7779,13 @@
     "source": "gps",
     "target": "dragon-capsule",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "SpaceX COTS Demo Flight 2",
+        "url": "https://en.wikipedia.org/w/index.php?title=SpaceX_COTS_Demo_Flight_2&oldid=1389525332#Flight_day_1%2C_launch_(22_May)"
+      }
+    ]
   },
   {
     "source": "space-stations",
@@ -7167,7 +7803,13 @@
     "source": "gps",
     "target": "orion",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Absolute Navigation Performance of the Orion Exploration Fight Test 1",
+        "url": "https://ntrs.nasa.gov/citations/20160001440"
+      }
+    ]
   },
   {
     "source": "space-stations",
@@ -7251,7 +7893,13 @@
     "source": "rocketry",
     "target": "ion-thruster",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Robert H. Goddard",
+        "url": "https://en.wikipedia.org/w/index.php?title=Robert_H._Goddard&oldid=1392722268#Early_rocketry_research"
+      }
+    ]
   },
   {
     "source": "satellites",
@@ -7305,7 +7953,13 @@
     "source": "dartmouth-conference",
     "target": "lisp",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "John McCarthy (computer scientist)",
+        "url": "https://en.wikipedia.org/w/index.php?title=John_McCarthy_(computer_scientist)&oldid=1385694682"
+      }
+    ]
   },
   {
     "source": "symbolic-ai",
@@ -7383,7 +8037,13 @@
     "source": "cnn",
     "target": "batch-normalization",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Inception (deep learning architecture)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Inception_(deep_learning_architecture)&oldid=1388590136#Inception_v2"
+      }
+    ]
   },
   {
     "source": "cnn",
@@ -7611,7 +8271,13 @@
     "source": "satellites",
     "target": "hubble",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Hubble Space Telescope",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hubble_Space_Telescope&oldid=1392874191"
+      }
+    ]
   },
   {
     "source": "stock-market",
@@ -7839,7 +8505,13 @@
     "source": "nuclear",
     "target": "inertial-confinement",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Inertial confinement fusion",
+        "url": "https://en.wikipedia.org/w/index.php?title=Inertial_confinement_fusion&oldid=1392995529#Thermonuclear_devices"
+      }
+    ]
   },
   {
     "source": "electricity",
@@ -7869,7 +8541,13 @@
     "source": "grid",
     "target": "voltage-regulator",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Voltage regulator",
+        "url": "https://en.wikipedia.org/w/index.php?title=Voltage_regulator&oldid=1392540554"
+      }
+    ]
   },
   {
     "source": "batteries",
@@ -7881,7 +8559,13 @@
     "source": "electric-motor",
     "target": "heat-pump",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Heat pump",
+        "url": "https://en.wikipedia.org/w/index.php?title=Heat_pump&oldid=1391638588"
+      }
+    ]
   },
   {
     "source": "thermoelectric",
@@ -7911,7 +8595,13 @@
     "source": "wireless-charging",
     "target": "fast-charging",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Qi (standard)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Qi_(standard)&oldid=1392257412#Features_and_specifications"
+      }
+    ]
   },
   {
     "source": "file",
@@ -7983,7 +8673,13 @@
     "source": "planer",
     "target": "shaper",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Planer (metalworking)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Planer_(metalworking)&oldid=1314166556"
+      }
+    ]
   },
   {
     "source": "drill-press",
@@ -8037,7 +8733,13 @@
     "source": "circular-saw",
     "target": "bandsaw",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Bandsaw",
+        "url": "https://en.wikipedia.org/w/index.php?title=Bandsaw&oldid=1376528078#Timber_cutting"
+      }
+    ]
   },
   {
     "source": "drill-press",
@@ -8049,7 +8751,13 @@
     "source": "machine-tools",
     "target": "hydraulic-press",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Hydraulic press",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hydraulic_press&oldid=1372779595"
+      }
+    ]
   },
   {
     "source": "screw-press",
@@ -8079,7 +8787,13 @@
     "source": "micrometer",
     "target": "milling-machine",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Micrometer (device)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Micrometer_(device)&oldid=1383763912#Specialized_types"
+      }
+    ]
   },
   {
     "source": "divider",
@@ -8133,13 +8847,25 @@
     "source": "germ-theory",
     "target": "sterilization",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Asepsis",
+        "url": "https://en.wikipedia.org/w/index.php?title=Asepsis&oldid=1386991454#History"
+      }
+    ]
   },
   {
     "source": "blood-transfusion",
     "target": "centrifuge",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Packed red blood cells",
+        "url": "https://en.wikipedia.org/w/index.php?title=Packed_red_blood_cells&oldid=1370495399#Collection_and_Processing"
+      }
+    ]
   },
   {
     "source": "germ-theory",
@@ -8175,7 +8901,13 @@
     "source": "dna-sequencing",
     "target": "targeted-therapy",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Cancer genome sequencing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Cancer_genome_sequencing&oldid=1388206934#The_Complexity_and_Biology_of_Cancer"
+      }
+    ]
   },
   {
     "source": "genetics",
@@ -8199,7 +8931,13 @@
     "source": "crop-rotation",
     "target": "fertilizer",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Crop rotation",
+        "url": "https://en.wikipedia.org/w/index.php?title=Crop_rotation&oldid=1392802337#Modern_developments"
+      }
+    ]
   },
   {
     "source": "plastics",
@@ -8367,7 +9105,13 @@
     "source": "crispr",
     "target": "mrna",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Messenger RNA",
+        "url": "https://en.wikipedia.org/w/index.php?title=Messenger_RNA&oldid=1390336999#Applications"
+      }
+    ]
   },
   {
     "source": "printing",
@@ -8457,7 +9201,13 @@
     "source": "hearth",
     "target": "oil-lamp",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Oil lamp",
+        "url": "https://en.wikipedia.org/w/index.php?title=Oil_lamp&oldid=1389477537#India"
+      }
+    ]
   },
   {
     "source": "beacon",
@@ -8529,7 +9279,13 @@
     "source": "cnc-mill",
     "target": "robotics",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Robot",
+        "url": "https://en.wikipedia.org/w/index.php?title=Robot&oldid=1392822971"
+      }
+    ]
   },
   {
     "source": "cnc-lathe",
@@ -8595,7 +9351,13 @@
     "source": "router-network",
     "target": "5g",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "5G network slicing",
+        "url": "https://en.wikipedia.org/w/index.php?title=5G_network_slicing&oldid=1390380653#Infrastructure_layer"
+      }
+    ]
   },
   {
     "source": "tcp-ip",
@@ -8631,6 +9393,12 @@
     "source": "radiotherapy",
     "target": "chemotherapy",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Radiation therapy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Radiation_therapy&oldid=1392252453"
+      }
+    ]
   }
 ]
