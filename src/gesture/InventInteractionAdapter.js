@@ -175,7 +175,7 @@ export class InventInteractionAdapter {
   handleRotate(event) {
     if (this.isMouseMoving) return;
     if (this.platform.rotate) {
-      this.platform.rotate(event.payload.rotation || event.payload.deltaX);
+      this.platform.rotate(event.payload?.rotation || event.payload?.deltaX || 0);
     }
   }
 
