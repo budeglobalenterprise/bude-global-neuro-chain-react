@@ -5,7 +5,7 @@ English | [தமிழ்](./i18n/README_TA.md) | [हिन्दी](./i18n/R
 > **From Primitive Fire to Universal Intelligence: The Neural Blueprint of Human Ingenuity**
 > **Innovation Network Visualization Platform**
 
-[![React](https://img.shields.io/badge/React-18.2-61DAFB?logo=react)](https://reactjs.org/) [![Vite](https://img.shields.io/badge/Vite-5.0-646CFF?logo=vite)](https://vitejs.dev/) [![D3](https://img.shields.io/badge/D3-7.8-F9A03C?logo=d3.js)](https://d3js.org/) [![TypeScript](https://img.shields.io/badge/TypeScript-Yes-3178C6?logo=typescript)](https://www.typescriptlang.org/) [![License: GPL](https://img.shields.io/badge/License-GPL-yellow.svg)](https://opensource.org/licenses/MIT) [![Live Demo](https://img.shields.io/badge/Demo-Live-00C853)](https://invent.budeglobal.in/) [![Open Source](https://img.shields.io/badge/Open%20Source-❤-red)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react) [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/issues) [![Good First Issues](https://img.shields.io/badge/Good%20First%20Issues-Available-blue)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/issues?q=is%3Aissue+label%3A%22good+first+issue%22)
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://reactjs.org/) [![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite)](https://vitejs.dev/) [![License: GPL](https://img.shields.io/badge/License-GPL--3.0-yellow.svg)](LICENSE) [![Live Demo](https://img.shields.io/badge/Demo-Live-00C853)](https://invent.budeglobal.in/) [![Open Source](https://img.shields.io/badge/Open%20Source-❤-red)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react) [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/issues) [![Good First Issues](https://img.shields.io/badge/Good%20First%20Issues-Available-blue)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/issues?q=is%3Aissue+label%3A%22good+first+issue%22)
 
 <p align="center">
   <a href="https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/stargazers">
@@ -22,19 +22,19 @@ Interactive visualization of human innovation as a non-linear network, showing h
 
 ![Neuro Chain Universe](public/images/neuro-chain-preview.png)
 
-## 🚀 Latest Upgrades: "Iron Man" Tier Interaction
+## 🚀 Hand Gesture Control (Beta)
 
-The platform now features a professional-grade gesture interaction layer, allowing users to navigate the universe of innovation with cinematic precision.
+Navigate the network with your webcam. Turn it on under ⚙️ View Settings → Hand Gestures.
 
-| Zero-Lag Precision                                                 | Futuristic HUD                                 |
+| Hand Gestures                                                      | Futuristic HUD                                 |
 | :----------------------------------------------------------------- | :--------------------------------------------- |
 | ![Hand Gestures in Action](public/images/hand_gestures_action.png) | ![HUD Preview](public/images/hud_preview.png)  |
 | _Pre-trained gesture recognition, frame-throttled for smoothness_  | _Real-time landmark tracking & scanning lines_ |
 
 ### Key interaction Features:
 
-- **Zero-Touch Navigation**: Pan, Zoom, and Rotate the 3D network with simple hand signs.
-- **Dynamic LOD (Level of Detail)**: Intelligent rendering simplification during active movement for 60FPS thread safety.
+- **Zero-Touch Navigation**: Pan, zoom and select in the network with simple hand signs.
+- **Dynamic LOD (Level of Detail)**: Draws fewer links and no glow while a gesture is moving the view.
 - **Background Intelligence**: Pre-trained MediaPipe `GestureRecognizer` (Tasks-Vision) classifies named hand gestures, frame-throttled (~24fps) to stay smooth. Gesture scoring, smoothing and the state machine run in a dedicated **Web Worker** to keep that work off the render path.
 - **Cinematic Feedback**: High-tech HUD with scanning effects, lock-on crosshairs, and spatial ripples on intent execution.
 
@@ -42,10 +42,11 @@ The platform now features a professional-grade gesture interaction layer, allowi
 
 ## 📊 Live Network Statistics
 
-- **715 Innovations** from primitive tools to AGI.
-- **1,817 Connections** showing technological dependencies.
-- **9 High-Density Clusters** (Computing, Medicine, Energy, etc.)
-- **2.5 Density Factor** representing the complexity of human ingenuity.
+- **704 innovations** from stone tools to AGI
+- **890 connections** showing how they influenced each other
+- **9 clusters** (information, biology, energy and more)
+
+This data is a work in progress. 116 innovations have no date yet, and connections don't cite sources. Treat paths as a starting point for research, not as proof of historical cause. `npm run check:data -- --verbose` lists what needs review.
 
 ---
 
@@ -57,7 +58,7 @@ The platform now features a professional-grade gesture interaction layer, allowi
 - [What This Is](#what-this-is)
 - [Why It Matters](#why-it-matters)
 - [Features](#features)
-- [Core Features](#core-features)
+- [How It Works](#how-it-works)
 - [Getting Started](#getting-started)
 - [Project Structure](#project-structure)
 - [How to Use](#how-to-use)
@@ -118,55 +119,32 @@ This project makes those relationships visible. It's for anyone curious about ho
 
 ## 🚀 Features
 
-- **Smart Search**: Real-time node search with instant camera focus
-- **Pixel-Perfect Conversion**: 1:1 visual fidelity from the original HTML implementation
-- **Data-Driven**: All invention data separated into JSON files for easy editing
-- **Interactive Canvas**: Pan, zoom, and explore the innovation network
-- **Live Data Editor**: Edit nodes, edges, clusters, and descriptions in real-time
-- **Performance Optimized**: Memoization, efficient rendering, scales to 10k+ nodes
-- **100% Static**: No server required, deploys anywhere
-- **SEO Ready**: Comprehensive meta tags for search engines and social media
-- **Mobile Responsive**: Optimized for all screen sizes
-- **Gesture Control**: Zero-touch interaction using webcam hand tracking (MediaPipe)
+- **Path finder**: Pick two innovations and see the chain that links them, such as Fire → Cooking → Agriculture → Selective Breeding → Genetics → CRISPR
+- **Dependency tracing**: Select an innovation to see what it was built on and what it led to
+- **Timeline**: Play history from the first stone tools to today
+- **Share links**: Copy a link that restores the innovation or path, year and zoom
+- **Search**: Find an innovation and move the camera to it
+- **13 themes** with force-directed, grid and radial layouts
+- **Live data editor**: Edit the JSON in the browser, with validation
+- **Export**: PNG, SVG and JSON
+- **Gesture control (beta)**: Webcam hand tracking with MediaPipe, processed on your device
+- **100% static**: No server required
 
 ---
 
-## Core Features
+## How It Works
 
-### Visual Intelligence
-
-- **Dynamic Signal Propagation** - Click any node to watch knowledge transmission along historical connections
-- **Multi-Physics Layout Engine** - Switch between force-directed, radial, and temporal layouts in real-time
-- **12 Visualization Themes** - Custom visual paradigms including Neuro, Cyberpunk, Cosmos, and Blueprint
-- **Real-time Editing** - Modify nodes, edges, and clusters without restarting the application
-
-### Data Architecture
-
-- **JSON-Based Knowledge Graph** - Entire history stored in editable, version-controlled JSON files
-- **Schema-Driven Evolution** - Extensible metadata system for temporal, geospatial, and impact analysis
-- **Import/Export Standards** - Compatible with CSV, GraphML, and Neo4j formats
-- **Live Data Editor** - In-browser JSON editor with validation and preview
-
-### Performance & Scalability
-
-- **Canvas 2D Rendering** - Smooth at the current ~715-node / ~1.8k-edge dataset; physics sleeps once the layout settles to avoid idle CPU burn
-- **Spatial-Hash Physics** - Grid-based repulsion (O(N)) instead of naive O(N²)
-- **Memoized Components** - React optimization for 60fps interactions
-- **Self-Contained Engine** - Physics and rendering built in-house (no graph-layout dependency)
-
-### Research Capabilities
-
-- **Temporal Filtering** - Isolate innovations by century or technological era
-- **Dependency Analysis** - Visualize forward and backward technological links
-- **Impact Scoring** - Algorithmic assessment of innovation significance
-- **Pathfinding Algorithms** - Discover shortest knowledge paths between domains
+- **Canvas 2D rendering** in a single animation loop. The camera lives outside React state, so panning never re-renders the interface.
+- **Viewport culling and level of detail**: only what is on screen is drawn, and the strongest links are kept when zoomed out.
+- **Built-in physics** with a spatial hash for repulsion. The layout cools down and then sleeps to save CPU.
+- **Plain JSON data** in `src/data`, checked in CI.
 
 ## Getting Started
 
 ### Prerequisites
 
-- Node.js (v16 or higher recommended)
-- npm or yarn
+- Node.js 20.19+ or 22.12+
+- npm
 
 ### Installation
 
@@ -190,9 +168,16 @@ npm run build
 
 # Preview production build
 npm run preview
+
+# Lint, test and check the data
+npm run lint
+npm test
+npm run check:data
 ```
 
-Open your browser to `http://localhost:5173` and start exploring.
+The first run downloads the hand gesture model (about 8 MB), so it needs an internet connection.
+
+Open your browser to `http://localhost:3000` and start exploring.
 
 ---
 
@@ -210,12 +195,16 @@ bude-global-neuro-chain-react/
 │   │   ├── ClusterView.jsx
 │   │   ├── DataEditor.jsx
 │   │   ├── Controls.jsx
-│   │   └── Tooltip.jsx
+│   │   ├── PathFinder.jsx
+│   │   ├── TimelineControl.jsx
+│   │   └── ...
 │   ├── data/                # JSON data files
 │   │   ├── clusters.json    # 9 cluster definitions
-│   │   ├── nodes.json       # 78 invention nodes
-│   │   ├── edges.json       # 113 connections
+│   │   ├── nodes.json       # innovation nodes
+│   │   ├── edges.json       # connections
 │   │   └── descriptions.json # Cluster descriptions
+│   ├── gesture/             # Webcam gesture control
+│   ├── utils/               # Graph queries, export, culling
 │   ├── styles/              # CSS modules
 │   ├── App.jsx              # Main application
 │   └── main.jsx             # Entry point
@@ -232,11 +221,14 @@ bude-global-neuro-chain-react/
 - **Mouse drag** — pan around the canvas
 - **Mouse wheel** — zoom in and out
 - **Hover over nodes** — see tooltips with details
+- **Click a node** — see what it was built on and what it led to
 - **Click legend items** — focus on specific clusters
 - **⟲ button** — reset view to origin
 - **⏸/▶ button** — pause/resume animation
-- **↓ button** — export all data as JSON
-- **📹 button** — toggle camera preview for Gesture Control
+- **⏳ button** — open the timeline
+- **🧭 button** — find a path between two innovations
+- **↓ button** — export PNG, SVG or JSON, or copy a share link
+- **Keyboard** — Ctrl+K search, Space pause, R reset, arrows pan, Esc close, ? help
 - **Gesture Status** — click the status badge to open the "How it Works" guide
 
 ### Editing Data
@@ -274,7 +266,10 @@ All changes are validated before being applied.
     "cluster": "cluster_id",
     "x": 0,
     "y": 0,
-    "size": 16
+    "size": 16,
+    "year": -3500, // optional, negative for BCE
+    "description": "Text", // optional
+    "wikiUrl": "https://..." // optional
   }
 ]
 ```
@@ -286,7 +281,8 @@ All changes are validated before being applied.
   {
     "source": "node_id",
     "target": "node_id",
-    "type": "forward" | "backlink"
+    "type": "forward" | "accelerates" | "backlink",
+    "weight": 7 // 1-10, how strong the influence is
   }
 ]
 ```
@@ -474,7 +470,6 @@ The network structure reveals patterns invisible in traditional timelines: why c
 
 - Memoized components with `React.memo`
 - O(1) node lookups via Map data structures
-- Single `requestAnimationFrame` loop for rendering
 - Code splitting and vendor chunk separation
 - Terser minification for production builds
 
@@ -482,10 +477,12 @@ The network structure reveals patterns invisible in traditional timelines: why c
 
 - DOMPurify sanitization for all HTML content
 - No `eval()` usage
-- CSP-compliant (no inline scripts)
+- Content Security Policy in `index.html` (still allows inline scripts, for analytics)
 - XSS-safe JSON parsing with validation
 
 ## Acknowledgments
+
+Most innovation descriptions come from [Wikipedia](https://www.wikipedia.org/), used under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Special thanks to [@aravind-govindhasamy](https://github.com/aravind-govindhasamy) for their contributions to this project.
 
