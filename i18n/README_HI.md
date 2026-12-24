@@ -5,14 +5,14 @@
 > **आदिम अग्नि से सार्वभौमिक बुद्धिमत्ता तक: मानव सरलता का तंत्रिका खाका**
 > **नवाचार नेटवर्क विज़ुअलाइज़ेशन प्लेटफ़ॉर्म**
 
-[![React](https://img.shields.io/badge/React-18.2-61DAFB?logo=react)](https://reactjs.org/) [![Vite](https://img.shields.io/badge/Vite-5.0-646CFF?logo=vite)](https://vitejs.dev/) [![D3](https://img.shields.io/badge/D3-7.8-F9A03C?logo=d3.js)](https://d3js.org/) [![TypeScript](https://img.shields.io/badge/TypeScript-Yes-3178C6?logo=typescript)](https://www.typescriptlang.org/) [![License: GPL](https://img.shields.io/badge/License-GPL-yellow.svg)](https://opensource.org/licenses/MIT) [![Live Demo](https://img.shields.io/badge/Demo-Live-00C853)](https://invent.budeglobal.in/) [![Open Source](https://img.shields.io/badge/Open%20Source-❤-red)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react) [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/issues) [![Good First Issues](https://img.shields.io/badge/Good%20First%20Issues-Available-blue)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/issues?q=is%3Aissue+label%3A%22good+first+issue%22)
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://reactjs.org/) [![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite)](https://vitejs.dev/) [![License: GPL](https://img.shields.io/badge/License-GPL--3.0-yellow.svg)](../LICENSE) [![Live Demo](https://img.shields.io/badge/Demo-Live-00C853)](https://invent.budeglobal.in/) [![Open Source](https://img.shields.io/badge/Open%20Source-❤-red)](https://github.com/budeglobalenterprise/bude-global-neuro-chain-react) [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen)](https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/issues) [![Good First Issues](https://img.shields.io/badge/Good%20First%20Issues-Available-blue)](https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/issues?q=is%3Aissue+label%3A%22good+first+issue%22)
 
 <p align="center">
-  <a href="https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/stargazers">
-    <img src="https://img.shields.io/github/stars/BUDEGlobalEnterprise/bude-global-neuro-chain-react?style=social" alt="GitHub stars">
+  <a href="https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/stargazers">
+    <img src="https://img.shields.io/github/stars/budeglobalenterprise/bude-global-neuro-chain-react?style=social" alt="GitHub stars">
   </a>
-  <a href="https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/network">
-    <img src="https://img.shields.io/github/forks/BUDEGlobalEnterprise/bude-global-neuro-chain-react?style=social" alt="GitHub forks">
+  <a href="https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/network">
+    <img src="https://img.shields.io/github/forks/budeglobalenterprise/bude-global-neuro-chain-react?style=social" alt="GitHub forks">
   </a>
 </p>
 
@@ -22,20 +22,40 @@
 
 ![Neuro Chain Preview](../public/images/neuro-chain-preview.png)
 
+## 🚀 हाथ के इशारों से नियंत्रण (बीटा)
+
+अपने वेबकैम से नेटवर्क में घूमें। इसे ⚙️ View Settings → Hand Gestures में चालू करें। MediaPipe इशारों की पहचान आपके डिवाइस पर ही करता है।
+
+| हाथ के इशारे | HUD |
+| :-- | :-- |
+| ![हाथ के इशारे](../public/images/hand_gestures_action.png) | ![HUD पूर्वावलोकन](../public/images/hud_preview.png) |
+
+---
+
+## 📊 नेटवर्क के आँकड़े
+
+- पत्थर के औज़ारों से AGI तक **704 नवाचार**
+- **890 कनेक्शन**, जो दिखाते हैं कि उन्होंने एक-दूसरे को कैसे प्रभावित किया
+- **9 क्लस्टर** (सूचना, जीव विज्ञान, ऊर्जा आदि)
+
+इस डेटा पर काम जारी है। 116 नवाचारों की तारीख अभी नहीं है। 890 में से 677 कनेक्शन के साथ संबंध का वर्णन करने वाला स्रोत है, जो लगभग हमेशा Wikipedia का लेख होता है; बाकी 213 का कोई स्रोत नहीं है। स्रोत यह दिखाता है कि दोनों संबंधित हैं, यह नहीं कि एक के कारण दूसरा हुआ। पथों को शोध की शुरुआत मानें, ऐतिहासिक कारण का प्रमाण नहीं।
+
+---
+
 ## 📋 विषय सूची
 
 - [समुदाय](#समुदाय)
 - [प्रेरणा](#प्रेरणा)
-- [Bude Global के बारे में](#bude-global-के-बारे-में)
+- [Bude Global के बारे में](#-bude-global-के-बारे-में)
 - [यह क्या है](#यह-क्या-है)
 - [यह क्यों महत्वपूर्ण है](#यह-क्यों-महत्वपूर्ण-है)
-- [विशेषताएँ](#विशेषताएँ)
-- [मुख्य विशेषताएँ](#मुख्य-विशेषताएँ)
+- [विशेषताएँ](#-विशेषताएँ)
+- [यह कैसे काम करता है](#यह-कैसे-काम-करता-है)
 - [शुरुआत करें](#शुरुआत-करें)
 - [परियोजना संरचना](#परियोजना-संरचना)
 - [उपयोग कैसे करें](#उपयोग-कैसे-करें)
 - [डेटा स्कीमा](#डेटा-स्कीमा)
-- [योगदान](#योगदान)
+- [योगदान](#-योगदान)
 - [डिप्लॉयमेंट](#डिप्लॉयमेंट)
 - [न्यूरो-चेन मॉडल](#न्यूरो-चेन-मॉडल)
 - [तकनीकी नोट्स](#तकनीकी-नोट्स)
@@ -91,43 +111,26 @@ Bude Global जटिल नवाचार नेटवर्क और तक�
 
 ## 🚀 विशेषताएँ
 
-- **स्मार्ट खोज**: तत्काल कैमरा फोकस के साथ रीयल-टाइम नोड खोज
-- **पिक्सेल-परफेक्ट रूपांतरण**: मूल HTML कार्यान्वयन से 1:1 दृश्य निष्ठा
-- **डेटा-ड्रिवन**: सभी आविष्कार डेटा आसान संपादन के लिए JSON फ़ाइलों में अलग किए गए हैं
-- **इंटरैक्टिव कैनवास**: पैन, ज़ूम करें और नवाचार नेटवर्क का अन्वेषण करें
-- **लाइव डेटा एडिटर**: रीयल-टाइम में नोड्स, किनारों (edges), क्लस्टर्स और विवरणों को संपादित करें
-- **प्रदर्शन अनुकूलित**: मेमोइज़ेशन, कुशल रेंडरिंग, 10k+ नोड्स तक स्केल करता है
-- **100% स्टेटिक**: किसी सर्वर की आवश्यकता नहीं, कहीं भी डिप्लॉय करें
-- **SEO तैयार**: खोज इंजन और सोशल मीडिया के लिए व्यापक मेटा टैग
-- **मोबाइल रिस्पॉन्सिव**: सभी स्क्रीन आकारों के लिए अनुकूलित
+- **पथ खोजक**: दो नवाचार चुनें और उन्हें जोड़ने वाली कड़ी देखें, जैसे अग्नि → खाना पकाना → कृषि → चयनात्मक प्रजनन → आनुवंशिकी → CRISPR
+- **निर्भरता ट्रेसिंग**: कोई नवाचार चुनें और देखें कि वह किस पर बना और उससे आगे क्या बना
+- **टाइमलाइन**: पत्थर के पहले औज़ारों से आज तक का इतिहास चलाकर देखें
+- **शेयर लिंक**: ऐसा लिंक कॉपी करें जो नवाचार या पथ, वर्ष और ज़ूम को फिर से खोल दे
+- **खोज**: कोई नवाचार ढूँढें और कैमरा उस पर ले जाएँ
+- **लाइट, डार्क और सिस्टम थीम**: डिफ़ॉल्ट रूप से आपके डिवाइस के अनुसार; View Settings में बदलें
+- **13 मैप स्टाइल**, फोर्स-डायरेक्टेड, ग्रिड और रेडियल लेआउट के साथ
+- **लाइव डेटा एडिटर**: ब्राउज़र में JSON संपादित करें, सत्यापन के साथ
+- **एक्सपोर्ट**: PNG, SVG और JSON
+- **इशारों से नियंत्रण (बीटा)**: MediaPipe से वेबकैम हैंड ट्रैकिंग, आपके डिवाइस पर ही प्रोसेस होती है
+- **100% स्टेटिक**: किसी सर्वर की आवश्यकता नहीं
 
 ---
 
-## मुख्य विशेषताएँ
+## यह कैसे काम करता है
 
-### विज़ुअल इंटेलिजेंस (Visual Intelligence)
-- **डायनेमिक सिग्नल प्रसार** - ऐतिहासिक कनेक्शनों के साथ ज्ञान संचरण को देखने के लिए किसी भी नोड पर क्लिक करें
-- **मल्टी-फिजिक्स लेआउट इंजन** - रीयल-टाइम में फोर्स-डायरेक्टेड, रेडियल और टेम्पोरल लेआउट के बीच स्विच करें
-- **12 विज़ुअलाइज़ेशन थीम्स** - न्यूरो, साइबरपंक, कॉसमॉस और ब्लूप्रिंट सहित कस्टम विज़ुअल प्रतिमान
-- **रीयल-टाइम संपादन** - एप्लिकेशन को पुनरारंभ किए बिना नोड्स, किनारों और क्लस्टर्स को संशोधित करें
-
-### डेटा आर्किटेक्चर
-- **JSON-आधारित ज्ञान ग्राफ** - संपूर्ण इतिहास संपादन योग्य, संस्करण-नियंत्रित JSON फ़ाइलों में संग्रहीत
-- **स्कीमा-ड्रिवन इवोल्यूशन** - लौकिक, भू-स्थानिक और प्रभाव विश्लेषण के लिए एक्स्टेंसिबल मेटाडेटा सिस्टम
-- **आयात/निर्यात मानक** - CSV, GraphML और Neo4j प्रारूपों के साथ संगत
-- **लाइव डेटा एडिटर** - सत्यापन और पूर्वावलोकन के साथ इन-ब्राउज़र JSON संपादक
-
-### प्रदर्शन और स्केलेबिलिटी
-- **GPU-त्वरित रेंडरिंग** - कैनवास-आधारित इंजन 10,000+ नोड्स का समर्थन करता है
-- **इंक्रीमेंटल लोडिंग** - बड़े ऐतिहासिक डेटासेट के लिए डायनेमिक डेटा स्ट्रीमिंग
-- **मेमोइज़्ड कंपोनेंट्स** - 60fps इंटरैक्शन के लिए React ऑप्टिमाइज़ेशन
-- **शून्य-निर्भरता कोर** - स्व-निहित भौतिकी और रेंडरिंग इंजन
-
-### अनुसंधान क्षमताएं
-- **टेम्पोरल फ़िल्टरिंग** - सदी या तकनीकी युग के आधार पर नवाचारों को अलग करें
-- **निर्भरता विश्लेषण** - आगे और पीछे के तकनीकी लिंक की कल्पना करें
-- **प्रभाव स्कोरिंग** - नवाचार महत्व का एल्गोरिथम मूल्यांकन
-- **पथ खोजने वाले एल्गोरिदम** - डोमेन के बीच सबसे छोटे ज्ञान पथ खोजें
+- एक ही एनीमेशन लूप में **Canvas 2D रेंडरिंग**। कैमरा React state से बाहर रहता है, इसलिए पैन करने पर इंटरफ़ेस दोबारा रेंडर नहीं होता।
+- **व्यूपोर्ट कलिंग और लेवल ऑफ़ डिटेल**: केवल स्क्रीन पर दिखने वाली चीज़ें बनाई जाती हैं, और ज़ूम आउट करने पर सबसे मज़बूत लिंक रखे जाते हैं।
+- **अंतर्निहित फ़िज़िक्स**, जिसमें विकर्षण के लिए स्पेशियल हैश है। लेआउट स्थिर होकर रुक जाता है ताकि CPU बचे।
+- `src/data` में **सादा JSON डेटा**, जिसे एक स्क्रिप्ट जाँचती है।
 
 ---
 
@@ -135,14 +138,14 @@ Bude Global जटिल नवाचार नेटवर्क और तक�
 
 ### पूर्वापेक्षाएँ
 
-- Node.js (v16 या उच्चतर अनुशंसित)
-- npm या yarn
+- Node.js 20.19+ या 22.12+
+- npm
 
 ### इंस्टॉलेशन
 
 ```bash
 # रिपॉजिटरी को क्लोन करें
-git clone https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react.git
+git clone https://github.com/budeglobalenterprise/bude-global-neuro-chain-react.git
 cd bude-global-neuro-chain-react
 
 # डिपेंडेंसी इंस्टॉल करें
@@ -160,9 +163,16 @@ npm run build
 
 # प्रोडक्शन बिल्ड का पूर्वावलोकन करें
 npm run preview
+
+# लिंट, टेस्ट और डेटा की जाँच
+npm run lint
+npm test
+npm run check:data
 ```
 
-अपने ब्राउज़र में `http://localhost:5173` खोलें और अन्वेषण शुरू करें।
+पहली बार चलाने पर इशारों का मॉडल (लगभग 8 MB) डाउनलोड होता है, इसलिए इंटरनेट कनेक्शन चाहिए।
+
+अपने ब्राउज़र में `http://localhost:3000` खोलें और अन्वेषण शुरू करें।
 
 ---
 
@@ -180,12 +190,16 @@ bude-global-neuro-chain-react/
 │   │   ├── ClusterView.jsx
 │   │   ├── DataEditor.jsx
 │   │   ├── Controls.jsx
-│   │   └── Tooltip.jsx
+│   │   ├── PathFinder.jsx
+│   │   ├── TimelineControl.jsx
+│   │   └── ...
 │   ├── data/                # JSON डेटा फ़ाइलें
 │   │   ├── clusters.json    # 9 क्लस्टर परिभाषाएँ
-│   │   ├── nodes.json       # 78 आविष्कार नोड्स
-│   │   ├── edges.json       # 113 कनेक्शन
+│   │   ├── nodes.json       # नवाचार नोड्स
+│   │   ├── edges.json       # कनेक्शन
 │   │   └── descriptions.json # क्लस्टर विवरण
+│   ├── gesture/             # वेबकैम इशारा नियंत्रण
+│   ├── utils/               # ग्राफ़ क्वेरी, एक्सपोर्ट, कलिंग
 │   ├── styles/              # CSS मॉड्यूल
 │   ├── App.jsx              # मुख्य एप्लिकेशन
 │   └── main.jsx             # एंट्री पॉइंट
@@ -202,10 +216,14 @@ bude-global-neuro-chain-react/
 - **माउस ड्रैग** - कैनवास के चारों ओर पैन करें
 - **माउस व्हील** - ज़ूम इन और आउट करें
 - **नोड्स पर होवर करें** - विवरण के साथ टूलटिप्स देखें
+- **नोड पर क्लिक करें** - देखें कि वह किस पर बना और उससे आगे क्या बना
 - **लीजेंड आइटम पर क्लिक करें** - विशिष्ट क्लस्टर्स पर ध्यान केंद्रित करें
 - **⟲ बटन** - दृश्य को मूल स्थिति में रीसेट करें
 - **⏸/▶ बटन** - एनीमेशन को रोकें/फिर से शुरू करें
-- **↓ बटन** - सभी डेटा को JSON के रूप में निर्यात करें
+- **⏳ बटन** - टाइमलाइन खोलें
+- **🧭 बटन** - दो नवाचारों के बीच पथ खोजें
+- **↓ बटन** - PNG, SVG या JSON एक्सपोर्ट करें, या शेयर लिंक कॉपी करें
+- **कीबोर्ड** - Ctrl+K खोज, Space रोकें, R रीसेट, ऐरो कुंजियाँ पैन, Esc बंद करें, ? सहायता
 
 ### डेटा संपादित करना
 
@@ -240,7 +258,10 @@ bude-global-neuro-chain-react/
     "cluster": "cluster_id",
     "x": 0,
     "y": 0,
-    "size": 16
+    "size": 16,
+    "year": -3500, // वैकल्पिक, ईसा पूर्व के लिए ऋणात्मक
+    "description": "Text", // वैकल्पिक
+    "wikiUrl": "https://..." // वैकल्पिक
   }
 ]
 ```
@@ -251,7 +272,9 @@ bude-global-neuro-chain-react/
   {
     "source": "node_id",
     "target": "node_id",
-    "type": "forward" | "backlink"
+    "type": "forward" | "accelerates" | "backlink",
+    "weight": 7, // 1-10, प्रभाव कितना मज़बूत है
+    "refs": [{ "title": "Article name", "url": "https://..." }] // वैकल्पिक: इस कनेक्शन के स्रोत
   }
 ]
 ```
@@ -414,7 +437,7 @@ npm run build
 यह विज़ुअलाइज़ेशन आविष्कार को एक रैखिक समयरेखा (linear timeline) के बजाय एक **गैर-रैखिक नेटवर्क** के रूप में दर्शाता है:
 
 - **फॉरवर्ड लिंक्स (Forward links)** — प्रत्यक्ष तकनीकी निर्भरताएँ
-- **बैकलिंक्स (Backlinks)** — रिवर्स निर्भरताएँ (धराशायी लाइनों के रूप में दिखाया गया)
+- **बैकलिंक्स (Backlinks)** — रिवर्स निर्भरताएँ (डैश वाली रेखाओं के रूप में दिखाया गया)
 - **हब (Hubs)** — उच्च-कनेक्टिविटी नोड्स जैसे अग्नि, बिजली, AGI
 - **क्लस्टर्स (Clusters)** — विषयगत समूह (ऊर्जा, उपकरण, बायो, इन्फो, आदि)
 - **ओपन-एंडेड (Open-ended)** — AGI अज्ञात भविष्य के आविष्कारों की ओर ले जाता है (∞)
@@ -435,12 +458,14 @@ npm run build
 ### सुरक्षा
 - सभी HTML सामग्री के लिए DOMPurify सैनिटाइजेशन
 - कोई `eval()` उपयोग नहीं
-- CSP-अनुपालन (कोई इनलाइन स्क्रिप्ट नहीं)
+- `index.html` में Content Security Policy (एनालिटिक्स के लिए इनलाइन स्क्रिप्ट की अनुमति अभी भी है)
 - सत्यापन के साथ XSS-सुरक्षित JSON पार्सिंग
 
 ---
 
 ## आभार
+
+नवाचारों के अधिकांश विवरण [Wikipedia](https://www.wikipedia.org/) से हैं, जिनका उपयोग [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) के तहत किया गया है।
 
 इस परियोजना में उनके योगदान के लिए [@aravind-govindhasamy](https://github.com/aravind-govindhasamy) को विशेष धन्यवाद।
 

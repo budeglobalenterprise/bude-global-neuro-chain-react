@@ -5,14 +5,14 @@
 **Del fuego primitivo a la inteligencia universal: el plano neuronal de la ingeniosidad humana**
 **Plataforma de visualización de redes de innovación**
 
-[![React](https://img.shields.io/badge/React-18.2-61DAFB?logo=react)](https://reactjs.org/) [![Vite](https://img.shields.io/badge/Vite-5.0-646CFF?logo=vite)](https://vitejs.dev/) [![D3](https://img.shields.io/badge/D3-7.8-F9A03C?logo=d3.js)](https://d3js.org/) [![TypeScript](https://img.shields.io/badge/TypeScript-Yes-3178C6?logo=typescript)](https://www.typescriptlang.org/) [![License: GPL](https://img.shields.io/badge/License-GPL-yellow.svg)](https://opensource.org/licenses/MIT) [![Live Demo](https://img.shields.io/badge/Demo-Live-00C853)](https://invent.budeglobal.in/) [![Open Source](https://img.shields.io/badge/Open%20Source-❤-red)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react) [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/issues) [![Good First Issues](https://img.shields.io/badge/Good%20First%20Issues-Available-blue)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/issues?q=is%3Aissue+label%3A%22good+first+issue%22)
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://reactjs.org/) [![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite)](https://vitejs.dev/) [![License: GPL](https://img.shields.io/badge/License-GPL--3.0-yellow.svg)](../LICENSE) [![Live Demo](https://img.shields.io/badge/Demo-Live-00C853)](https://invent.budeglobal.in/) [![Open Source](https://img.shields.io/badge/Open%20Source-❤-red)](https://github.com/budeglobalenterprise/bude-global-neuro-chain-react) [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen)](https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/issues) [![Good First Issues](https://img.shields.io/badge/Good%20First%20Issues-Available-blue)](https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/issues?q=is%3Aissue+label%3A%22good+first+issue%22)
 
 <p align="center">
-  <a href="https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/stargazers">
-    <img src="https://img.shields.io/github/stars/BUDEGlobalEnterprise/bude-global-neuro-chain-react?style=social" alt="GitHub stars">
+  <a href="https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/stargazers">
+    <img src="https://img.shields.io/github/stars/budeglobalenterprise/bude-global-neuro-chain-react?style=social" alt="GitHub stars">
   </a>
-  <a href="https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/network">
-    <img src="https://img.shields.io/github/forks/BUDEGlobalEnterprise/bude-global-neuro-chain-react?style=social" alt="GitHub forks">
+  <a href="https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/network">
+    <img src="https://img.shields.io/github/forks/budeglobalenterprise/bude-global-neuro-chain-react?style=social" alt="GitHub forks">
   </a>
 </p>
 
@@ -20,7 +20,27 @@
 
 Visualización interactiva de la innovación humana como una red no lineal, que muestra cómo las tecnologías se construyen unas sobre otras, desde el fuego hasta la AGI. Impulsado por Bude Global.
 
-![Previsualizacion Neuro Chain](public/images/neuro-chain-preview.png)
+![Previsualización Neuro Chain](../public/images/neuro-chain-preview.png)
+
+## 🚀 Control por gestos (beta)
+
+Navegá la red con tu cámara web. Activalo en ⚙️ View Settings → Hand Gestures. MediaPipe reconoce los gestos en tu propio dispositivo.
+
+| Gestos con la mano | Interfaz HUD |
+| :-- | :-- |
+| ![Gestos en acción](../public/images/hand_gestures_action.png) | ![Vista previa del HUD](../public/images/hud_preview.png) |
+
+---
+
+## 📊 La red en números
+
+- **704 innovaciones**, desde las herramientas de piedra hasta la AGI
+- **890 conexiones** que muestran cómo se influyeron entre sí
+- **9 clústeres** (información, biología, energía y más)
+
+Estos datos están en desarrollo. 116 innovaciones todavía no tienen fecha. 677 de las 890 conexiones enlazan a una fuente que describe la relación, casi siempre un artículo de Wikipedia; las otras 213 no tienen fuente. Una fuente muestra que ambas están relacionadas, no que una causó la otra. Tomá los caminos como un punto de partida para investigar, no como prueba de causalidad histórica.
+
+---
 
 ## 📋 Tabla de contenidos
 
@@ -30,10 +50,10 @@ Visualización interactiva de la innovación humana como una red no lineal, que 
 - [Qué es esto](#qué-es-esto)
 - [Por qué importa](#por-qué-importa)
 - [Funcionalidades](#-funcionalidades)
-- [Funcionalidades principales](#funcionalidades-principales)
+- [Cómo funciona](#cómo-funciona)
 - [Primeros pasos](#primeros-pasos)
 - [Estructura del proyecto](#estructura-del-proyecto)
-- [Como se usa](#como-se-usa)
+- [Cómo se usa](#cómo-se-usa)
 - [Esquema de datos](#esquema-de-datos)
 - [Contribuir](#-contribuir)
 - [Despliegue](#despliegue)
@@ -91,62 +111,49 @@ Este proyecto hace visibles esas relaciones. Es para cualquiera que sienta curio
 
 ## 🚀 Funcionalidades
 
-- **Busqueda inteligente**: Búsqueda de nodos en tiempo real con enfoque automático de cámara
-- **Conversión Pixel-Perfect**: Fidelidad visual 1:1 respecto a la implementación original en HTML
-- **Conducido por datos**: Todos los datos de invenciones separados en archivos JSON para fácil edición
-- **Lienzo interactivo**: Desplazamiento, zoom y exploración de la red de innovación
-- **Editor de datos en vivo**: Edición en tiempo real de nodos, conexiones, clústeres y descripciones
-- **Optimizado para rendimiento**: Memoización, renderizado eficiente, escala a más de 10.000 nodos
-- **100% Estático**: No requiere servidor, se puede desplegar en cualquier lugar
-- **SEO Listo**: Metaetiquetas completas para motores de búsqueda y redes sociales
-- **Responsive para móviles**: Optimizado para todos los tamaños de pantalla
+- **Buscador de caminos**: Elegí dos innovaciones y mirá la cadena que las une, por ejemplo Fuego → Cocción → Agricultura → Cría selectiva → Genética → CRISPR
+- **Rastreo de dependencias**: Seleccioná una innovación para ver en qué se basó y a qué dio lugar
+- **Línea de tiempo**: Reproducí la historia desde las primeras herramientas de piedra hasta hoy
+- **Enlaces para compartir**: Copiá un enlace que restaura la innovación o el camino, el año y el zoom
+- **Búsqueda**: Encontrá una innovación y llevá la cámara hasta ella
+- **Apariencia clara, oscura o del sistema**: Sigue a tu dispositivo por defecto; se cambia en View Settings
+- **13 estilos de mapa** con disposiciones dirigidas por fuerzas, en cuadrícula y radiales
+- **Editor de datos en vivo**: Editá el JSON en el navegador, con validación
+- **Exportación**: PNG, SVG y JSON
+- **Control por gestos (beta)**: Seguimiento de manos por cámara web con MediaPipe, procesado en tu dispositivo
+- **100% estático**: No requiere servidor
 
 ---
 
-## Funcionalidades principales
+## Cómo funciona
 
-### Inteligencia visual
-- **Propagación dinámica de señales** — Hacé clic en cualquier nodo para ver cómo el conocimiento se transmite a lo largo de conexiones históricas
-- **Motor de diseño multi-física** — Alterná entre disposiciones dirigidas por fuerzas, radiales y temporales en tiempo real
-- **12 temas de visualización** — Paradigmas visuales personalizados, incluyendo Neuro, Cyberpunk, Cosmos y Blueprint
-- **Edición en tiempo real** — Modificá nodos, enlaces y clústeres sin reiniciar la aplicación
+- **Renderizado Canvas 2D** en un único bucle de animación. La cámara vive fuera del estado de React, así que desplazarse no vuelve a renderizar la interfaz.
+- **Recorte por área visible y nivel de detalle**: solo se dibuja lo que está en pantalla, y al alejar el zoom se conservan los enlaces más fuertes.
+- **Física integrada** con hash espacial para la repulsión. La disposición se estabiliza y luego se detiene para ahorrar CPU.
+- **Datos en JSON simple** en `src/data`, verificados con un script.
 
-### Arquitectura de datos
-- **Grafo de conocimiento basado en JSON** — Toda la historia almacenada en archivos JSON editables y versionados
-- **Evolución guiada por esquemas** — Sistema de metadatos extensible para análisis temporal, geoespacial y de impacto
-- **Estándares de importación/exportación** — Compatible con formatos CSV, GraphML y Neo4j
-- **Editor de datos en vivo** — Editor JSON en el navegador con validación y vista previa
-
-### Rendimiento y escalabilidad
-- **Renderizado acelerado por GPU** — Motor basado en canvas que soporta más de 10.000 nodos
-- **Carga incremental** — Transmisión dinámica de datos para grandes conjuntos históricos
-- **Componentes memorizados** — Optimización en React para interacciones a 60 fps
-- **Núcleo sin dependencias** — Motores de física y renderizado autocontenidos
-
-### Capacidades de investigación
-- **Filtrado temporal** — Aislá innovaciones por siglo o era tecnológica
-- **Análisis de dependencias** — Visualizá vínculos tecnológicos hacia adelante y hacia atrás
-- **Puntuación de impacto** — Evaluación algorítmica de la relevancia de una innovación
-- **Algoritmos de búsqueda de caminos** — Descubrí las rutas de conocimiento más cortas entre dominios
+---
 
 ## Primeros pasos
 
 ### Requisitos previos
 
-- Node.js (se recomienda v16 o superior)
-- npm o yarn
+- Node.js 20.19+ o 22.12+
+- npm
 
 ### Instalación
 
 ```bash
 # Clonar el repositorio
-git clone https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react.git
+git clone https://github.com/budeglobalenterprise/bude-global-neuro-chain-react.git
 cd bude-global-neuro-chain-react
 # Instalar dependencias
 npm install
+```
 
 ### Correr localmente
 
+```bash
 # Iniciar el servidor de desarrollo
 npm run dev
 
@@ -155,9 +162,16 @@ npm run build
 
 # Previsualizar build de producción
 npm run preview
+
+# Lint, tests y verificación de datos
+npm run lint
+npm test
+npm run check:data
 ```
 
-Abri `http://localhost:5173` en tu navegador y comienza explorar.
+La primera ejecución descarga el modelo de gestos (unos 8 MB), así que necesita conexión a internet.
+
+Abrí `http://localhost:3000` en tu navegador y empezá a explorar.
 
 ---
 
@@ -175,12 +189,16 @@ bude-global-neuro-chain-react/
 │   │   ├── ClusterView.jsx
 │   │   ├── DataEditor.jsx
 │   │   ├── Controls.jsx
-│   │   └── Tooltip.jsx
+│   │   ├── PathFinder.jsx
+│   │   ├── TimelineControl.jsx
+│   │   └── ...
 │   ├── data/                # Archivos de datos JSON
 │   │   ├── clusters.json    # 9 Definiciones de clusters
-│   │   ├── nodes.json       # 78 Nodos de invenciones
-│   │   ├── edges.json       # 113 Conexiones
+│   │   ├── nodes.json       # Nodos de innovación
+│   │   ├── edges.json       # Conexiones
 │   │   └── descriptions.json # Descripciones de clusters
+│   ├── gesture/             # Control por gestos con cámara web
+│   ├── utils/               # Consultas del grafo, exportación, recorte
 │   ├── styles/              # Modulos CSS
 │   │   ├── global.css
 │   │   └── components/
@@ -192,17 +210,21 @@ bude-global-neuro-chain-react/
 
 ---
 
-## Como se usa
+## Cómo se usa
 
 ### Controles
 
 - **Mouse Drag**: Desplazar el lienzo
 - **Rueda del mouse**: Zoom in/out
 - **Mouse sobre un nodo**: Mostrar globo informativo con detalles
+- **Clic en un nodo**: Ver en qué se basó y a qué dio lugar
 - **Clic en la leyenda**: Enfocarse en un cluster
 - **Botón ⟲**: Resetear vista al origen
 - **Botón ⏸/▶**: Pausar/Continuar animación
-- **Botón ↓**: Exportar todos los datos como JSON
+- **Botón ⏳**: Abrir la línea de tiempo
+- **Botón 🧭**: Buscar un camino entre dos innovaciones
+- **Botón ↓**: Exportar PNG, SVG o JSON, o copiar un enlace para compartir
+- **Teclado**: Ctrl+K buscar, Espacio pausar, R restablecer, flechas desplazar, Esc cerrar, ? ayuda
 
 ### Edición de datos
 
@@ -210,7 +232,7 @@ El panel derecho incluye un editor de datos en vivo donde podés:
 
 1. Seleccionar cualquier archivo de datos (nodos, enlaces, clústeres, descripciones)
 2. Editar el JSON directamente
-3. Hacer clic en "Aplicar cambios" para ver las actualizaciones en tiempo real
+3. Hacer clic en "Apply Changes" para ver las actualizaciones en tiempo real
 
 Todos los cambios se validan antes de aplicarse.
 
@@ -237,7 +259,10 @@ Todos los cambios se validan antes de aplicarse.
     "cluster": "cluster_id",
     "x": 0,
     "y": 0,
-    "size": 16
+    "size": 16,
+    "year": -3500, // opcional, negativo para a. C.
+    "description": "Text", // opcional
+    "wikiUrl": "https://..." // opcional
   }
 ]
 ```
@@ -248,7 +273,9 @@ Todos los cambios se validan antes de aplicarse.
   {
     "source": "node_id",
     "target": "node_id",
-    "type": "forward" | "backlink"
+    "type": "forward" | "accelerates" | "backlink",
+    "weight": 7, // 1-10, intensidad de la influencia
+    "refs": [{ "title": "Article name", "url": "https://..." }] // opcional: fuentes de esta conexión
   }
 ]
 ```
@@ -431,7 +458,7 @@ La estructura de red revela patrones invisibles en las líneas de tiempo tradici
 
 ### Rendimiento
 
-- **Memoización**: todos los componentes usan `React.memo`
+- **Memoización**: componentes memoizados con `React.memo`
 - **Búsquedas eficientes**: búsquedas de nodos O(1) mediante `Map`
 - **Renderizado optimizado**: un único loop de `requestAnimationFrame`
 - **Separación de código**: vendor chunks separados
@@ -441,22 +468,24 @@ La estructura de red revela patrones invisibles en las líneas de tiempo tradici
 
 - Sin uso de `dangerouslySetInnerHTML` sin sanitización con DOMPurify
 - Sin uso de `eval()`
-- Compatible con CSP (sin scripts inline)
+- Política de seguridad de contenido (CSP) en `index.html` (todavía permite scripts inline, para analítica)
 - Parseo seguro de JSON contra XSS usando try-catch
 
 ### Agradecimientos
 
-Special thanks to [@aravind-govindhasamy](https://github.com/aravind-govindhasamy) for contributions to this project.
+La mayoría de las descripciones de innovaciones provienen de [Wikipedia](https://www.wikipedia.org/), usadas bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+Un agradecimiento especial a [@aravind-govindhasamy](https://github.com/aravind-govindhasamy) por sus contribuciones a este proyecto.
 
 ---
 
 ### Licencia
 
 **GNU GENERAL PUBLIC LICENSE Version 3**  
-Free to use, modify, and distribute for open-source projects.  
-See [LICENSE](LICENSE) for details.
+Libre para usar, modificar y distribuir en proyectos de código abierto.  
+Consultá [LICENSE](../LICENSE) para más detalles.
 
 ## Conclusión
 
-La inovación es una red, no una linea de tiempo. Este proyecto es un intento de verla de esta manera - y de construir herramientas que ayuden a otros a verlo.
+La innovación es una red, no una línea de tiempo. Este proyecto es un intento de verla de esta manera - y de construir herramientas que ayuden a otros a verlo.
 Si esta idea resuena contigo... ¡Nos encantaría tenerte aquí!

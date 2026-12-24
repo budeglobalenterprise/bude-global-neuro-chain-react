@@ -5,14 +5,14 @@ English | [தமிழ்](./i18n/README_TA.md) | [हिन्दी](./i18n/R
 > **From Primitive Fire to Universal Intelligence: The Neural Blueprint of Human Ingenuity**
 > **Innovation Network Visualization Platform**
 
-[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://reactjs.org/) [![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite)](https://vitejs.dev/) [![License: GPL](https://img.shields.io/badge/License-GPL--3.0-yellow.svg)](LICENSE) [![Live Demo](https://img.shields.io/badge/Demo-Live-00C853)](https://invent.budeglobal.in/) [![Open Source](https://img.shields.io/badge/Open%20Source-❤-red)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react) [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/issues) [![Good First Issues](https://img.shields.io/badge/Good%20First%20Issues-Available-blue)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/issues?q=is%3Aissue+label%3A%22good+first+issue%22)
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://reactjs.org/) [![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite)](https://vitejs.dev/) [![License: GPL](https://img.shields.io/badge/License-GPL--3.0-yellow.svg)](LICENSE) [![Live Demo](https://img.shields.io/badge/Demo-Live-00C853)](https://invent.budeglobal.in/) [![Open Source](https://img.shields.io/badge/Open%20Source-❤-red)](https://github.com/budeglobalenterprise/bude-global-neuro-chain-react) [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen)](https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/issues) [![Good First Issues](https://img.shields.io/badge/Good%20First%20Issues-Available-blue)](https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/issues?q=is%3Aissue+label%3A%22good+first+issue%22)
 
 <p align="center">
-  <a href="https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/stargazers">
-    <img src="https://img.shields.io/github/stars/BUDEGlobalEnterprise/bude-global-neuro-chain-react?style=social" alt="GitHub stars">
+  <a href="https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/stargazers">
+    <img src="https://img.shields.io/github/stars/budeglobalenterprise/bude-global-neuro-chain-react?style=social" alt="GitHub stars">
   </a>
-  <a href="https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/network">
-    <img src="https://img.shields.io/github/forks/BUDEGlobalEnterprise/bude-global-neuro-chain-react?style=social" alt="GitHub forks">
+  <a href="https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/network">
+    <img src="https://img.shields.io/github/forks/budeglobalenterprise/bude-global-neuro-chain-react?style=social" alt="GitHub forks">
   </a>
 </p>
 
@@ -54,16 +54,16 @@ This data is a work in progress. 116 innovations have no date yet. 677 of the 89
 
 - [Community](#community)
 - [Inspiration](#inspiration)
-- [About Bude Global](#about-bude-global)
+- [About Bude Global](#-about-bude-global)
 - [What This Is](#what-this-is)
 - [Why It Matters](#why-it-matters)
-- [Features](#features)
+- [Features](#-features)
 - [How It Works](#how-it-works)
 - [Getting Started](#getting-started)
 - [Project Structure](#project-structure)
 - [How to Use](#how-to-use)
 - [Data Schema](#data-schema)
-- [Contributing](#contributing)
+- [Contributing](#-contributing)
 - [Deployment](#deployment)
 - [The Neuro-Chain Model](#the-neuro-chain-model)
 - [Technical Notes](#technical-notes)
@@ -152,7 +152,7 @@ This project makes those relationships visible. It's for anyone curious about ho
 
 ```bash
 # Clone the repository
-git clone https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react.git
+git clone https://github.com/budeglobalenterprise/bude-global-neuro-chain-react.git
 cd bude-global-neuro-chain-react
 
 # Install dependencies
@@ -232,7 +232,7 @@ bude-global-neuro-chain-react/
 - **3D button** — switch to the 3D view: drag or use the arrow keys to turn, Shift + drag (or two fingers) to move, scroll or pinch to zoom
 - **↓ button** — export PNG, SVG or JSON, or copy a share link
 - **Keyboard** — Ctrl+K search, Space pause, R reset, arrows pan, Esc close, ? help
-- **Gesture Status** — click the status badge to open the "How it Works" guide
+- **Gesture Status** — click the status badge to open the gesture guide
 
 ### Editing Data
 

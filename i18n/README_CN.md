@@ -5,14 +5,14 @@
 
 **创新网络可视化平台**
 
-[![React](https://img.shields.io/badge/React-18.2-61DAFB?logo=react)](https://reactjs.org/) [![Vite](https://img.shields.io/badge/Vite-5.0-646CFF?logo=vite)](https://vitejs.dev/) [![D3](https://img.shields.io/badge/D3-7.8-F9A03C?logo=d3.js)](https://d3js.org/) [![TypeScript](https://img.shields.io/badge/TypeScript-Yes-3178C6?logo=typescript)](https://www.typescriptlang.org/) [![License: GPL](https://img.shields.io/badge/License-GPL-yellow.svg)](https://opensource.org/licenses/MIT) [![Live Demo](https://img.shields.io/badge/Demo-Live-00C853)](https://invent.budeglobal.in/) [![Open Source](https://img.shields.io/badge/Open%20Source-❤-red)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react) [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/issues) [![Good First Issues](https://img.shields.io/badge/Good%20First%20Issues-Available-blue)](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/issues?q=is%3Aissue+label%3A%22good+first+issue%22) 
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://reactjs.org/) [![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite)](https://vitejs.dev/) [![License: GPL](https://img.shields.io/badge/License-GPL--3.0-yellow.svg)](../LICENSE) [![Live Demo](https://img.shields.io/badge/Demo-Live-00C853)](https://invent.budeglobal.in/) [![Open Source](https://img.shields.io/badge/Open%20Source-❤-red)](https://github.com/budeglobalenterprise/bude-global-neuro-chain-react) [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen)](https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/issues) [![Good First Issues](https://img.shields.io/badge/Good%20First%20Issues-Available-blue)](https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/issues?q=is%3Aissue+label%3A%22good+first+issue%22)
 
 <p align="center">
-  <a href="https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/stargazers">
-    <img src="https://img.shields.io/github/stars/BUDEGlobalEnterprise/bude-global-neuro-chain-react?style=social" alt="GitHub stars">
+  <a href="https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/stargazers">
+    <img src="https://img.shields.io/github/stars/budeglobalenterprise/bude-global-neuro-chain-react?style=social" alt="GitHub stars">
   </a>
-  <a href="https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react/network">
-    <img src="https://img.shields.io/github/forks/BUDEGlobalEnterprise/bude-global-neuro-chain-react?style=social" alt="GitHub forks">
+  <a href="https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/network">
+    <img src="https://img.shields.io/github/forks/budeglobalenterprise/bude-global-neuro-chain-react?style=social" alt="GitHub forks">
   </a>
 </p>
 
@@ -20,7 +20,27 @@
 
 将人类创新历程呈现为一个非线性网络，直观展示从"火的发现"到"通用人工智能 (AGI)"的技术演进与共生关系。本项目由 Bude Global 提供技术支持。
 
-![Neuro Chain 预览图](public/images/neuro-chain-preview.png)
+![Neuro Chain 预览图](../public/images/neuro-chain-preview.png)
+
+## 🚀 手势控制（测试版）
+
+使用网络摄像头浏览创新网络。在 ⚙️ View Settings → Hand Gestures 中开启。手势识别由 MediaPipe 在您的设备上完成。
+
+| 手势 | HUD 界面 |
+| :-- | :-- |
+| ![手势操作](../public/images/hand_gestures_action.png) | ![HUD 预览](../public/images/hud_preview.png) |
+
+---
+
+## 📊 网络数据
+
+- **704 项创新**，从石器到 AGI
+- **890 条连接**，展示它们如何相互影响
+- **9 个集群**（信息、生物、能源等）
+
+这些数据仍在完善中。116 项创新尚无日期。890 条连接中有 677 条附有描述该关系的来源，几乎都是维基百科条目；其余 213 条没有来源。来源只表明两者相关，并不说明一方导致了另一方。请将路径视为研究的起点，而不是历史因果关系的证明。
+
+---
 
 ## 📋 目录
 
@@ -30,7 +50,7 @@
 - [这是什么](#这是什么)
 - [为什么重要](#为什么重要)
 - [核心特性](#-核心特性)
-- [核心功能](#核心功能)
+- [工作原理](#工作原理)
 - [快速开始](#快速开始)
 - [项目结构](#️-项目结构)
 - [操作指南](#-操作指南)
@@ -91,56 +111,41 @@ Bude Global 专注于复杂创新网络与技术依赖关系的可视化。该 N
 
 ## 🚀 核心特性
 
-- **智能搜索**：支持节点实时搜索，并伴有即时相机聚焦效果
-- **像素级还原**：1:1 还原原始 HTML 实现的视觉细节
-- **数据驱动**：所有创新数据均通过 JSON 文件独立管理，易于编辑
-- **交互式画布**：支持平移、缩放，自由探索创新网络
-- **实时数据编辑器**：可在线直接编辑节点、边缘、集群信息及描述
-- **性能优化**：采用 React 记忆化（Memoization）技术与高效渲染引擎，可支持 10,000+ 节点
-- **纯静态部署**：无需服务器后端，可部署在任何托管平台
-- **SEO 友好**：完整的元标签（Meta Tags）配置，优化搜索引擎及社交媒体分享体验
-- **移动端适配**：针对各种屏幕尺寸进行了响应式优化
+- **路径查找**：选择两项创新，查看连接它们的链条，例如 火 → 烹饪 → 农业 → 选择育种 → 遗传学 → CRISPR
+- **依赖追踪**：选择一项创新，查看它建立在什么之上，又催生了什么
+- **时间线**：从最早的石器播放到今天的历史
+- **分享链接**：复制链接即可还原所选创新或路径、年份和缩放级别
+- **搜索**：查找创新并将视角移动到该节点
+- **浅色、深色和跟随系统外观**：默认跟随您的设备，可在 View Settings 中更改
+- **13 种地图样式**，提供力导向、网格和径向布局
+- **实时数据编辑器**：在浏览器中编辑 JSON，并进行验证
+- **导出**：PNG、SVG 和 JSON
+- **手势控制（测试版）**：使用 MediaPipe 进行摄像头手部追踪，在您的设备上处理
+- **100% 静态**：无需服务器
 
 ---
 
-## 核心功能
+## 工作原理
 
-### 视觉智能
-- **动态信号传播** - 点击任何节点以观察知识沿历史连接的传输
-- **多物理布局引擎** - 实时切换力导向、径向和时间布局
-- **12 种可视化主题** - 自定义视觉范式，包括神经、赛博朋克、宇宙和蓝图
-- **实时编辑** - 无需重启应用即可修改节点、边缘和集群
+- **Canvas 2D 渲染**，使用单一动画循环。相机状态独立于 React，因此平移不会重新渲染界面。
+- **视口剔除与细节层次**：只绘制屏幕上可见的内容，缩小时保留最强的连接。
+- **内置物理引擎**，使用空间哈希计算斥力。布局稳定后会休眠以节省 CPU。
+- **纯 JSON 数据**，位于 `src/data`，并由脚本检查。
 
-### 数据架构
-- **基于 JSON 的知识图谱** - 整个历史存储在可编辑、版本控制的 JSON 文件中
-- **模式驱动演进** - 可扩展的元数据系统，用于时间、地理空间和影响分析
-- **导入/导出标准** - 兼容 CSV、GraphML 和 Neo4j 格式
-- **实时数据编辑器** - 浏览器内 JSON 编辑器，带验证和预览功能
-
-### 性能与可扩展性
-- **GPU 加速渲染** - 基于 Canvas 的引擎，支持 10,000+ 节点
-- **增量加载** - 大型历史数据集的动态数据流
-- **记忆化组件** - React 优化，实现 60fps 交互
-- **零依赖核心** - 自包含的物理和渲染引擎
-
-### 研究能力
-- **时间过滤** - 按世纪或技术时代隔离创新
-- **依赖分析** - 可视化前向和后向技术链接
-- **影响评分** - 创新重要性的算法评估
-- **路径查找算法** - 发现领域之间最短的知识路径
+---
 
 ## 快速开始
 
 ### 前置要求
 
-- Node.js（推荐 v16 或更高版本）
-- npm 或 yarn
+- Node.js 20.19+ 或 22.12+
+- npm
 
 ### 安装
 
 ```bash
 # 克隆仓库
-git clone https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react.git
+git clone https://github.com/budeglobalenterprise/bude-global-neuro-chain-react.git
 cd bude-global-neuro-chain-react
 
 # 安装依赖
@@ -158,9 +163,16 @@ npm run build
 
 # 预览生产版本
 npm run preview
+
+# 代码检查、测试和数据检查
+npm run lint
+npm test
+npm run check:data
 ```
 
-在浏览器中打开 `http://localhost:5173` 即可开始探索。
+首次运行会下载手势模型（约 8 MB），因此需要联网。
+
+在浏览器中打开 `http://localhost:3000` 即可开始探索。
 
 ---
 
@@ -178,12 +190,16 @@ bude-global-neuro-chain-react/
 │   │   ├── ClusterView.jsx
 │   │   ├── DataEditor.jsx
 │   │   ├── Controls.jsx
-│   │   └── Tooltip.jsx
+│   │   ├── PathFinder.jsx
+│   │   ├── TimelineControl.jsx
+│   │   └── ...
 │   ├── data/                # JSON 数据文件
 │   │   ├── clusters.json    # 9 大集群定义
-│   │   ├── nodes.json       # 78 个创新节点
-│   │   ├── edges.json       # 113 条连接关系
+│   │   ├── nodes.json       # 创新节点
+│   │   ├── edges.json       # 连接关系
 │   │   └── descriptions.json # 集群详细描述
+│   ├── gesture/             # 摄像头手势控制
+│   ├── utils/               # 图查询、导出、剔除
 │   ├── styles/              # CSS 样式模块
 │   ├── App.jsx              # 主应用入口
 │   └── main.jsx             # 渲染入口
@@ -200,10 +216,14 @@ bude-global-neuro-chain-react/
 - **鼠标拖拽** — 平移画布
 - **鼠标滚轮** — 放大/缩小视图
 - **悬停节点** — 显示详细信息的提示框
+- **点击节点** — 查看它建立在什么之上，又催生了什么
 - **点击图例项** — 聚焦至特定集群
 - **⟲ 按钮** — 重置视角至原点
 - **⏸/▶ 按钮** — 暂停或恢复动画效果
-- **↓ 按钮** — 将所有数据导出为 JSON 文件
+- **⏳ 按钮** — 打开时间线
+- **🧭 按钮** — 查找两项创新之间的路径
+- **↓ 按钮** — 导出 PNG、SVG 或 JSON，或复制分享链接
+- **键盘** — Ctrl+K 搜索，空格 暂停，R 重置，方向键 平移，Esc 关闭，? 帮助
 
 ### 编辑数据
 
@@ -211,7 +231,7 @@ bude-global-neuro-chain-react/
 
 1. 选择任何数据文件（nodes、edges、clusters、descriptions）
 2. 直接编辑 JSON
-3. 点击"应用更改"以实时查看更新
+3. 点击 "Apply Changes"以实时查看更新
 
 所有更改在应用前都会进行验证。
 
@@ -238,7 +258,10 @@ bude-global-neuro-chain-react/
     "cluster": "所属集群ID",
     "x": 0,
     "y": 0,
-    "size": 16
+    "size": 16,
+    "year": -3500, // 可选，公元前用负数
+    "description": "Text", // 可选
+    "wikiUrl": "https://..." // 可选
   }
 ]
 ```
@@ -249,7 +272,9 @@ bude-global-neuro-chain-react/
   {
     "source": "源节点ID",
     "target": "目标节点ID",
-    "type": "forward (正向)" | "backlink (回溯)"
+    "type": "forward" | "accelerates" | "backlink",
+    "weight": 7, // 1-10，影响强度
+    "refs": [{ "title": "Article name", "url": "https://..." }] // 可选：此连接的来源
   }
 ]
 ```
@@ -361,7 +386,7 @@ bude-global-neuro-chain-react/
 
 我们特别欢迎您。
 
-开源可能让人感到intimidating，但本项目特意设计为一个**安全的学习和实验场所**。从小处开始：
+开源可能令人望而生畏，但本项目特意设计为一个**安全的学习和实验场所**。从小处开始：
 
 * 修复拼写错误
 * 改进标签或工具提示
@@ -439,10 +464,12 @@ npm run build
 ### 安全性
 - 使用 DOMPurify 对所有 HTML 内容进行清理
 - 不使用 `eval()`
-- 符合 CSP（无内联脚本）
+- `index.html` 中设有内容安全策略（为统计分析仍允许内联脚本）
 - 带验证的 XSS 安全 JSON 解析
 
 ## 致谢
+
+大多数创新描述来自[维基百科](https://www.wikipedia.org/)，依据 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 使用。
 
 特别感谢 [@aravind-govindhasamy](https://github.com/aravind-govindhasamy) 对本项目的贡献。
 
@@ -451,7 +478,7 @@ npm run build
 ### 开源协议
 **GNU 通用公共许可证 第3版**  
 可自由用于开源项目的使用、修改和分发。  
-详见 [LICENSE](LICENSE)。
+详见 [LICENSE](../LICENSE)。
 
 ## 最后的想法
 
