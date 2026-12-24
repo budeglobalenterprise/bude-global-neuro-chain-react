@@ -28,7 +28,7 @@ const highlightMatch = (text, term) => {
   const parts = text.split(regex);
 
   return parts.map((part, i) =>
-    regex.test(part)
+    i % 2 === 1 // split() puts captured matches at odd positions
       ? <mark key={i} className={styles.highlight}>{part}</mark>
       : part
   );
@@ -75,7 +75,8 @@ const SearchBar = React.memo(({ nodes, onNodeSelect, clusters, inputRef, onSearc
     setIsOpen(false);
     setSelectedIndex(0);
     setIsExpanded(false);
-  }, [onNodeSelect]);
+    inputRef.current?.blur(); // hand the keyboard back to the shortcuts
+  }, [onNodeSelect, inputRef]);
 
   const handleBlur = useCallback(() => {
     // Small delay to allow click events on results/clear button
@@ -143,6 +144,7 @@ const SearchBar = React.memo(({ nodes, onNodeSelect, clusters, inputRef, onSearc
             id="innovation-search"
             name="innovation-search"
             type="text"
+            aria-label="Search innovations"
             className={styles.searchInput}
             placeholder="Search innovations, clusters..."
             value={searchTerm}
@@ -161,6 +163,7 @@ const SearchBar = React.memo(({ nodes, onNodeSelect, clusters, inputRef, onSearc
           {searchTerm && (
             <button
               className={styles.clearBtn}
+              aria-label="Clear search"
               onClick={(e) => {
                 e.stopPropagation();
                 setSearchTerm('');

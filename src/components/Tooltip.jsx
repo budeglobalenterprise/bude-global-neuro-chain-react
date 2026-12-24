@@ -1,6 +1,7 @@
 import React, { useMemo } from 'react';
 import styles from '../styles/components/Tooltip.module.css';
 import { sanitizeHTML } from '../config/security.js';
+import { formatYear } from '../utils/graph';
 
 const Tooltip = React.memo(({ hoveredNode, mousePos, clusters, edges, descriptions }) => {
   const connectionCount = useMemo(() => {
@@ -35,12 +36,7 @@ const Tooltip = React.memo(({ hoveredNode, mousePos, clusters, edges, descriptio
     return null;
   }, [hoveredNode, descriptions]);
 
-  const yearLabel = useMemo(() => {
-    if (!hoveredNode?.year) return null;
-    const y = hoveredNode.year;
-    const absYear = Math.abs(y).toLocaleString();
-    return y < 0 ? `${absYear} BCE` : `${absYear} CE`;
-  }, [hoveredNode]);
+  const yearLabel = hoveredNode && hoveredNode.year !== undefined ? formatYear(hoveredNode.year) : null;
 
   if (!hoveredNode) return null;
 

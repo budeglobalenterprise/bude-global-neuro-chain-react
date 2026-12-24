@@ -150,6 +150,27 @@
     color: #ccc;
 }
 
+.tagLink {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.tagLink:hover,
+.tagLink:focus-visible {
+    border-color: #00ffff;
+    color: #fff;
+}
+
+.credit {
+    margin-top: 0.8rem;
+    font-size: 0.7rem;
+    color: #999;
+}
+
+.credit a {
+    color: inherit;
+}
+
 .actions {
     display: flex;
     gap: 1rem;

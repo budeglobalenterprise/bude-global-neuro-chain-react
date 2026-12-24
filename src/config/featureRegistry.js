@@ -26,6 +26,8 @@ const controllerModules = {
 
 // Store active controllers for cleanup
 const activeControllers = new Map();
+// View actions gestures drive. Kept here because the adapter loads after the canvas mounts.
+let gesturePlatform = {};
 // Tracking initialization attempts to avoid races and zombies
 let initCount = 0;
 let currentInitId = 0;
@@ -119,7 +121,7 @@ async function initializeGestureFeature(initId) {
       // Initialize Invent Adapter
       if (gestureConfig.invent.gestureInteraction.enabled) {
         const { InventInteractionAdapter } = await import('../gesture/InventInteractionAdapter.js');
-        const adapter = new InventInteractionAdapter({}); // Platform to be connected later
+        const adapter = new InventInteractionAdapter(gesturePlatform);
         adapter.start();
         activeControllers.set('inventAdapter', adapter);
       }
@@ -140,6 +142,15 @@ async function initializeGestureFeature(initId) {
       error: error.message || 'INITIALIZATION_FAILED',
     };
   }
+}
+
+/**
+ * Set the view actions gestures drive
+ * @param {Object} platform
+ */
+export function setGesturePlatform(platform) {
+  gesturePlatform = platform;
+  activeControllers.get('inventAdapter')?.setPlatform(platform);
 }
 
 /**

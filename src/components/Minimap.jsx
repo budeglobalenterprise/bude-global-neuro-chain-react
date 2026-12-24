@@ -13,7 +13,6 @@ const Minimap = React.memo(({
   const canvasRef = useRef(null);
   const [isDragging, setIsDragging] = useState(false);
   const [isExpanded, setIsExpanded] = useState(false);
-  const animationRef = useRef(null);
   
   // Calculate bounds of all nodes with some padding
   const bounds = useMemo(() => {
@@ -47,7 +46,7 @@ const Minimap = React.memo(({
     };
   }, [nodes]);
 
-  // Dynamic rendering loop for real-time updates
+  // Draw one frame
   const render = useCallback(() => {
     const canvas = canvasRef.current;
     if (!canvas || !nodes || nodes.length === 0) return;
@@ -162,26 +161,8 @@ const Minimap = React.memo(({
 
   }, [nodes, clusters, bounds, camera, zoom, hoveredNode, selectedNode, isExpanded]);
 
-  // Continuous rendering for dynamic updates
-  useEffect(() => {
-    let running = true;
-    
-    const loop = () => {
-      if (running) {
-        render();
-        animationRef.current = requestAnimationFrame(loop);
-      }
-    };
-    
-    loop();
-    
-    return () => {
-      running = false;
-      if (animationRef.current) {
-        cancelAnimationFrame(animationRef.current);
-      }
-    };
-  }, [render]);
+  // The canvas reports view changes ~10x a second; redraw only then
+  useEffect(render, [render]);
 
   const getWorldCoords = useCallback((clientX, clientY) => {
     const canvas = canvasRef.current;

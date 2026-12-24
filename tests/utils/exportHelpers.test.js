@@ -1,72 +1,38 @@
-import { describe, it, expect, vi } from 'vitest';
-import {
-  generateShareLink,
-  parseShareLink,
-} from '../../src/utils/exportHelpers';
+import { describe, it, expect } from 'vitest';
+import { buildSVG, generateShareLink, parseShareLink } from '../../src/utils/exportHelpers';
 
-describe('generateShareLink', () => {
-  beforeEach(() => {
-    // Mock window.location
-    delete window.location;
-    window.location = {
-      origin: 'https://example.com',
-      pathname: '/neuro-chain/',
-    };
+const nodes = [
+  { id: 'fire', label: 'Fire & <Light>', cluster: 'fire', x: 0, y: 0, size: 20 },
+  { id: 'crispr', label: 'CRISPR', cluster: 'bio', x: 50, y: 50, size: 20 },
+];
+const searchOf = (link) => new URL(link).search;
+
+describe('share links', () => {
+  it('round-trips a selected node, year and zoom', () => {
+    const link = generateShareLink({ nodeId: 'fire', year: -3000, zoom: 1.5 });
+    expect(parseShareLink(searchOf(link), nodes)).toEqual({
+      nodeId: 'fire', from: null, to: null, year: -3000, zoom: 1.5,
+    });
   });
 
-  it('should generate link with camera position', () => {
-    const camera = { x: 100, y: -200 };
-    const zoom = 1.5;
-    const link = generateShareLink(camera, zoom);
-
-    expect(link).toContain('x=100');
-    expect(link).toContain('y=-200');
-    expect(link).toContain('z=1.50');
-    expect(link).toContain('https://example.com/neuro-chain/');
+  it('round-trips a path, which wins over the selected node', () => {
+    const link = generateShareLink({ nodeId: 'fire', from: 'fire', to: 'crispr', year: null, zoom: 1 });
+    expect(parseShareLink(searchOf(link), nodes)).toMatchObject({ nodeId: null, from: 'fire', to: 'crispr', year: null });
   });
 
-  it('should include node ID when provided', () => {
-    const camera = { x: 0, y: 0 };
-    const zoom = 1;
-    const link = generateShareLink(camera, zoom, 'fire');
-
-    expect(link).toContain('node=fire');
-  });
-
-  it('should round camera values', () => {
-    const camera = { x: 123.456, y: -789.123 };
-    const zoom = 1;
-    const link = generateShareLink(camera, zoom);
-
-    expect(link).toContain('x=123');
-    expect(link).toContain('y=-789');
+  it('ignores unknown ids and bad numbers, and clamps zoom', () => {
+    expect(parseShareLink('?node=nope&year=abc&z=999', nodes)).toMatchObject({ nodeId: null, year: null, zoom: 4 });
+    expect(parseShareLink('', nodes)).toEqual({ nodeId: null, from: null, to: null, year: null, zoom: null });
   });
 });
 
-describe('parseShareLink', () => {
-  it('should parse URL parameters correctly', () => {
-    delete window.location;
-    window.location = {
-      search: '?x=100&y=-200&z=1.50&node=fire',
-    };
-
-    const result = parseShareLink();
-
-    expect(result.camera.x).toBe(100);
-    expect(result.camera.y).toBe(-200);
-    expect(result.zoom).toBe(1.5);
-    expect(result.nodeId).toBe('fire');
-  });
-
-  it('should return defaults for missing params', () => {
-    delete window.location;
-    window.location = { search: '' };
-
-    const result = parseShareLink();
-
-    expect(result.camera.x).toBe(0);
-    expect(result.camera.y).toBe(0);
-    expect(result.zoom).toBe(1);
-    expect(result.nodeId).toBeNull();
+describe('buildSVG', () => {
+  it('produces well-formed SVG with escaped labels', () => {
+    const svg = buildSVG(nodes, [{ source: 'fire', target: 'crispr', type: 'forward' }], { fire: { color: '#f00' } });
+    const doc = new DOMParser().parseFromString(svg, 'image/svg+xml');
+    expect(doc.querySelector('parsererror')).toBeNull();
+    expect(doc.querySelectorAll('circle')).toHaveLength(2);
+    expect(doc.querySelectorAll('line')).toHaveLength(1);
+    expect(doc.querySelector('text').textContent).toBe('Fire & <Light>');
   });
 });

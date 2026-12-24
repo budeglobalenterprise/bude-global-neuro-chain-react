@@ -7,7 +7,7 @@ const ViewSettings = ({ settings, onToggleSetting, onSetTheme, onClose }) => {
     <div className={styles.settingsPanel}>
       <div className={styles.header}>
         <h3>View Settings</h3>
-        <button className={styles.closeBtn} onClick={onClose}>×</button>
+        <button className={styles.closeBtn} aria-label="Close settings" onClick={onClose}>×</button>
       </div>
 
       <div className={styles.section}>

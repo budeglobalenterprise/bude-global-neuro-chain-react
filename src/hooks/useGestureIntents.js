@@ -46,8 +46,6 @@ export function useGestureIntents(handlers = {}, options = {}) {
   });
   
   const [lastIntent, setLastIntent] = useState(null);
-  // Initialize based on config to avoid setState in effect
-  const [isActive, setIsActive] = useState(() => gestureConfig.enabled && enabled);
   
   // Handle window focus/blur
   useEffect(() => {
@@ -67,12 +65,7 @@ export function useGestureIntents(handlers = {}, options = {}) {
   
   // Subscribe to intents
   useEffect(() => {
-    // Don't subscribe if feature is disabled or hook is disabled
-    if (!gestureConfig.enabled || !enabled) {
-      return;
-    }
-    
-    setIsActive(true);
+    if (!enabled) return;
     
     const unsubscribes = [];
     
@@ -81,7 +74,7 @@ export function useGestureIntents(handlers = {}, options = {}) {
       if (typeof handler === 'function') {
         const unsub = intentBus.subscribe(intent, (event) => {
           setLastIntent(event.intent);
-          handler(event);
+          handlersRef.current[intent]?.(event); // latest handler, not the one from mount
         });
         unsubscribes.push(unsub);
       }
@@ -89,11 +82,10 @@ export function useGestureIntents(handlers = {}, options = {}) {
     
     return () => {
       unsubscribes.forEach(unsub => unsub());
-      setIsActive(false);
     };
   }, [enabled]);
   
-  return { lastIntent, isActive };
+  return { lastIntent, isActive: enabled };
 }
 
 /**

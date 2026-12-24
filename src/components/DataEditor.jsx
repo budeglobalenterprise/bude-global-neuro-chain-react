@@ -1,55 +1,52 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useMemo } from 'react';
+import { validateDataSchema } from '../config/security.js';
 import styles from '../styles/components/DataEditor.module.css';
 
 const DataEditor = React.memo(({ data, onDataUpdate }) => {
   const [selectedDataKey, setSelectedDataKey] = useState('clusters');
-  const [editorContent, setEditorContent] = useState('');
-  const [isValid, setIsValid] = useState(true);
+  const [draft, setDraft] = useState(null); // null = no unsaved edits
+  const [error, setError] = useState(null);
 
-  useEffect(() => {
-    setEditorContent(JSON.stringify(data[selectedDataKey], null, 2));
-    setIsValid(true);
-  }, [selectedDataKey, data]);
+  const saved = useMemo(() => JSON.stringify(data[selectedDataKey], null, 2), [data, selectedDataKey]);
+  const editorContent = draft ?? saved;
 
-  const nodeCount = useMemo(() => {
-    return data.nodes?.length || 0;
-  }, [data.nodes]);
+  const reset = () => {
+    setDraft(null);
+    setError(null);
+  };
 
   const handleEditorChange = (e) => {
-    const value = e.target.value;
-    setEditorContent(value);
-    
+    setDraft(e.target.value);
     try {
-      JSON.parse(value);
-      setIsValid(true);
-    } catch (error) {
-      setIsValid(false);
+      JSON.parse(e.target.value);
+      setError(null);
+    } catch {
+      setError('Invalid JSON');
     }
   };
 
   const handleApply = () => {
-    if (!isValid) return;
-    
+    let parsed;
     try {
-      const parsed = JSON.parse(editorContent);
-      onDataUpdate(selectedDataKey, parsed);
-    } catch (error) {
-      console.error('Failed to apply changes:', error);
+      parsed = JSON.parse(editorContent);
+    } catch {
+      setError('Invalid JSON');
+      return;
     }
-  };
-
-  const handleReset = () => {
-    // Reset to current data
-    setEditorContent(JSON.stringify(data[selectedDataKey], null, 2));
-    setIsValid(true);
+    const { valid, errors } = validateDataSchema(parsed, selectedDataKey);
+    if (!valid) {
+      setError(errors[0] + (errors.length > 1 ? ` (+${errors.length - 1} more)` : ''));
+      return;
+    }
+    onDataUpdate(selectedDataKey, parsed);
+    reset();
   };
 
   const handleFormat = () => {
     try {
-      const parsed = JSON.parse(editorContent);
-      setEditorContent(JSON.stringify(parsed, null, 2));
-    } catch (error) {
-      // Ignore formatting errors
+      setDraft(JSON.stringify(JSON.parse(editorContent), null, 2));
+    } catch {
+      setError('Invalid JSON');
     }
   };
 
@@ -58,7 +55,11 @@ const DataEditor = React.memo(({ data, onDataUpdate }) => {
       <div className={styles.dataSelector}>
         <select
           value={selectedDataKey}
-          onChange={(e) => setSelectedDataKey(e.target.value)}
+          aria-label="Data file"
+          onChange={(e) => {
+            setSelectedDataKey(e.target.value);
+            reset();
+          }}
         >
           <option value="clusters">clusters.json</option>
           <option value="nodes">nodes.json</option>
@@ -71,7 +72,7 @@ const DataEditor = React.memo(({ data, onDataUpdate }) => {
         <button className={`${styles.editorBtn} ${styles.primary}`} onClick={handleApply}>
           Apply Changes
         </button>
-        <button className={styles.editorBtn} onClick={handleReset}>
+        <button className={styles.editorBtn} onClick={reset}>
           Reset
         </button>
         <button className={styles.editorBtn} onClick={handleFormat}>
@@ -82,6 +83,7 @@ const DataEditor = React.memo(({ data, onDataUpdate }) => {
       <div className={styles.panelContent}>
         <textarea
           className={styles.jsonEditor}
+          aria-label="JSON editor"
           value={editorContent}
           onChange={handleEditorChange}
           spellCheck={false}
@@ -90,10 +92,10 @@ const DataEditor = React.memo(({ data, onDataUpdate }) => {
 
       <div className={styles.statusBar}>
         <div className={styles.statusIndicator}>
-          <span className={`${styles.statusDot} ${!isValid ? styles.error : ''}`} />
-          <span>{isValid ? 'Valid JSON' : 'Invalid JSON'}</span>
+          <span className={`${styles.statusDot} ${error ? styles.error : ''}`} />
+          <span>{error || 'Valid JSON'}</span>
         </div>
-        <span>{nodeCount} nodes</span>
+        <span>{data.nodes?.length || 0} nodes</span>
       </div>
     </>
   );

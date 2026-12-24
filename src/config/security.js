@@ -45,12 +45,12 @@ export const validateDataSchema = (data, schemaType) => {
         break;
       }
       data.forEach((node, i) => {
-        if (!node.id) errors.push(`Node ${i}: missing id`);
-        if (!node.label) errors.push(`Node ${i}: missing label`);
-        if (!node.cluster) errors.push(`Node ${i}: missing cluster`);
-        if (typeof node.x !== 'number') errors.push(`Node ${i}: x must be a number`);
-        if (typeof node.y !== 'number') errors.push(`Node ${i}: y must be a number`);
-        if (typeof node.size !== 'number' || node.size <= 0) {
+        if (!node?.id) errors.push(`Node ${i}: missing id`);
+        if (!node?.label) errors.push(`Node ${i}: missing label`);
+        if (!node?.cluster) errors.push(`Node ${i}: missing cluster`);
+        if (typeof node?.x !== 'number') errors.push(`Node ${i}: x must be a number`);
+        if (typeof node?.y !== 'number') errors.push(`Node ${i}: y must be a number`);
+        if (!(node?.size > 0)) {
           errors.push(`Node ${i}: size must be a positive number`);
         }
       });
@@ -62,33 +62,33 @@ export const validateDataSchema = (data, schemaType) => {
         break;
       }
       data.forEach((edge, i) => {
-        if (!edge.source) errors.push(`Edge ${i}: missing source`);
-        if (!edge.target) errors.push(`Edge ${i}: missing target`);
-        if (!['forward', 'backlink'].includes(edge.type)) {
-          errors.push(`Edge ${i}: type must be 'forward' or 'backlink'`);
+        if (!edge?.source) errors.push(`Edge ${i}: missing source`);
+        if (!edge?.target) errors.push(`Edge ${i}: missing target`);
+        if (!['forward', 'accelerates', 'backlink'].includes(edge?.type)) {
+          errors.push(`Edge ${i}: type must be 'forward', 'accelerates' or 'backlink'`);
         }
       });
       break;
 
     case 'clusters':
-      if (typeof data !== 'object' || Array.isArray(data)) {
+      if (!data || typeof data !== 'object' || Array.isArray(data)) {
         errors.push('Clusters must be an object');
         break;
       }
       Object.entries(data).forEach(([key, cluster]) => {
-        if (!cluster.color) errors.push(`Cluster ${key}: missing color`);
-        if (!cluster.label) errors.push(`Cluster ${key}: missing label`);
+        if (!cluster?.color) errors.push(`Cluster ${key}: missing color`);
+        if (!cluster?.label) errors.push(`Cluster ${key}: missing label`);
       });
       break;
 
     case 'descriptions':
-      if (typeof data !== 'object' || Array.isArray(data)) {
+      if (!data || typeof data !== 'object' || Array.isArray(data)) {
         errors.push('Descriptions must be an object');
         break;
       }
       Object.entries(data).forEach(([key, desc]) => {
-        if (!desc.title) errors.push(`Description ${key}: missing title`);
-        if (!desc.body) errors.push(`Description ${key}: missing body`);
+        if (!desc?.title) errors.push(`Description ${key}: missing title`);
+        if (!desc?.body) errors.push(`Description ${key}: missing body`);
       });
       break;
 

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import ClusterView from './ClusterView';
 import DataEditor from './DataEditor';
+import { config } from '../config/env';
 import styles from '../styles/components/Panel.module.css';
 
 const Panel = React.memo(({ data, onDataUpdate }) => {
@@ -26,12 +27,14 @@ const Panel = React.memo(({ data, onDataUpdate }) => {
                 >
                 Clusters
                 </button>
-                <button
-                className={`${styles.panelTab} ${activeTab === 'editor' ? styles.active : ''}`}
-                onClick={() => setActiveTab('editor')}
-                >
-                Data Editor
-                </button>
+                {config.enableDataEditor && (
+                  <button
+                    className={`${styles.panelTab} ${activeTab === 'editor' ? styles.active : ''}`}
+                    onClick={() => setActiveTab('editor')}
+                  >
+                    Data Editor
+                  </button>
+                )}
             </div>
 
             <div className={styles.tabView} style={{ display: activeTab === 'clusters' ? 'block' : 'none' }}>
@@ -41,12 +44,11 @@ const Panel = React.memo(({ data, onDataUpdate }) => {
                 />
             </div>
 
-            <div className={styles.tabView} style={{ display: activeTab === 'editor' ? 'block' : 'none' }}>
-                <DataEditor
-                data={data}
-                onDataUpdate={onDataUpdate}
-                />
-            </div>
+            {config.enableDataEditor && (
+              <div className={styles.tabView} style={{ display: activeTab === 'editor' ? 'block' : 'none' }}>
+                <DataEditor data={data} onDataUpdate={onDataUpdate} />
+              </div>
+            )}
         </>
       )}
     </div>

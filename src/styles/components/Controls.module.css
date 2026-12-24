@@ -1,6 +1,6 @@
 .controls {
   position: fixed;
-  bottom: 2rem;
+  bottom: 3.25rem; /* clear the footer */
   right: 420px;
   display: flex;
   gap: 0.4rem;
@@ -26,6 +26,16 @@
 .controlBtn:hover {
   background: rgba(255,255,255,0.05);
   color: var(--text-primary);
+}
+
+.active {
+  border-color: rgba(0,255,255,0.5);
+  color: var(--text-primary);
+}
+
+.controlBtn:focus-visible {
+  outline: 2px solid #00ffff;
+  outline-offset: 2px;
 }
 
 .exportGroup {

@@ -8,7 +8,7 @@ const HelpModal = React.memo(() => {
 
   React.useEffect(() => {
     const handleKeyDown = (e) => {
-      if (e.key === '?' && !e.ctrlKey && !e.metaKey && e.target.tagName !== 'INPUT') {
+      if (e.key === '?' && !e.ctrlKey && !e.metaKey && !['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) {
         setIsOpen(prev => !prev);
       }
       if (e.key === 'Escape' && isOpen) {
@@ -37,7 +37,7 @@ const HelpModal = React.memo(() => {
       <div className={styles.modal} onClick={e => e.stopPropagation()}>
         <div className={styles.header}>
           <h2>Neuro-Chain Guide</h2>
-          <button className={styles.closeBtn} onClick={() => setIsOpen(false)}>×</button>
+          <button className={styles.closeBtn} aria-label="Close help" onClick={() => setIsOpen(false)}>×</button>
         </div>
         
         <div className={styles.content}>
@@ -47,7 +47,7 @@ const HelpModal = React.memo(() => {
               <li><span className={styles.key}>Drag</span> Pan View</li>
               <li><span className={styles.key}>Scroll</span> Zoom In/Out</li>
               <li><span className={styles.key}>Click Node</span> Focus & Details</li>
-              <li><span className={styles.key}>Double Click</span> Reset View</li>
+              <li><span className={styles.key}>Arrow Keys</span> Pan View</li>
             </ul>
           </section>
           
@@ -57,6 +57,7 @@ const HelpModal = React.memo(() => {
               <li><span className={styles.key}>Ctrl</span> + <span className={styles.key}>K</span> Search</li>
               <li><span className={styles.key}>Space</span> Pause Animation</li>
               <li><span className={styles.key}>R</span> Reset Camera</li>
+              <li><span className={styles.key}>Esc</span> Close Details or Path</li>
               <li><span className={styles.key}>?</span> Toggle Help</li>
             </ul>
           </section>
@@ -76,9 +77,9 @@ const HelpModal = React.memo(() => {
           <section className={styles.section}>
              <h3>Visuals</h3>
              <ul className={styles.visualList}>
-                 <li><span className={styles.dot} style={{background: '#ff6b35'}}></span> Fire / Energy</li>
-                 <li><span className={styles.dot} style={{background: '#00ffff'}}></span> Information / Computing</li>
-                 <li><span className={styles.dot} style={{background: '#4caf50'}}></span> Biology / Life</li>
+                 <li><span className={styles.dot} style={{background: '#ff6b35'}}></span> Fire</li>
+                 <li><span className={styles.dot} style={{background: '#4cc9f0'}}></span> Information</li>
+                 <li><span className={styles.dot} style={{background: '#2a9d8f'}}></span> Biological</li>
              </ul>
              <p className={styles.note}>
                  Larger nodes represent highly connected "Hub" innovations foundational to many others.

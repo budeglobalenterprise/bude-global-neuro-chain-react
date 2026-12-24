@@ -1,75 +1,97 @@
 import React from 'react';
 import styles from '../styles/components/DetailPanel.module.css';
 import { sanitizeHTML } from '../config/security.js';
+import { formatYear } from '../utils/graph';
 
-const DetailPanel = React.memo(({ node, cluster, onClose, onNodeSelect }) => {
+const TagList = ({ title, tags }) => (
+  tags?.length > 0 && (
+    <div className={styles.section}>
+      <h3>{title}</h3>
+      <div className={styles.tags}>
+        {tags.map((tag) => <span key={tag} className={styles.tag}>{tag}</span>)}
+      </div>
+    </div>
+  )
+);
+
+const LinkList = ({ title, nodes, onNodeSelect }) => (
+  nodes.length > 0 && (
+    <div className={styles.section}>
+      <h3>{title} ({nodes.length})</h3>
+      <div className={styles.tags}>
+        {nodes.map((n) => (
+          <button key={n.id} className={`${styles.tag} ${styles.tagLink}`} onClick={() => onNodeSelect(n)}>
+            {n.label}
+          </button>
+        ))}
+      </div>
+    </div>
+  )
+);
+
+const DetailPanel = React.memo(({ node, cluster, builtOn, ledTo, onClose, onNodeSelect, onFindPath }) => {
   if (!node) return null;
 
   return (
     <div className={styles.panel}>
-      <button className={styles.closeBtn} onClick={onClose}>×</button>
+      <button className={styles.closeBtn} onClick={onClose} aria-label="Close details">×</button>
       
       <div className={styles.header}>
         <div className={styles.clusterBadge} style={{ borderColor: cluster?.color, color: cluster?.color }}>
             {cluster?.label || node.cluster}
         </div>
         <h2 className={styles.title}>{node.label}</h2>
-        {node.year && (
-            <div className={styles.year}>
-                {Math.abs(node.year).toLocaleString()} {node.year < 0 ? 'BCE' : 'CE'}
-            </div>
-        )}
+        {node.year !== undefined && <div className={styles.year}>{formatYear(node.year)}</div>}
       </div>
 
       <div className={styles.content}>
-        {/* Status Section (Mock Data for now if missing) */}
-        <div className={styles.metaGrid}>
+        {node.status && (
+          <div className={styles.metaGrid}>
             <div className={styles.metaItem}>
-                <label>Status</label>
-                <span className={styles.statusValue}>{node.status || 'Concept'}</span>
+              <label>Status</label>
+              <span className={styles.statusValue}>{node.status}</span>
             </div>
-            <div className={styles.metaItem}>
+            {node.maturity !== undefined && (
+              <div className={styles.metaItem}>
                 <label>Maturity</label>
                 <div className={styles.meter}>
-                    <div className={styles.meterFill} style={{ width: node.maturity ? `${node.maturity}%` : '40%' }}></div>
+                  <div className={styles.meterFill} style={{ width: `${node.maturity}%` }}></div>
                 </div>
-            </div>
-        </div>
+              </div>
+            )}
+          </div>
+        )}
+
+        <LinkList title="Built on" nodes={builtOn} onNodeSelect={onNodeSelect} />
+        <LinkList title="Led to" nodes={ledTo} onNodeSelect={onNodeSelect} />
 
         {/* Description */}
         {node.description && (
             <div className={styles.section}>
                 <h3>Description</h3>
                 <div className={styles.description} dangerouslySetInnerHTML={{ __html: sanitizeHTML(typeof node.description === 'object' ? node.description.body : node.description) }} />
+                <p className={styles.credit}>
+                  Text from{' '}
+                  {node.wikiUrl
+                    ? <a href={node.wikiUrl} target="_blank" rel="noreferrer">Wikipedia</a>
+                    : 'Wikipedia'}
+                  , <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>
+                </p>
             </div>
         )}
 
-        {/* Contributors */}
-        <div className={styles.section}>
-            <h3>Key Contributors</h3>
-            <div className={styles.tags}>
-                {(node.contributors || ['Global Research Community']).map((c, i) => (
-                    <span key={i} className={styles.tag}>{c}</span>
-                ))}
-            </div>
-        </div>
-
-        {/* Technologies */}
-        <div className={styles.section}>
-            <h3>Related Technologies</h3>
-            <div className={styles.tags}>
-                {(node.technologies || ['Cognitive Science', 'Network Theory']).map((t, i) => (
-                    <span key={i} className={styles.tag} style={{ borderColor: '#0ea5e9', color: '#0ea5e9' }}>{t}</span>
-                ))}
-            </div>
-        </div>
+        <TagList title="Key Contributors" tags={node.contributors} />
+        <TagList title="Related Technologies" tags={node.technologies} />
 
         {/* Actions */}
         <div className={styles.actions}>
+            <button className={styles.actionBtn} onClick={onFindPath}>
+              🧭 Find Path
+            </button>
             {node.wikiUrl && (
               <button 
                 className={styles.actionBtn}
-                onClick={() => window.open(node.wikiUrl, '_blank')}
+                onClick={() => window.open(node.wikiUrl, '_blank', 'noopener')}
                 title="View on Wikipedia"
               >
                 📖 View Source

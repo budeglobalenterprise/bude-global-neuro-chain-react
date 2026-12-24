@@ -9,7 +9,8 @@ import { gestureConfig } from '../config/gesture.js';
 
 export class InventInteractionAdapter {
   constructor(platform) {
-    this.platform = platform; // e.g., CanvasNetwork instance or global app controller
+    this.platform = platform; // see gesturePlatform in CanvasNetwork
+    this.onMouseMove = this.onMouseMove.bind(this); // same reference for add/removeEventListener
     this.config = gestureConfig.invent.gestureInteraction;
     this.unsubscribes = [];
     this.isMouseMoving = false;
@@ -62,7 +63,7 @@ export class InventInteractionAdapter {
     }
 
     // Listen for mouse movement to implement "Mouse Priority"
-    window.addEventListener('mousemove', this.onMouseMove.bind(this));
+    window.addEventListener('mousemove', this.onMouseMove);
 
     // Start physics loop
     this.runPhysicsLoop();

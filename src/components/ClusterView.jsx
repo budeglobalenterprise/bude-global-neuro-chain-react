@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import DOMPurify from 'dompurify';
+import { sanitizeHTML } from '../config/security.js';
 import styles from '../styles/components/ClusterView.module.css';
 
 const ClusterView = React.memo(({ clusters, descriptions }) => {
@@ -17,7 +17,7 @@ const ClusterView = React.memo(({ clusters, descriptions }) => {
       )) || [];
 
       // Sanitize HTML content
-      const sanitizedBody = DOMPurify.sanitize(desc.body);
+      const sanitizedBody = sanitizeHTML(desc.body);
 
       return {
         id,

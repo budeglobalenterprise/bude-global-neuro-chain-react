@@ -19,7 +19,8 @@ const StatsPanel = React.memo(
         .map(([id, count]) => ({
           node: nodes.find((n) => n.id === id),
           connections: count,
-        }));
+        }))
+        .filter(({ node }) => node);
 
       // Cluster distribution
       const clusterCounts = {};

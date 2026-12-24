@@ -1,27 +1,25 @@
 import { useEffect } from 'react';
 
+const isTextField = (el) =>
+  ['INPUT', 'TEXTAREA', 'SELECT'].includes(el?.tagName) || !!el?.isContentEditable;
+
 /**
- * Custom hook for keyboard shortcuts
- * @param {Object} shortcuts - Map of key combinations to handlers
+ * Global keyboard shortcuts, e.g. { 'ctrl+k': fn, r: fn }. Combinations match exactly, so 'r'
+ * leaves Ctrl+R to the browser. While typing, only Escape and Ctrl/Cmd shortcuts fire.
  */
 export const useKeyboardShortcuts = (shortcuts) => {
   useEffect(() => {
     const handleKeyDown = (event) => {
       const key = event.key.toLowerCase();
       const ctrl = event.ctrlKey || event.metaKey;
-      const shift = event.shiftKey;
-      const alt = event.altKey;
 
-      // Build key combination string
-      let combination = '';
-      if (ctrl) combination += 'ctrl+';
-      if (shift) combination += 'shift+';
-      if (alt) combination += 'alt+';
-      combination += key;
+      if (isTextField(event.target) && !ctrl && key !== 'escape') return;
+      // Space activates a focused button; don't steal it
+      if (key === ' ' && event.target?.tagName === 'BUTTON') return;
 
-      // Check if we have a handler for this combination
-      const handler = shortcuts[combination] || shortcuts[key];
-      
+      const combination =
+        (ctrl ? 'ctrl+' : '') + (event.shiftKey ? 'shift+' : '') + (event.altKey ? 'alt+' : '') + key;
+      const handler = shortcuts[combination];
       if (handler) {
         event.preventDefault();
         handler(event);

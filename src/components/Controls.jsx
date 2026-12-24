@@ -1,43 +1,38 @@
 import React, { useState } from 'react';
 import styles from '../styles/components/Controls.module.css';
-import { exportToPNG, exportToSVG, generateShareLink } from '../utils/exportHelpers';
+import { exportToPNG } from '../utils/exportHelpers';
 import { soundManager } from '../utils/SoundManager';
 
-const Controls = React.memo(({ 
-  animating, 
-  onResetView, 
-  onToggleAnimation, 
+const Controls = React.memo(({
+  animating,
+  onResetView,
+  onToggleAnimation,
   onExportData,
-  onToggleSettings, // New prop
-  canvasRef,
-  nodes,
-  edges,
-  clusters,
-  camera,
-  zoom
+  onExportSVG,
+  onShare,
+  onToggleSettings,
+  timelineOpen,
+  onToggleTimeline,
+  pathOpen,
+  onTogglePath,
+  canvasRef
 }) => {
   const [showExportMenu, setShowExportMenu] = useState(false);
+  const [shareLabel, setShareLabel] = useState('Copy Share Link');
 
-  const handleExportPNG = () => {
-    exportToPNG(canvasRef, 'bude-global-neuro-chain.png');
-    setShowExportMenu(false);
-  };
-
-  const handleExportSVG = () => {
-    exportToSVG(canvasRef, 'bude-global-neuro-chain.svg');
+  const runExport = (exporter) => () => {
+    exporter();
     setShowExportMenu(false);
   };
 
   const handleShareLink = async () => {
-    const link = generateShareLink({ nodes, edges, clusters, camera, zoom });
     try {
-        await navigator.clipboard.writeText(link);
-        alert('Share link copied to clipboard!'); // Or use a toast notification if available
-    } catch (err) {
-        console.error('Failed to copy link:', err);
-        // Fallback or error handling
+      await onShare();
+      setShareLabel('Link copied');
+    } catch {
+      setShareLabel('Copy it from the address bar');
     }
-    setShowExportMenu(false);
+    setTimeout(() => setShareLabel('Copy Share Link'), 2500);
   };
 
   const [isMuted, setIsMuted] = useState(!soundManager.enabled);
@@ -54,6 +49,7 @@ const Controls = React.memo(({
         className={styles.controlBtn}
         onClick={onToggleSettings}
         title="View Settings"
+        aria-label="View Settings"
       >
         <span className={styles.icon}>⚙️</span>
       </button>
@@ -62,6 +58,7 @@ const Controls = React.memo(({
         className={styles.controlBtn}
         onClick={onResetView}
         title="Reset View (R)"
+        aria-label="Reset View (R)"
       >
         <span className={styles.icon}>⟲</span>
       </button>
@@ -70,6 +67,7 @@ const Controls = React.memo(({
         className={`${styles.controlBtn} ${animating ? styles.active : ''}`}
         onClick={onToggleAnimation}
         title={animating ? 'Pause (Space)' : 'Play (Space)'}
+        aria-label={animating ? 'Pause (Space)' : 'Play (Space)'}
       >
         <span className={styles.icon}>{animating ? '⏸' : '▶'}</span>
       </button>
@@ -78,10 +76,31 @@ const Controls = React.memo(({
         className={`${styles.controlBtn} ${isMuted ? styles.muted : ''}`}
         onClick={handleToggleMute}
         title="Toggle Sound"
+        aria-label="Toggle Sound"
       >
         <span className={styles.icon}>{isMuted ? '🔇' : '🔊'}</span>
       </button>
       
+      <button
+        className={`${styles.controlBtn} ${timelineOpen ? styles.active : ''}`}
+        onClick={onToggleTimeline}
+        aria-pressed={timelineOpen}
+        title="Timeline"
+        aria-label="Timeline"
+      >
+        <span className={styles.icon}>⏳</span>
+      </button>
+
+      <button
+        className={`${styles.controlBtn} ${pathOpen ? styles.active : ''}`}
+        onClick={onTogglePath}
+        aria-pressed={pathOpen}
+        title="Find a path between two innovations"
+        aria-label="Find a path between two innovations"
+      >
+        <span className={styles.icon}>🧭</span>
+      </button>
+
       <div className={styles.separator} />
       
       <div className={styles.exportGroup}>
@@ -89,23 +108,24 @@ const Controls = React.memo(({
           className={styles.controlBtn}
           onClick={() => setShowExportMenu(!showExportMenu)}
           title="Export Options"
+          aria-label="Export Options"
         >
           <span className={styles.icon}>↓</span>
         </button>
         
         {showExportMenu && (
           <div className={styles.exportMenu}>
-            <button onClick={handleExportPNG} className={styles.exportOption}>
+            <button onClick={runExport(() => exportToPNG(canvasRef, 'bude-global-neuro-chain.png'))} className={styles.exportOption}>
               📷 Export PNG
             </button>
-            <button onClick={handleExportSVG} className={styles.exportOption}>
+            <button onClick={runExport(onExportSVG)} className={styles.exportOption}>
               🎨 Export SVG
             </button>
-            <button onClick={onExportData} className={styles.exportOption}>
+            <button onClick={runExport(onExportData)} className={styles.exportOption}>
               📄 Export JSON
             </button>
             <button onClick={handleShareLink} className={styles.exportOption}>
-              🔗 Copy Share Link
+              🔗 {shareLabel}
             </button>
           </div>
         )}

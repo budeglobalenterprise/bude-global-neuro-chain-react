@@ -1,5 +1,5 @@
 import './styles/global.css';
-import { useState, useEffect, useRef, useCallback } from 'react';
+import { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import CanvasNetwork from './components/CanvasNetwork';
 import TitleBlock from './components/TitleBlock';
 import Legend from './components/Legend';
@@ -15,12 +15,14 @@ import StatsPanel from './components/StatsPanel';
 import ViewSettings from './components/ViewSettings';
 import DetailPanel from './components/DetailPanel';
 import TimelineControl from './components/TimelineControl';
-import ErrorBoundary from './components/ErrorBoundary';
+import PathFinder from './components/PathFinder';
 import useKeyboardShortcuts from './hooks/useKeyboardShortcuts';
 import { config, validateEnv, debug } from './config/env';
 import { initializeFeatures, cleanupFeatures } from './config/featureRegistry';
 import { gestureConfig } from './config/gesture';
 import GestureStatus from './components/GestureStatus';
+import { edgeKey, findPath, getNeighbors } from './utils/graph';
+import { exportToSVG, generateShareLink, parseShareLink } from './utils/exportHelpers';
 
 // Import data
 import clustersData from './data/clusters.json';
@@ -34,6 +36,8 @@ if (config.debugMode) {
   debug.log('App initialized with config:', config);
 }
 
+const REDUCED_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 function App() {
   const [data, setData] = useState({
     clusters: clustersData,
@@ -41,46 +45,86 @@ function App() {
     edges: edgesData,
     descriptions: descriptionsData
   });
-  
+  const [shared] = useState(() => parseShareLink(window.location.search, nodesData));
+
   const [hoveredNode, setHoveredNode] = useState(null);
-  const [selectedNode, setSelectedNode] = useState(null); // Persistent selection for DetailPanel
+  const [selectedId, setSelectedId] = useState(shared.nodeId);
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
-  const [animating, setAnimating] = useState(true);
-  const [cameraTarget, setCameraTarget] = useState({ x: 0, y: 0 });
+  const [animating, setAnimating] = useState(!REDUCED_MOTION);
   const [showSettings, setShowSettings] = useState(false);
   const [searchState, setSearchState] = useState({ term: '', matchedIds: [] });
   const [hiddenClusters, setHiddenClusters] = useState(new Set());
-  const [currentYear] = useState(2025); // Default to "Now"
-  
-  // Live state from CanvasNetwork for dynamic minimap
-  const [liveNodes, setLiveNodes] = useState([]);
-  const [liveCamera, setLiveCamera] = useState({ x: 0, y: 0 });
-  const [liveZoom, setLiveZoom] = useState(1);
+  const [year, setYear] = useState(shared.year); // null = timeline off
+  const [route, setRoute] = useState(
+    shared.from || shared.to ? { from: shared.from, to: shared.to } : null
+  ); // null = path finder closed
+  // Camera request for the canvas; every new object is a new request
+  const [focus, setFocus] = useState(() => {
+    if (shared.nodeId) return { nodeId: shared.nodeId, zoom: shared.zoom };
+    return shared.zoom ? { x: 0, y: 0, zoom: shared.zoom } : null;
+  });
+  // What the canvas is showing now, reported a few times a second
+  const [view, setView] = useState({ x: 0, y: 0, zoom: 1, nodes: nodesData });
   const [isMobile, setIsMobile] = useState(window.innerWidth <= 768);
 
-  // Auto-detect mobile and handle resize
   useEffect(() => {
-    const handleResize = () => {
-        setIsMobile(window.innerWidth <= 768);
-    };
+    const handleResize = () => setIsMobile(window.innerWidth <= 768);
     window.addEventListener('resize', handleResize);
     return () => window.removeEventListener('resize', handleResize);
   }, []);
 
+  const nodeById = useMemo(() => new Map(data.nodes.map((n) => [n.id, n])), [data.nodes]);
+  const years = useMemo(
+    () => [...new Set(data.nodes.map((n) => n.year).filter((y) => y !== undefined))].sort((a, b) => a - b),
+    [data.nodes]
+  );
+  const undatedCount = useMemo(() => data.nodes.filter((n) => n.year === undefined).length, [data.nodes]);
+
+  const selectedNode = nodeById.get(selectedId) || null;
+  const neighbors = useMemo(() => {
+    if (!selectedNode) return null;
+    const { builtOn, ledTo } = getNeighbors(data.edges, selectedNode.id);
+    const known = (ids) => ids.map((id) => nodeById.get(id)).filter(Boolean);
+    return { builtOn: known(builtOn), ledTo: known(ledTo) };
+  }, [selectedNode, data.edges, nodeById]);
+
+  const path = useMemo(
+    () => (route?.from && route?.to ? findPath(data.edges, route.from, route.to) : null),
+    [route, data.edges]
+  );
+
+  // A path wins over the selected node's direct links
+  const highlight = useMemo(() => {
+    if (path) {
+      return {
+        ids: new Set(path),
+        edges: new Set(path.slice(1).map((id, i) => edgeKey(path[i], id)))
+      };
+    }
+    if (!selectedNode) return null;
+    return {
+      ids: new Set([selectedNode, ...neighbors.builtOn, ...neighbors.ledTo].map((n) => n.id)),
+      edges: new Set([
+        ...neighbors.builtOn.map((n) => edgeKey(n.id, selectedNode.id)),
+        ...neighbors.ledTo.map((n) => edgeKey(selectedNode.id, n.id))
+      ])
+    };
+  }, [path, selectedNode, neighbors]);
+
+  const [framedPath, setFramedPath] = useState(null);
+  if (path !== framedPath) {
+    setFramedPath(path);
+    if (path) setFocus({ nodeIds: path });
+  }
 
   const toggleClusterVisibility = (clusterId) => {
-    setHiddenClusters(prev => {
+    setHiddenClusters((prev) => {
       const next = new Set(prev);
-      if (next.has(clusterId)) {
-        next.delete(clusterId);
-      } else {
-        next.add(clusterId);
-      }
+      if (!next.delete(clusterId)) next.add(clusterId);
       return next;
     });
   };
-  
-  // View Settings State
+
   const [viewSettings, setViewSettings] = useState({
     renderLabels: true,
     renderGlow: true,
@@ -90,99 +134,50 @@ function App() {
   });
 
   const handleToggleViewSetting = (key) => {
-    setViewSettings(prev => ({
-      ...prev,
-      [key]: !prev[key]
-    }));
+    setViewSettings((prev) => ({ ...prev, [key]: !prev[key] }));
   };
 
   const handleSetTheme = (theme) => {
-    setViewSettings(prev => ({
-      ...prev,
-      theme
-    }));
+    setViewSettings((prev) => ({ ...prev, theme }));
   };
 
-  // Phase 15: Guided Tour Camera Driver
   const handleTourStepChange = useCallback((step) => {
-    if (step && step.target) {
-        setCameraTarget({ x: step.target.x, y: step.target.y });
-        setLiveZoom(step.target.zoom);
-    }
+    // Tour targets are camera offsets, so world coordinates are the negative
+    if (step?.target) setFocus({ x: -step.target.x, y: -step.target.y, zoom: step.target.zoom });
   }, []);
-
 
   const searchInputRef = useRef(null);
   const canvasRef = useRef(null);
 
-  // Keyboard shortcuts
+  // Stable callbacks: the canvas is memoised and must not re-render on every view update
+  const handleNodeSelect = useCallback((node) => {
+    setSelectedId(node.id);
+    setRoute(null);
+    setFocus({ nodeId: node.id });
+  }, []);
+  const handleResetView = useCallback(() => setFocus({ x: 0, y: 0, zoom: 1 }), []);
+  const handleToggleAnimation = useCallback(() => setAnimating((prev) => !prev), []);
+
+  const nudge = (dx, dy) => () => setFocus({ dx, dy });
   useKeyboardShortcuts({
-    'ctrl+k': (e) => {
-      e.preventDefault();
-      searchInputRef.current?.focus();
-    },
-    'escape': () => {
+    'ctrl+k': () => searchInputRef.current?.focus(),
+    escape: () => {
       searchInputRef.current?.blur();
       setHoveredNode(null);
+      setSelectedId(null);
+      setRoute(null);
     },
-    ' ': (e) => {
-      if (e.target.tagName !== 'INPUT' && e.target.tagName !== 'TEXTAREA') {
-        e.preventDefault();
-        handleToggleAnimation();
-      }
-    },
-    'r': () => {
-      handleResetView();
-    },
-    'arrowup': (e) => {
-      e.preventDefault();
-      setCameraTarget(prev => ({ x: prev.x, y: prev.y + 50 }));
-    },
-    'arrowdown': (e) => {
-      e.preventDefault();
-      setCameraTarget(prev => ({ x: prev.x, y: prev.y - 50 }));
-    },
-    'arrowleft': (e) => {
-      e.preventDefault();
-      setCameraTarget(prev => ({ x: prev.x + 50, y: prev.y }));
-    },
-    'arrowright': (e) => {
-      e.preventDefault();
-      setCameraTarget(prev => ({ x: prev.x - 50, y: prev.y }));
-    },
+    ' ': handleToggleAnimation,
+    r: handleResetView,
+    arrowup: nudge(0, 50),
+    arrowdown: nudge(0, -50),
+    arrowleft: nudge(50, 0),
+    arrowright: nudge(-50, 0)
   });
 
   const handleDataUpdate = (key, newData) => {
-    setData(prev => ({
-      ...prev,
-      [key]: newData
-    }));
-  };
-
-  const handleFocusCluster = (clusterId) => {
-    const clusterNodes = data.nodes.filter(n => n.cluster === clusterId);
-    if (clusterNodes.length === 0) return;
-    
-    const avgX = clusterNodes.reduce((s, n) => s + n.x, 0) / clusterNodes.length;
-    const avgY = clusterNodes.reduce((s, n) => s + n.y, 0) / clusterNodes.length;
-    setCameraTarget({ x: -avgX, y: -avgY });
-  };
-
-  const handleNodeSelect = (node) => {
-    setCameraTarget({ x: -node.x, y: -node.y });
-    setSelectedNode(node); // Set persistent selection
-  };
-
-  const handleMinimapNavigate = (worldX, worldY) => {
-    setCameraTarget({ x: -worldX, y: -worldY });
-  };
-
-  const handleResetView = () => {
-    setCameraTarget({ x: 0, y: 0 });
-  };
-
-  const handleToggleAnimation = () => {
-    setAnimating(prev => !prev);
+    setHoveredNode(null);
+    setData((prev) => ({ ...prev, [key]: newData }));
   };
 
   const handleExportData = () => {
@@ -195,21 +190,22 @@ function App() {
     URL.revokeObjectURL(url);
   };
 
-// Initialize audio context on user interaction
+  const handleShare = async () => {
+    const link = generateShareLink({
+      nodeId: selectedId,
+      ...(path ? route : {}),
+      year,
+      zoom: view.zoom
+    });
+    window.history.replaceState(null, '', link); // still copyable from the address bar if the clipboard is blocked
+    await navigator.clipboard.writeText(link);
+  };
 
   // Initialize optional features (like gestures) reactively
   useEffect(() => {
-    if (viewSettings.enableGestures) {
-        gestureConfig.enabled = true;
-        initializeFeatures();
-    } else {
-        gestureConfig.enabled = false;
-        cleanupFeatures();
-    }
-    
-    return () => {
-      cleanupFeatures();
-    };
+    gestureConfig.enabled = viewSettings.enableGestures;
+    if (viewSettings.enableGestures) initializeFeatures();
+    return cleanupFeatures;
   }, [viewSettings.enableGestures]);
 
   useEffect(() => {
@@ -238,23 +234,23 @@ function App() {
         setHoveredNode={setHoveredNode}
         setMousePos={setMousePos}
         animating={animating}
-        cameraTarget={cameraTarget}
+        focus={focus}
         canvasRef={canvasRef}
         onNodeClick={handleNodeSelect}
         onResetView={handleResetView}
         onTogglePause={handleToggleAnimation}
-        onNodesUpdate={setLiveNodes}
-        onCameraChange={setLiveCamera}
-        onZoomChange={setLiveZoom}
+        onViewChange={setView}
         viewSettings={viewSettings}
         searchState={searchState}
         hiddenClusters={hiddenClusters}
-        maxYear={currentYear}
+        maxYear={year}
+        highlight={highlight}
+        reducedMotion={REDUCED_MOTION}
         gesturesEnabled={viewSettings.enableGestures}
       />
-      
+
       <TitleBlock isMobile={isMobile} />
-      
+
       <SearchBar
         nodes={data.nodes}
         clusters={data.clusters}
@@ -262,41 +258,53 @@ function App() {
         inputRef={searchInputRef}
         onSearchChange={setSearchState}
       />
-      
+
       <Legend
         clusters={data.clusters}
-        onFocusCluster={handleFocusCluster}
+        onFocusCluster={(cluster) => setFocus({ cluster })}
         hiddenClusters={hiddenClusters}
         onToggleCluster={toggleClusterVisibility}
         defaultCollapsed={isMobile}
       />
 
-      {/* Show DetailPanel if selectedNode exists, otherwise show generic Panel */}
-      {selectedNode ? (
-        <DetailPanel 
-            node={selectedNode}
-            cluster={data.clusters[selectedNode.cluster]}
-            onClose={() => setSelectedNode(null)}
-        />
-      ) : (
-        <Panel 
-            data={data}
-            onDataUpdate={handleDataUpdate}
+      {route && (
+        <PathFinder
+          nodes={data.nodes}
+          route={route}
+          path={path}
+          onRouteChange={setRoute}
+          onStepClick={(id) => setFocus({ nodeId: id, zoom: 1.2 })}
+          onClose={() => setRoute(null)}
         />
       )}
-      
+
+      {selectedNode && !route ? (
+        <DetailPanel
+          node={selectedNode}
+          cluster={data.clusters[selectedNode.cluster]}
+          builtOn={neighbors.builtOn}
+          ledTo={neighbors.ledTo}
+          onNodeSelect={handleNodeSelect}
+          onFindPath={() => setRoute({ from: selectedNode.id, to: null })}
+          onClose={() => setSelectedId(null)}
+        />
+      ) : (
+        <Panel data={data} onDataUpdate={handleDataUpdate} />
+      )}
+
       <Controls
         animating={animating}
         onResetView={handleResetView}
         onToggleAnimation={handleToggleAnimation}
         onExportData={handleExportData}
+        onExportSVG={() => exportToSVG(view.nodes, data.edges, data.clusters, 'bude-global-neuro-chain.svg')}
+        onShare={handleShare}
         onToggleSettings={() => setShowSettings(!showSettings)}
+        timelineOpen={year !== null}
+        onToggleTimeline={() => setYear(year === null ? years[years.length - 1] : null)}
+        pathOpen={route !== null}
+        onTogglePath={() => setRoute(route ? null : { from: selectedId, to: null })}
         canvasRef={canvasRef}
-        nodes={data.nodes}
-        edges={data.edges}
-        clusters={data.clusters}
-        camera={cameraTarget}
-        zoom={1}
       />
 
       {showSettings && (
@@ -324,11 +332,11 @@ function App() {
       />
       
       <Minimap
-        nodes={liveNodes.length > 0 ? liveNodes : data.nodes}
+        nodes={view.nodes}
         clusters={data.clusters}
-        camera={liveCamera}
-        zoom={liveZoom}
-        onNavigate={handleMinimapNavigate}
+        camera={view}
+        zoom={view.zoom}
+        onNavigate={(x, y) => setFocus({ x, y })}
         hoveredNode={hoveredNode}
         selectedNode={selectedNode}
       />
@@ -341,21 +349,9 @@ function App() {
       
       <Footer />
       
-      <div style={{
-        position: 'fixed',
-        bottom: '2rem',
-        left: '50%',
-        transform: 'translateX(-50%)',
-        fontSize: '0.6rem',
-        color: 'var(--text-muted)',
-        letterSpacing: '0.25em',
-        textTransform: 'uppercase',
-        opacity: 0.4,
-        zIndex: 10,
-        pointerEvents: 'none'
-      }}>
-        ∞ Open-Ended Network ∞
-      </div>
+      {year !== null && (
+        <TimelineControl years={years} currentYear={year} undatedCount={undatedCount} onChange={setYear} />
+      )}
     </>
   );
 }

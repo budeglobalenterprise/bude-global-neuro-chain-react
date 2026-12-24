@@ -1,19 +1,19 @@
+export const MIN_ZOOM = 0.15;
+export const MAX_ZOOM = 4;
+
 /**
- * Viewport culling - only render nodes visible in current viewport
- * Significantly improves performance for large datasets (10k+ nodes)
+ * Viewport culling - only render nodes visible in current viewport.
+ * `camera` is the screen-pixel offset of the world origin from the canvas centre.
  */
 export const getVisibleNodes = (nodes, camera, zoom, width, height, margin = 200) => {
-  const viewportLeft = (-camera.x - margin) / zoom;
-  const viewportRight = (width - camera.x + margin) / zoom;
-  const viewportTop = (-camera.y - margin) / zoom;
-  const viewportBottom = (height - camera.y + margin) / zoom;
+  const left = (-width / 2 - camera.x - margin) / zoom;
+  const right = (width / 2 - camera.x + margin) / zoom;
+  const top = (-height / 2 - camera.y - margin) / zoom;
+  const bottom = (height / 2 - camera.y + margin) / zoom;
 
-  return nodes.filter(node => {
-    return node.x >= viewportLeft &&
-           node.x <= viewportRight &&
-           node.y >= viewportTop &&
-           node.y <= viewportBottom;
-  });
+  return nodes.filter(node =>
+    node.x >= left && node.x <= right && node.y >= top && node.y <= bottom
+  );
 };
 
 /**

@@ -22,10 +22,14 @@ describe('getVisibleNodes', () => {
 
     const visible = getVisibleNodes(nodes, camera, zoom, width, height);
     
-    // With margin of 200, viewport roughly covers -700 to 700 on x and -600 to 600 on y
-    // Only 'a' and 'b' are guaranteed visible; 'c' at -500,-500 may be outside
-    expect(visible.map(n => n.id)).toContain('a');
-    expect(visible.map(n => n.id)).not.toContain('d'); // definitely outside at 2000,2000
+    // Centred camera, 200px margin: x in [-700, 700], y in [-600, 600]
+    expect(visible.map(n => n.id)).toEqual(['a', 'b', 'c']);
+  });
+
+  it('should follow camera and zoom', () => {
+    // World point (2000, 2000) centred at zoom 2
+    const visible = getVisibleNodes(nodes, { x: -4000, y: -4000 }, 2, 1000, 800);
+    expect(visible.map(n => n.id)).toEqual(['d']);
   });
 
   it('should return all nodes when zoomed out far', () => {
