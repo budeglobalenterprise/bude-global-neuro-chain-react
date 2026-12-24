@@ -79,12 +79,18 @@ export class InventInteractionAdapter {
     if (this.animationId) cancelAnimationFrame(this.animationId);
   }
 
+  /** Called by cleanupFeatures; without it a second adapter doubles every gesture */
+  destroy() {
+    this.stop();
+  }
+
   /**
    * Physics loop for inertia
    */
   runPhysicsLoop() {
     const loop = (now) => {
-      const dt = (now - this.lastFrameTime) / 16.67; // Normalize to 60fps
+      // Normalize to 60fps; capped so a slow frame or hidden tab can't fling the view
+      const dt = Math.min(3, (now - this.lastFrameTime) / 16.67);
       this.lastFrameTime = now;
 
       if (this.isMouseMoving || !this.platform || Object.keys(this.platform).length === 0) {

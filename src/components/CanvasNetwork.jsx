@@ -1,6 +1,6 @@
 import React, { useRef, useEffect, useLayoutEffect, useState, useMemo } from 'react';
 import styles from '../styles/components/CanvasNetwork.module.css';
-import { getLODSettings, getVisibleNodes, SpatialHash, MIN_ZOOM, MAX_ZOOM } from '../utils/viewportCulling';
+import { getLODSettings, getViewCorrection, getVisibleNodes, SpatialHash, MIN_ZOOM, MAX_ZOOM } from '../utils/viewportCulling';
 import { edgeKey, isNodeVisible } from '../utils/graph';
 import { soundManager } from '../utils/SoundManager';
 import { resolveTheme } from '../config/themes';
@@ -210,14 +210,27 @@ const CanvasNetwork = React.memo(({
       });
       return best;
     };
+    // The boundary: no pan or zoom may push every node off screen
+    const keepInView = (ease = 1) => {
+      const v = viewRef.current;
+      const { width, height } = sizeRef.current;
+      const { dx, dy } = getViewCorrection(latest.current.shownNodes, v, width, height);
+      if (Math.abs(dx) < 0.5 && Math.abs(dy) < 0.5) return;
+      v.x += dx * ease;
+      v.y += dy * ease;
+      dirtyRef.current = true;
+    };
     const pan = (dx, dy) => {
+      if (!Number.isFinite(dx) || !Number.isFinite(dy)) return; // a NaN here would blank the canvas for good
       targetRef.current = null;
       viewRef.current.x += dx;
       viewRef.current.y += dy;
+      keepInView();
       dirtyRef.current = true;
     };
     /** Zoom while keeping the world point under (sx, sy) still; defaults to the centre. */
     const zoomBy = (factor, sx = sizeRef.current.width / 2, sy = sizeRef.current.height / 2) => {
+      if (!Number.isFinite(factor)) return;
       targetRef.current = null;
       const v = viewRef.current;
       const zoom = clampZoom(v.zoom * factor);
@@ -226,6 +239,7 @@ const CanvasNetwork = React.memo(({
       v.x = cx - ((cx - v.x) * zoom) / v.zoom;
       v.y = cy - ((cy - v.y) * zoom) / v.zoom;
       v.zoom = zoom;
+      keepInView();
       dirtyRef.current = true;
     };
     const hover = (node) => {
@@ -247,7 +261,7 @@ const CanvasNetwork = React.memo(({
       });
       click?.(node);
     };
-    return { toWorld, nodeAt, pan, zoomBy, hover, select };
+    return { toWorld, nodeAt, keepInView, pan, zoomBy, hover, select };
   });
 
   // Gestures drive the same helpers as the mouse
@@ -632,6 +646,9 @@ const CanvasNetwork = React.memo(({
         heatRef.current *= COOLING;
       }
 
+      // Filters, the timeline and the settling layout can also empty the screen: glide back
+      if (!targetRef.current) view.keepInView(p.reducedMotion ? 1 : 0.15);
+
       // Paused and nothing changed: skip the frame entirely
       const busy = p.animating || cameraMoved || pulsesRef.current.length || ripplesRef.current.length;
       if (!busy && !dirtyRef.current && !broadcastPending) return;
@@ -651,7 +668,7 @@ const CanvasNetwork = React.memo(({
 
     animate();
     return () => cancelAnimationFrame(frame);
-  }, [canvasRef]);
+  }, [canvasRef, view]);
 
   return (
     <div className={styles.canvasContainer}>

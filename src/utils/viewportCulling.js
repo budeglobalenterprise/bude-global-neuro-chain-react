@@ -16,6 +16,54 @@ export const getVisibleNodes = (nodes, camera, zoom, width, height, margin = 200
   );
 };
 
+// 16 directions around the network: enough to follow its outline closely
+const DIRECTIONS = Array.from({ length: 16 }, (_, i) => [Math.cos((i * Math.PI) / 8), Math.sin((i * Math.PI) / 8)]);
+
+/**
+ * How far the view must shift ({ dx, dy } in screen pixels) so the network never leaves the screen:
+ * 1. the screen centre stays inside the network's outline, give or take 15% of the screen;
+ * 2. at least one node is 15% clear of the screen edges, for gaps inside the outline.
+ */
+export const getViewCorrection = (nodes, { x, y, zoom }, width, height) => {
+  if (!nodes.length) return { dx: 0, dy: 0 };
+  let dx = 0;
+  let dy = 0;
+
+  const slack = Math.min(width, height) * 0.15;
+  const edges = DIRECTIONS.map(([ux, uy]) => {
+    let far = -Infinity;
+    for (const node of nodes) far = Math.max(far, node.x * ux + node.y * uy);
+    return far * zoom + slack;
+  });
+  // Fix the worst overshoot first, so the view comes straight back instead of sliding sideways
+  for (let round = 0; round < 4; round++) {
+    const beyond = DIRECTIONS.map(([ux, uy], i) => -((x + dx) * ux + (y + dy) * uy) - edges[i]);
+    const worst = Math.max(...beyond);
+    if (worst <= 0) break;
+    const [ux, uy] = DIRECTIONS[beyond.indexOf(worst)];
+    dx += ux * worst;
+    dy += uy * worst;
+  }
+
+  const limitX = width * 0.35;
+  const limitY = height * 0.35;
+  let nearest = { dx: 0, dy: 0 };
+  let nearestDist = Infinity;
+  for (const node of nodes) {
+    const sx = node.x * zoom + x + dx;
+    const sy = node.y * zoom + y + dy;
+    const nx = Math.max(-limitX, Math.min(limitX, sx)) - sx;
+    const ny = Math.max(-limitY, Math.min(limitY, sy)) - sy;
+    const dist = Math.hypot(nx, ny);
+    if (dist < nearestDist) {
+      nearest = { dx: nx, dy: ny };
+      nearestDist = dist;
+      if (dist === 0) break;
+    }
+  }
+  return { dx: dx + nearest.dx, dy: dy + nearest.dy };
+};
+
 /**
  * Get visible edges (both endpoints must be visible or one endpoint visible)
  */
