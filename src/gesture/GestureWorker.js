@@ -1,9 +1,33 @@
 /**
  * Gesture Worker
- * Off-main-thread processing for MediaPipe and State Machine
+ * Off-main-thread MediaPipe hand detection (Tasks-Vision) + scoring/state machine.
+ * The main thread only grabs camera frames; all inference happens here.
  */
 
 const EPSILON = 1e-6;
+
+/**
+ * The whole gesture vocabulary lives here. MediaPipe's GestureRecognizer returns
+ * these category names; map each to one internal action key. To add or remap a
+ * gesture, change ONE line. (Continuous = held to drive movement; the rest fire
+ * once per pose, debounced by the state machine's hold/cooldown.)
+ *   Open_Palm   -> move/pan          (continuous)
+ *   Pointing_Up -> cursor/inspect    (continuous)
+ *   Closed_Fist -> pause/resume layout
+ *   Victory     -> reset/recenter view
+ *   Thumb_Up    -> open focused node (view just one)
+ *   ILoveYou    -> zoom into cluster
+ *   Thumb_Down  -> zoom back out
+ */
+const GESTURE_MAP = {
+  Open_Palm: 'NAV_PAN',
+  Pointing_Up: 'POINTING_MODE',
+  Closed_Fist: 'PAUSE_TOGGLE',
+  Victory: 'RESET_VIEW',
+  Thumb_Up: 'EXPAND_DETAILS',
+  ILoveYou: 'CLUSTER_EXPAND',
+  Thumb_Down: 'CLUSTER_COLLAPSE',
+};
 
 const LANDMARKS = {
   WRIST: 0,
@@ -29,7 +53,7 @@ const LANDMARKS = {
   PINKY_TIP: 20,
 };
 
-const GESTURE_KEYS = ['NAV_PAN', 'POINTING_MODE', 'INSPECT_MODE', 'LOCK_MODE', 'PUSH_CLICK'];
+const GESTURE_KEYS = [...new Set(Object.values(GESTURE_MAP)), 'PUSH_CLICK'];
 
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -85,13 +109,6 @@ const confidenceFromThreshold = (value, threshold, softness = 0.18) => {
     return 0;
   }
   return clamp((value - threshold) / Math.max(threshold * softness, EPSILON), 0, 1);
-};
-
-const invertConfidence = (value, threshold, softness = 0.2) => {
-  if (threshold <= EPSILON) {
-    return 0;
-  }
-  return clamp((threshold - value) / Math.max(threshold * softness, EPSILON), 0, 1);
 };
 
 class DoubleExponentialFilter2D {
@@ -334,90 +351,6 @@ const buildHandFeatures = (landmarks) => {
   };
 };
 
-const scoreHandGestures = (features, geometryConfig) => {
-  const { fingerStates, basis, palmScale } = features;
-  const index = fingerStates.index;
-  const middle = fingerStates.middle;
-  const ring = fingerStates.ring;
-  const pinky = fingerStates.pinky;
-  const thumb = fingerStates.thumb;
-
-  const fingerSpread = distance3(index.tip, pinky.tip) / palmScale;
-  const extensionThreshold = geometryConfig.extensionThreshold || 0.78;
-  const curledThreshold = geometryConfig.curledFingerThreshold || 0.58;
-  const pointingAlignment = geometryConfig.pointingAlignment || 0.72;
-
-  const extensionScores = {
-    index: clamp(((index.extension / 1.7) * 0.6) + (index.straightness * 0.4), 0, 1),
-    middle: clamp(((middle.extension / 1.7) * 0.6) + (middle.straightness * 0.4), 0, 1),
-    ring: clamp(((ring.extension / 1.7) * 0.6) + (ring.straightness * 0.4), 0, 1),
-    pinky: clamp(((pinky.extension / 1.7) * 0.6) + (pinky.straightness * 0.4), 0, 1),
-    thumb: clamp(((thumb.extension / 1.7) * 0.5) + (thumb.awayFromPalm / 2.2) * 0.5, 0, 1),
-  };
-
-  const openFingerCount = ['index', 'middle', 'ring', 'pinky']
-    .reduce((count, key) => count + (extensionScores[key] >= extensionThreshold ? 1 : 0), 0);
-
-  const openPalmScore = clamp(
-    (openFingerCount / Math.max(geometryConfig.openPalmFingerThreshold || 3, 1)) * 0.5 +
-    clamp(fingerSpread / Math.max(geometryConfig.fingerSeparationThreshold || 0.12, 0.01), 0, 1) * 0.25 +
-    extensionScores.thumb * 0.25,
-    0,
-    1,
-  );
-
-  const pointingScore = clamp(
-    extensionScores.index * 0.45 +
-    confidenceFromThreshold(index.forwardness, pointingAlignment) * 0.25 +
-    confidenceFromThreshold(index.awayFromPalm, 1.4) * 0.1 +
-    invertConfidence(extensionScores.middle, curledThreshold) * 0.08 +
-    invertConfidence(extensionScores.ring, curledThreshold) * 0.06 +
-    invertConfidence(extensionScores.pinky, curledThreshold) * 0.06,
-    0,
-    1,
-  );
-
-  const twoFingerScore = clamp(
-    extensionScores.index * 0.34 +
-    extensionScores.middle * 0.34 +
-    confidenceFromThreshold(distance3(index.tip, middle.tip) / palmScale, 0.45) * 0.12 +
-    invertConfidence(extensionScores.ring, curledThreshold) * 0.1 +
-    invertConfidence(extensionScores.pinky, curledThreshold) * 0.1,
-    0,
-    1,
-  );
-
-  const fistCompactness = (
-    thumb.awayFromPalm +
-    index.awayFromPalm +
-    middle.awayFromPalm +
-    ring.awayFromPalm +
-    pinky.awayFromPalm
-  ) / 5;
-
-  const fistScore = clamp(
-    invertConfidence(fistCompactness, 1.15) * 0.55 +
-    invertConfidence(extensionScores.index, 0.52) * 0.12 +
-    invertConfidence(extensionScores.middle, 0.52) * 0.12 +
-    invertConfidence(extensionScores.ring, 0.52) * 0.11 +
-    invertConfidence(extensionScores.pinky, 0.52) * 0.1,
-    0,
-    1,
-  );
-
-  return {
-    palm: features.palmCenter,
-    basis,
-    fingerStates,
-    scores: {
-      openPalm: openPalmScore,
-      pointing: pointingScore,
-      twoFinger: twoFingerScore,
-      fist: fistScore,
-    },
-  };
-};
-
 let config = null;
 let stateMachine = null;
 let positionFilter = null;
@@ -460,7 +393,10 @@ onmessage = (event) => {
   const dt = Math.max(now - (lastFrameAt || now - 16.67), 1);
   lastFrameAt = now;
 
-  const { multiHandLandmarks = [], multiHandedness = [] } = payload;
+  // Detection runs on the main thread (MediaPipe tasks-vision can't load in a
+  // module worker); the worker just does the cheap scoring + smoothing.
+  const { multiHandLandmarks = [], multiHandedness = [], multiHandGestures = [] } = payload;
+
   const handCount = multiHandLandmarks.length;
 
   if (!handCount) {
@@ -488,11 +424,14 @@ onmessage = (event) => {
   }
 
   try {
-    const hands = multiHandLandmarks.map((landmarks) => {
+    const hands = multiHandLandmarks.map((landmarks, i) => {
       const features = buildHandFeatures(landmarks);
       return {
         landmarks,
-        ...scoreHandGestures(features, config.geometry || {}),
+        palm: features.palmCenter,
+        fingerStates: features.fingerStates,
+        gesture: multiHandGestures[i]?.categoryName || 'None',
+        gestureScore: multiHandGestures[i]?.score || 0,
       };
     });
 
@@ -500,12 +439,7 @@ onmessage = (event) => {
       ? centroid([hands[0].palm, hands[1].palm])
       : hands[0].palm;
 
-    const primaryConfidence = Math.max(
-      hands[0]?.scores.openPalm || 0,
-      hands[0]?.scores.pointing || 0,
-      hands[0]?.scores.twoFinger || 0,
-      hands[0]?.scores.fist || 0,
-    );
+    const primaryConfidence = Math.max(0, ...hands.map((h) => h.gestureScore));
 
     const pos = positionFilter.update(
       { x: 1 - palmTarget.x, y: palmTarget.y },
@@ -513,63 +447,34 @@ onmessage = (event) => {
       now,
     );
 
-    let inspectPos = null;
-    const scores = {
-      NAV_PAN: 0,
-      POINTING_MODE: 0,
-      INSPECT_MODE: 0,
-      LOCK_MODE: 0,
-      PUSH_CLICK: 0,
-    };
-
-    for (let i = 0; i < hands.length; i += 1) {
-      scores.NAV_PAN = Math.max(scores.NAV_PAN, hands[i].scores.openPalm);
-      scores.POINTING_MODE = Math.max(scores.POINTING_MODE, hands[i].scores.pointing);
-      scores.LOCK_MODE = Math.max(scores.LOCK_MODE, hands[i].scores.fist);
+    // Map recognized gesture names -> internal action scores (see GESTURE_MAP).
+    const scores = {};
+    for (const key of GESTURE_KEYS) scores[key] = 0;
+    for (const hand of hands) {
+      const key = GESTURE_MAP[hand.gesture];
+      if (key) scores[key] = Math.max(scores[key], hand.gestureScore);
     }
 
-    if (scores.POINTING_MODE >= scores.NAV_PAN) {
-      const pointerHand = hands.reduce((best, hand) => (
-        hand.scores.pointing > best.scores.pointing ? hand : best
-      ), hands[0]);
+    // The pointing hand drives the cursor.
+    let inspectPos = null;
+    const pointerHand = hands.find((h) => h.gesture === 'Pointing_Up') || hands[0];
+    if (scores.POINTING_MODE > 0) {
       inspectPos = pointerHand.landmarks[LANDMARKS.INDEX_TIP];
     }
 
+    // Two hands -> pinch/spread zoom from the distance between palms.
     let zoomScale = 1;
     if (handCount === 2) {
-      const inspectCombos = [
-        {
-          pointer: hands[1],
-          score: Math.min(Math.max(hands[0].scores.openPalm, hands[0].scores.fist), hands[1].scores.twoFinger),
-        },
-        {
-          pointer: hands[0],
-          score: Math.min(Math.max(hands[1].scores.openPalm, hands[1].scores.fist), hands[0].scores.twoFinger),
-        },
-      ];
-      const bestCombo = inspectCombos[0].score >= inspectCombos[1].score ? inspectCombos[0] : inspectCombos[1];
-      scores.INSPECT_MODE = bestCombo.score;
-      if (bestCombo.score >= 0.45) {
-        inspectPos = bestCombo.pointer.landmarks[LANDMARKS.INDEX_TIP];
-      }
-
       const palmDistance = distance3(hands[0].palm, hands[1].palm);
       if (lastPalmDistance !== null) {
-        const rawScale = palmDistance / Math.max(lastPalmDistance, EPSILON);
-        lastPalmDistance = palmDistance;
-        scores.NAV_PAN = Math.max(scores.NAV_PAN, Math.min(scores.INSPECT_MODE + 0.05, 1));
-        zoomScale = zoomFilter.update(rawScale);
-      } else {
-        lastPalmDistance = palmDistance;
+        zoomScale = zoomFilter.update(palmDistance / Math.max(lastPalmDistance, EPSILON));
       }
+      lastPalmDistance = palmDistance;
     } else {
       lastPalmDistance = null;
     }
 
-    const pointerCandidate = inspectPos ? (
-      hands.find((hand) => hand.landmarks[LANDMARKS.INDEX_TIP] === inspectPos) ||
-      hands.reduce((best, hand) => hand.scores.pointing > best.scores.pointing ? hand : best, hands[0])
-    ) : hands[0];
+    const pointerCandidate = pointerHand;
 
     const pushConfig = config.depthGestures?.pushClick;
     if (pushConfig?.enabled) {
@@ -581,7 +486,7 @@ onmessage = (event) => {
       const deltaFromBaseline = smoothedDepth - baselineDepth;
       lastDepth = smoothedDepth;
 
-      if (scores.POINTING_MODE > 0.5 || scores.INSPECT_MODE > 0.5) {
+      if (scores.POINTING_MODE > 0.5) {
         baselineDepth = lerp(baselineDepth, smoothedDepth, 0.04);
       } else {
         baselineDepth = lerp(baselineDepth, smoothedDepth, 0.18);
@@ -590,7 +495,7 @@ onmessage = (event) => {
       const depthScore = confidenceFromThreshold(deltaFromBaseline, pushConfig.activationThreshold, 0.28);
       const velocityScore = confidenceFromThreshold(depthVelocity, pushConfig.minVelocity, 0.35);
       scores.PUSH_CLICK = clamp(
-        Math.max(scores.POINTING_MODE, scores.INSPECT_MODE) * 0.45 +
+        scores.POINTING_MODE * 0.45 +
         depthScore * 0.4 +
         velocityScore * 0.15,
         0,

@@ -1,5 +1,6 @@
 import React from 'react';
 import styles from '../styles/components/DetailPanel.module.css';
+import { sanitizeHTML } from '../config/security.js';
 
 const DetailPanel = React.memo(({ node, cluster, onClose, onNodeSelect }) => {
   if (!node) return null;
@@ -39,7 +40,7 @@ const DetailPanel = React.memo(({ node, cluster, onClose, onNodeSelect }) => {
         {node.description && (
             <div className={styles.section}>
                 <h3>Description</h3>
-                <div className={styles.description} dangerouslySetInnerHTML={{ __html: typeof node.description === 'object' ? node.description.body : node.description }} />
+                <div className={styles.description} dangerouslySetInnerHTML={{ __html: sanitizeHTML(typeof node.description === 'object' ? node.description.body : node.description) }} />
             </div>
         )}
 

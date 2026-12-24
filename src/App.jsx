@@ -241,6 +241,8 @@ function App() {
         cameraTarget={cameraTarget}
         canvasRef={canvasRef}
         onNodeClick={handleNodeSelect}
+        onResetView={handleResetView}
+        onTogglePause={handleToggleAnimation}
         onNodesUpdate={setLiveNodes}
         onCameraChange={setLiveCamera}
         onZoomChange={setLiveZoom}

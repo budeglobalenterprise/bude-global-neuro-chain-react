@@ -1,5 +1,6 @@
 import React, { useMemo } from 'react';
 import styles from '../styles/components/Tooltip.module.css';
+import { sanitizeHTML } from '../config/security.js';
 
 const Tooltip = React.memo(({ hoveredNode, mousePos, clusters, edges, descriptions }) => {
   const connectionCount = useMemo(() => {
@@ -20,7 +21,7 @@ const Tooltip = React.memo(({ hoveredNode, mousePos, clusters, edges, descriptio
         const desc = descriptions[hoveredNode.id];
         // Handle object structure from descriptions.json
         if (typeof desc === 'object') {
-            return { __html: desc.body };
+            return { __html: sanitizeHTML(desc.body) };
         }
         return desc; // Should be a string
     }

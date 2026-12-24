@@ -28,6 +28,19 @@ export default defineConfig(({ mode }) => {
         },
         workbox: {
           maximumFileSizeToCacheInBytes: 10 * 1024 * 1024, // 10 MiB
+          // Don't precache the ~13MB MediaPipe assets — gesture control is opt-in.
+          // Fetch them on first use and cache-first thereafter.
+          globIgnores: ['**/mediapipe/**'],
+          runtimeCaching: [
+            {
+              urlPattern: ({ url }) => url.pathname.includes('/mediapipe/'),
+              handler: 'CacheFirst',
+              options: {
+                cacheName: 'mediapipe-assets',
+                expiration: { maxEntries: 20, maxAgeSeconds: 60 * 60 * 24 * 30 },
+              },
+            },
+          ],
         }
       })
     ],

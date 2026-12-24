@@ -79,5 +79,10 @@ temp/
 .vercel
 .netlify
 lint.txt
-/scripts
+/scripts/*
+!/scripts/copy-mediapipe.mjs
+!/scripts/check-data.mjs
 *.md
+
+# MediaPipe assets copied from node_modules at build time
+public/mediapipe/

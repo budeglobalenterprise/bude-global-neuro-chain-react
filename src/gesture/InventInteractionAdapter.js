@@ -42,6 +42,7 @@ export class InventInteractionAdapter {
       this.unsubscribes.push(intentBus.subscribe(INTENTS.PAN, (e) => this.handlePan(e)));
       this.unsubscribes.push(intentBus.subscribe(INTENTS.ZOOM, (e) => this.handleZoom(e)));
       this.unsubscribes.push(intentBus.subscribe(INTENTS.ROTATE, (e) => this.handleRotate(e)));
+      this.unsubscribes.push(intentBus.subscribe(INTENTS.RESET_VIEW, () => this.handleReset()));
     }
 
     // Exploration Group
@@ -211,9 +212,34 @@ export class InventInteractionAdapter {
     }
   }
 
+  /**
+   * Handle node selection (push-to-click)
+   */
+  handleSelect(event) {
+    if (this.isMouseMoving) return;
+    if (this.platform.selectNode) {
+      this.platform.selectNode(event.payload.x, event.payload.y);
+    }
+  }
+
+  /**
+   * Recenter / reset the view
+   */
+  handleReset() {
+    if (this.platform.resetView) {
+      this.platform.resetView();
+    }
+  }
+
   handlePause() {
-    intentBus.pause();
-    setTimeout(() => intentBus.resume(), 1000); // Resume after pause gesture clears
+    // Toggle the network layout animation if the platform supports it,
+    // otherwise fall back to muting gesture intents briefly.
+    if (this.platform.togglePause) {
+      this.platform.togglePause();
+    } else {
+      intentBus.pause();
+      setTimeout(() => intentBus.resume(), 1000);
+    }
   }
 
   handleLock() {

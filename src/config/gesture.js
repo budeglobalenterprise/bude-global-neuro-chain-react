@@ -100,6 +100,7 @@ export const gestureConfig = {
     width: 640,
     height: 480,
     facingMode: 'user',
+    targetFps: 24, // cap inference rate; frames are skipped to stay under this and never overlap
   },
   
   // MediaPipe Hands settings
@@ -110,7 +111,14 @@ export const gestureConfig = {
   },
 
 
-  // Phase 9 & 10: Advanced Vocabulary & Invent Integration
+  // How fast gestures move the view. Lower = calmer/slower (raise if it feels sluggish).
+  movement: {
+    panSpeed: 0.9,   // hand-pan speed multiplier
+    zoomSpeed: 1.0,  // two-hand zoom multiplier
+  },
+
+  // Gesture debounce. Continuous poses (pan/point) trigger fast; one-shot poses
+  // (pause/reset/expand) need a longer hold + cooldown so they don't misfire.
   stateMachine: {
     holdDuration: 110,
     gracePeriod: 220,
@@ -118,10 +126,13 @@ export const gestureConfig = {
     cooldown: 500,
     confidenceThreshold: 0.7,
     gestures: {
-      NAV_PAN: { holdDuration: 110, gracePeriod: 220, confidenceThreshold: 0.62 },
-      POINTING_MODE: { holdDuration: 80, gracePeriod: 140, confidenceThreshold: 0.68 },
-      INSPECT_MODE: { holdDuration: 120, gracePeriod: 180, confidenceThreshold: 0.72 },
-      LOCK_MODE: { holdDuration: 180, gracePeriod: 260, confidenceThreshold: 0.74 },
+      NAV_PAN: { holdDuration: 80, gracePeriod: 200, confidenceThreshold: 0.45 },
+      POINTING_MODE: { holdDuration: 60, gracePeriod: 140, confidenceThreshold: 0.45 },
+      PAUSE_TOGGLE: { holdDuration: 350, gracePeriod: 120, cooldown: 1200, confidenceThreshold: 0.6 },
+      RESET_VIEW: { holdDuration: 350, gracePeriod: 120, cooldown: 1200, confidenceThreshold: 0.6 },
+      EXPAND_DETAILS: { holdDuration: 300, gracePeriod: 120, cooldown: 1000, confidenceThreshold: 0.6 },
+      CLUSTER_EXPAND: { holdDuration: 300, gracePeriod: 120, cooldown: 900, confidenceThreshold: 0.6 },
+      CLUSTER_COLLAPSE: { holdDuration: 300, gracePeriod: 120, cooldown: 900, confidenceThreshold: 0.6 },
       PUSH_CLICK: { holdDuration: 65, gracePeriod: 90, cooldown: 420, confidenceThreshold: 0.82 },
     },
   },

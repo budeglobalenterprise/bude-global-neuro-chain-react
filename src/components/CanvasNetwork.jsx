@@ -16,6 +16,8 @@ const CanvasNetwork = React.memo(({
   cameraTarget,
   canvasRef: externalCanvasRef,
   onNodeClick,
+  onResetView,
+  onTogglePause,
   onNodesUpdate,
   onCameraChange,
   onZoomChange,
@@ -102,6 +104,7 @@ const CanvasNetwork = React.memo(({
   const timeRef = useRef(0);
   const animationFrameRef = useRef(null);
   const spatialHashRef = useRef(new SpatialHash(100));
+  const settledRef = useRef(0); // frames the layout has been near-rest; stops physics when it cools
   
   // Visual effects state
   const pulsesRef = useRef([]); 
@@ -212,14 +215,32 @@ const CanvasNetwork = React.memo(({
             const node = (data.nodes || []).find(n => n.id === hoveredNode);
             if (node) onNodeClick(node);
           }
-        }
+        },
+        // Push-to-click: focus the node under the cursor and open it.
+        selectNode: (x, y) => {
+          const world = screenToWorld(x * dimensions.width, y * dimensions.height);
+          const node = (processedNodes || []).find(n => {
+            const dx = world.x - n.x;
+            const dy = world.y - n.y;
+            return Math.sqrt(dx * dx + dy * dy) < n.size * 2.5;
+          });
+          if (node) {
+            setHoveredNode(node.id);
+            if (onNodeClick) onNodeClick(node);
+          }
+        },
+        resetView: () => { if (onResetView) onResetView(); setZoom(1); },
+        togglePause: () => { if (onTogglePause) onTogglePause(); },
+        // Expand/collapse cluster ≈ zoom toward / away from the network.
+        expandCluster: () => setZoom(prev => Math.min(3, prev * 1.3)),
+        collapseCluster: () => setZoom(prev => Math.max(0.25, prev * 0.77)),
       });
     }
 
     return () => {
       if (adapter && adapter.setPlatform) adapter.setPlatform(null);
     };
-  }, [gesturesEnabled, dimensions, processedNodes, hoveredNode, onNodeClick, data.nodes, screenToWorld, setHoveredNode]);
+  }, [gesturesEnabled, dimensions, processedNodes, hoveredNode, onNodeClick, onResetView, onTogglePause, data.nodes, screenToWorld, setHoveredNode]);
 
   // Build spatial hash from visible nodes
   useEffect(() => {
@@ -523,6 +544,11 @@ const CanvasNetwork = React.memo(({
     canvas.style.height = dimensions.height + 'px';
     ctx.scale(dpr, dpr);
 
+    // Re-heat the layout: this effect re-runs whenever data, camera, zoom, hover,
+    // theme or settings change, so any interaction restarts the physics.
+    settledRef.current = 0;
+    const SETTLE_FRAMES = 30; // ~0.5s near-rest before physics sleeps
+
     const animate = () => {
       const now = performance.now();
       if (animating) {
@@ -563,8 +589,9 @@ const CanvasNetwork = React.memo(({
       // RADIAL LAYOUT CONSTANTS
       const CLUSTER_KEYS = Object.keys(data.clusters);
       
-      // Apply forces
-      if (animating) {
+      // Apply forces (skipped once the layout has settled, until something re-heats it)
+      const runPhysics = animating && settledRef.current <= SETTLE_FRAMES;
+      if (runPhysics) {
         // Optimization: Build spatial grid for fast repulsion queries
         spatialHashRef.current.build(processedNodes);
         
@@ -671,9 +698,11 @@ const CanvasNetwork = React.memo(({
         }
 
         // 4. Update Positions (Velocity Integration)
+        let maxV = 0;
         processedNodes.forEach(node => {
           if (node.isDragging) {
              node.vx = 0; node.vy = 0;
+             maxV = Infinity; // never sleep while a node is held
           } else {
              node.vx *= DAMPING;
              node.vy *= DAMPING;
@@ -685,10 +714,14 @@ const CanvasNetwork = React.memo(({
              if (vMag < 0.1) {
                 node.vx = 0; node.vy = 0;
              }
+             if (vMag > maxV) maxV = vMag;
              node.x += node.vx;
              node.y += node.vy;
           }
         });
+
+        // Cool down: once the whole graph is near-rest, let physics sleep.
+        settledRef.current = maxV < 0.1 ? settledRef.current + 1 : 0;
 
         // Broadcast node positions to parent (for minimap) - throttled
         if (onNodesUpdate && Math.floor(time * 60) % 3 === 0) {

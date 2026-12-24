@@ -29,13 +29,13 @@ The platform now features a professional-grade gesture interaction layer, allowi
 | Zero-Lag Precision                                                 | Futuristic HUD                                 |
 | :----------------------------------------------------------------- | :--------------------------------------------- |
 | ![Hand Gestures in Action](public/images/hand_gestures_action.png) | ![HUD Preview](public/images/hud_preview.png)  |
-| _Off-main-thread processing via Web Workers_                       | _Real-time landmark tracking & scanning lines_ |
+| _Pre-trained gesture recognition, frame-throttled for smoothness_  | _Real-time landmark tracking & scanning lines_ |
 
 ### Key interaction Features:
 
 - **Zero-Touch Navigation**: Pan, Zoom, and Rotate the 3D network with simple hand signs.
 - **Dynamic LOD (Level of Detail)**: Intelligent rendering simplification during active movement for 60FPS thread safety.
-- **Background Intelligence**: MediaPipe hand-tracking and gesture detection offloaded to a dedicated **Web Worker**.
+- **Background Intelligence**: Pre-trained MediaPipe `GestureRecognizer` (Tasks-Vision) classifies named hand gestures, frame-throttled (~24fps) to stay smooth. Gesture scoring, smoothing and the state machine run in a dedicated **Web Worker** to keep that work off the render path.
 - **Cinematic Feedback**: High-tech HUD with scanning effects, lock-on crosshairs, and spatial ripples on intent execution.
 
 ---
@@ -149,10 +149,10 @@ This project makes those relationships visible. It's for anyone curious about ho
 
 ### Performance & Scalability
 
-- **GPU-Accelerated Rendering** - Canvas-based engine supporting 10,000+ nodes
-- **Incremental Loading** - Dynamic data streaming for large historical datasets
+- **Canvas 2D Rendering** - Smooth at the current ~715-node / ~1.8k-edge dataset; physics sleeps once the layout settles to avoid idle CPU burn
+- **Spatial-Hash Physics** - Grid-based repulsion (O(N)) instead of naive O(N²)
 - **Memoized Components** - React optimization for 60fps interactions
-- **Zero-Dependency Core** - Self-contained physics and rendering engines
+- **Self-Contained Engine** - Physics and rendering built in-house (no graph-layout dependency)
 
 ### Research Capabilities
 
