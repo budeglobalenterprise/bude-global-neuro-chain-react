@@ -9,6 +9,8 @@ export const THEMES = {
     glow: true,
     pulses: true,
     draggable: true, 
+    // The default style follows the app's light or dark mode; the others keep their own colours
+    light: { background: '#eef1f5', text: '#1f2937', nodeBase: '#64748b', edgeBase: '#64748b', glow: false },
     font: "'JetBrains Mono', monospace",
     physics: { 
         repulsion: 8000, 
@@ -165,4 +167,9 @@ export const THEMES = {
         centerGravity: 0.05 /* Tighter pack like a map? */
     }
   }
+};
+
+export const resolveTheme = ({ theme, isLight }) => {
+  const base = THEMES[theme] || THEMES.default;
+  return isLight && base.light ? { ...base, ...base.light } : base;
 };

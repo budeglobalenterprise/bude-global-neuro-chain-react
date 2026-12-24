@@ -2,13 +2,29 @@ import React from 'react';
 import styles from '../styles/components/ViewSettings.module.css';
 import { THEMES } from '../config/themes';
 
-const ViewSettings = ({ settings, onToggleSetting, onSetTheme, onClose }) => {
+const ViewSettings = ({ settings, scheme, onSetScheme, onToggleSetting, onSetTheme, onClose }) => {
   return (
     <div className={styles.settingsPanel}>
       <div className={styles.header}>
         <h3>View Settings</h3>
         <button className={styles.closeBtn} aria-label="Close settings" onClick={onClose}>×</button>
       </div>
+
+      <fieldset className={styles.schemes}>
+        <legend>Appearance</legend>
+        {['light', 'dark', 'system'].map((value) => (
+          <label key={value}>
+            <input
+              type="radio"
+              name="color-scheme"
+              value={value}
+              checked={scheme === value}
+              onChange={() => onSetScheme(value)}
+            />
+            {value}
+          </label>
+        ))}
+      </fieldset>
 
       <div className={styles.section}>
         <h4>Visibility</h4>
@@ -71,7 +87,7 @@ const ViewSettings = ({ settings, onToggleSetting, onSetTheme, onClose }) => {
       <div className={styles.separator} />
 
       <div className={styles.section}>
-        <h4>Themes ({Object.keys(THEMES).length})</h4>
+        <h4>Map style ({Object.keys(THEMES).length})</h4>
         <div className={styles.themeGrid}>
           {Object.entries(THEMES).map(([key, theme]) => (
             <button 

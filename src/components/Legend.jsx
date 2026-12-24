@@ -45,7 +45,7 @@ const Legend = React.memo(({ clusters, onFocusCluster, hiddenClusters, onToggleC
                             <span
                                 className={styles.legendDot}
                                 style={{ 
-                                    backgroundColor: isHidden ? '#333' : cluster.color,
+                                    backgroundColor: isHidden ? 'var(--text-dim)' : cluster.color,
                                     boxShadow: isHidden ? 'none' : `0 0 8px ${cluster.color}`
                                 }}
                             />

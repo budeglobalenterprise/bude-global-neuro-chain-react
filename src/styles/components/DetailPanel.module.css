@@ -4,14 +4,14 @@
   right: 2rem;
   bottom: 2rem;
   width: 400px;
-  background: rgba(12, 12, 18, 0.95);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: color-mix(in srgb, var(--panel) 95%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ink) 12%, transparent);
   border-radius: 12px;
   backdrop-filter: blur(24px);
   z-index: 20; /* Above regular panel */
   display: flex;
   flex-direction: column;
-  box-shadow: -10px 0 40px rgba(0,0,0,0.5);
+  box-shadow: -10px 0 40px color-mix(in srgb, var(--shadow) 50%, transparent);
   animation: slideIn 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -26,7 +26,7 @@
   right: 1rem;
   background: none;
   border: none;
-  color: #888;
+  color: var(--text-dim);
   font-size: 1.5rem;
   line-height: 1;
   cursor: pointer;
@@ -35,18 +35,18 @@
 }
 
 .closeBtn:hover {
-  color: #fff;
+  color: var(--text-strong);
 }
 
 .header {
   padding: 2rem 1.5rem 1.5rem;
-  border-bottom: 1px solid rgba(255,255,255,0.08);
+  border-bottom: 1px solid color-mix(in srgb, var(--ink) 8%, transparent);
 }
 
 .clusterBadge {
     display: inline-block;
     padding: 0.2rem 0.5rem;
-    border: 1px solid #555;
+    border: 1px solid color-mix(in srgb, var(--ink) 30%, transparent);
     border-radius: 4px;
     font-size: 0.6rem;
     text-transform: uppercase;
@@ -59,14 +59,14 @@
   font-family: 'Playfair Display', serif;
   font-size: 2rem;
   line-height: 1.1;
-  background: linear-gradient(135deg, #fff 0%, #aaa 100%);
+  background: linear-gradient(135deg, var(--text-strong) 0%, var(--text-dim) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .year {
     font-family: 'JetBrains Mono', monospace;
-    color: #00ffff;
+    color: var(--accent);
     margin-top: 0.5rem;
     font-size: 0.9rem;
 }
@@ -87,14 +87,14 @@
     letter-spacing: 0.1em;
     color: var(--text-muted);
     margin-bottom: 0.8rem;
-    border-bottom: 1px solid rgba(255,255,255,0.05);
+    border-bottom: 1px solid color-mix(in srgb, var(--ink) 5%, transparent);
     padding-bottom: 0.3rem;
 }
 
 .description {
     font-size: 0.9rem;
     line-height: 1.6;
-    color: #ddd;
+    color: var(--text-secondary);
 }
 
 .metaGrid {
@@ -102,7 +102,7 @@
     grid-template-columns: 1fr 1fr;
     gap: 1rem;
     margin-bottom: 2rem;
-    background: rgba(255,255,255,0.02);
+    background: color-mix(in srgb, var(--ink) 2%, transparent);
     padding: 1rem;
     border-radius: 8px;
 }
@@ -110,20 +110,20 @@
 .metaItem label {
     display: block;
     font-size: 0.65rem;
-    color: #888;
+    color: var(--text-dim);
     margin-bottom: 0.3rem;
     text-transform: uppercase;
 }
 
 .statusValue {
-    color: #ff6b35;
+    color: var(--orange);
     font-weight: 600;
     font-size: 0.9rem;
 }
 
 .meter {
     height: 6px;
-    background: rgba(255,255,255,0.1);
+    background: color-mix(in srgb, var(--ink) 10%, transparent);
     border-radius: 3px;
     overflow: hidden;
     margin-top: 5px;
@@ -144,10 +144,10 @@
 .tag {
     font-size: 0.75rem;
     padding: 0.3rem 0.6rem;
-    background: rgba(255,255,255,0.05);
-    border: 1px solid rgba(255,255,255,0.1);
+    background: color-mix(in srgb, var(--ink) 5%, transparent);
+    border: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);
     border-radius: 20px;
-    color: #ccc;
+    color: var(--text-secondary);
 }
 
 .link {
@@ -163,14 +163,14 @@
 
 .tagLink:hover,
 .tagLink:focus-visible {
-    border-color: #00ffff;
-    color: #fff;
+    border-color: var(--accent);
+    color: var(--text-strong);
 }
 
 .credit {
     margin-top: 0.8rem;
     font-size: 0.7rem;
-    color: #999;
+    color: var(--text-dim);
 }
 
 .credit a {
@@ -186,9 +186,9 @@
 .actionBtn {
     flex: 1;
     padding: 0.8rem;
-    background: rgba(255,255,255,0.05);
-    border: 1px solid rgba(255,255,255,0.1);
-    color: #fff;
+    background: color-mix(in srgb, var(--ink) 5%, transparent);
+    border: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);
+    color: var(--text-strong);
     cursor: pointer;
     font-size: 0.8rem;
     border-radius: 6px;
@@ -196,8 +196,8 @@
 }
 
 .actionBtn:hover {
-    background: #fff;
-    color: #000;
+    background: var(--text-strong);
+    color: var(--bg-surface);
 }
 
 @media (max-width: 768px) {

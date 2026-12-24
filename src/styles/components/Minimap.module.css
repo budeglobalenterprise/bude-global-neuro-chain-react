@@ -4,31 +4,31 @@
   right: 2rem;
   width: 150px;
   height: 150px;
-  background: rgba(12, 12, 20, 0.95);
-  border: 1px solid rgba(0, 255, 255, 0.15);
+  background: color-mix(in srgb, var(--panel) 95%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 15%, transparent);
   border-radius: 12px;
   overflow: hidden;
   z-index: 15;
   backdrop-filter: blur(20px);
   box-shadow: 
-    0 8px 32px rgba(0, 0, 0, 0.4),
-    0 0 20px rgba(0, 255, 255, 0.05),
-    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    0 8px 32px color-mix(in srgb, var(--shadow) 40%, transparent),
+    0 0 20px color-mix(in srgb, var(--accent) 5%, transparent),
+    inset 0 1px 0 color-mix(in srgb, var(--ink) 5%, transparent);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   cursor: crosshair;
 }
 
 .minimap:hover {
-  border-color: rgba(0, 255, 255, 0.3);
+  border-color: color-mix(in srgb, var(--accent) 30%, transparent);
   box-shadow: 
-    0 12px 40px rgba(0, 0, 0, 0.5),
-    0 0 30px rgba(0, 255, 255, 0.1);
+    0 12px 40px color-mix(in srgb, var(--shadow) 50%, transparent),
+    0 0 30px color-mix(in srgb, var(--accent) 10%, transparent);
 }
 
 .minimap.expanded {
   width: 220px;
   height: 220px;
-  border-color: rgba(0, 255, 255, 0.4);
+  border-color: color-mix(in srgb, var(--accent) 40%, transparent);
 }
 
 .minimapCanvas {
@@ -47,11 +47,11 @@
   align-items: center;
   gap: 0.3rem;
   font-size: 0.6rem;
-  color: rgba(255, 255, 255, 0.5);
+  color: color-mix(in srgb, var(--ink) 60%, transparent);
   text-transform: uppercase;
   letter-spacing: 0.1em;
   pointer-events: none;
-  background: rgba(0, 0, 0, 0.4);
+  background: color-mix(in srgb, var(--well) 40%, transparent);
   padding: 0.2rem 0.4rem;
   border-radius: 4px;
 }
@@ -65,12 +65,12 @@
   bottom: 0.5rem;
   right: 0.5rem;
   font-size: 0.55rem;
-  color: rgba(0, 255, 255, 0.6);
+  color: color-mix(in srgb, var(--accent) 60%, transparent);
   text-transform: uppercase;
   letter-spacing: 0.08em;
   pointer-events: none;
   font-family: 'SF Mono', 'Consolas', monospace;
-  background: rgba(0, 0, 0, 0.4);
+  background: color-mix(in srgb, var(--well) 40%, transparent);
   padding: 0.15rem 0.35rem;
   border-radius: 3px;
 }
@@ -81,7 +81,7 @@
   left: 50%;
   transform: translateX(-50%);
   font-size: 0.55rem;
-  color: rgba(255, 255, 255, 0.4);
+  color: color-mix(in srgb, var(--ink) 60%, transparent);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   pointer-events: none;
@@ -103,7 +103,7 @@
   right: -2px;
   bottom: -2px;
   border-radius: 14px;
-  background: linear-gradient(135deg, rgba(0, 255, 255, 0.3), transparent, rgba(255, 0, 136, 0.3));
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 30%, transparent), transparent, rgba(255, 0, 136, 0.3));
   z-index: -1;
   opacity: 0;
   transition: opacity 0.3s ease;
@@ -127,7 +127,7 @@
   left: 0;
   width: 100%;
   height: 3px;
-  background: linear-gradient(90deg, transparent, rgba(0, 255, 255, 0.3), transparent);
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--accent) 30%, transparent), transparent);
   pointer-events: none;
 }
 

@@ -7,7 +7,7 @@ const SourceLink = ({ refs }) => refs?.map(({ title, url }) => (
     rel="noreferrer"
     title={`Source: ${title}`}
     aria-label={`Source: ${title} (opens in a new tab)`}
-    style={{ color: '#9ca3af', fontSize: '0.7rem' }}
+    style={{ color: 'var(--text-dim)', fontSize: '0.7rem' }}
   >
     source
   </a>

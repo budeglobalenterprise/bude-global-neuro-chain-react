@@ -41,7 +41,7 @@ const DetailPanel = React.memo(({ node, cluster, builtOn, ledTo, refs, onClose, 
       <button className={styles.closeBtn} onClick={onClose} aria-label="Close details">×</button>
       
       <div className={styles.header}>
-        <div className={styles.clusterBadge} style={{ borderColor: cluster?.color, color: cluster?.color }}>
+        <div className={styles.clusterBadge} style={{ borderColor: cluster?.color, color: `color-mix(in srgb, ${cluster?.color} var(--cluster-tint), #000)` }}>
             {cluster?.label || node.cluster}
         </div>
         <h2 className={styles.title}>{node.label}</h2>

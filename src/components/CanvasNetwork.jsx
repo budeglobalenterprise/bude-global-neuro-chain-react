@@ -3,7 +3,7 @@ import styles from '../styles/components/CanvasNetwork.module.css';
 import { getLODSettings, getVisibleNodes, SpatialHash, MIN_ZOOM, MAX_ZOOM } from '../utils/viewportCulling';
 import { edgeKey, isNodeVisible } from '../utils/graph';
 import { soundManager } from '../utils/SoundManager';
-import { THEMES } from '../config/themes';
+import { resolveTheme } from '../config/themes';
 import { useGestureIntents } from '../hooks/useGestureIntents';
 import { INTENTS } from '../gesture/types.js';
 import { setGesturePlatform, syncGestureZoom } from '../config/featureRegistry';
@@ -236,7 +236,7 @@ const CanvasNetwork = React.memo(({
     const select = (node) => {
       const { edges: all, nodeMap: map, onNodeClick: click, viewSettings: vs } = latest.current;
       soundManager.playClick();
-      const color = (THEMES[vs.theme] || THEMES.default).nodeBase;
+      const color = resolveTheme(vs).nodeBase;
       all.forEach((edge) => {
         const other = edge.source === node.id ? edge.target : edge.target === node.id ? edge.source : null;
         if (other) {
@@ -361,7 +361,7 @@ const CanvasNetwork = React.memo(({
       if (drag && previous) {
         if (!drag.moved && Math.hypot(p.x - drag.startX, p.y - drag.startY) < CLICK_SLOP) return;
         drag.moved = true;
-        const theme = THEMES[latest.current.viewSettings.theme] || THEMES.default;
+        const theme = resolveTheme(latest.current.viewSettings);
         if (drag.node && theme.draggable !== false) {
           targetRef.current = null;
           drag.node.isDragging = true;
@@ -459,7 +459,7 @@ const CanvasNetwork = React.memo(({
       const v = viewRef.current;
       const { width, height } = sizeRef.current;
       const { zoom } = v;
-      const theme = THEMES[p.viewSettings.theme] || THEMES.default;
+      const theme = resolveTheme(p.viewSettings);
       const themeKey = p.viewSettings.theme;
       const lod = getLODSettings(zoom);
       const gesturing = now < gestureUntilRef.current;
@@ -628,7 +628,7 @@ const CanvasNetwork = React.memo(({
       const cameraMoved = easeCamera();
       const layoutMoving = p.animating && heatRef.current > MIN_HEAT;
       if (layoutMoving) {
-        stepPhysics({ ...p, theme: THEMES[p.viewSettings.theme] || THEMES.default, hash, heat: heatRef.current });
+        stepPhysics({ ...p, theme: resolveTheme(p.viewSettings), hash, heat: heatRef.current });
         heatRef.current *= COOLING;
       }
 

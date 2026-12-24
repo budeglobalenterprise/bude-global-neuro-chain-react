@@ -124,7 +124,8 @@ This project makes those relationships visible. It's for anyone curious about ho
 - **Timeline**: Play history from the first stone tools to today
 - **Share links**: Copy a link that restores the innovation or path, year and zoom
 - **Search**: Find an innovation and move the camera to it
-- **13 themes** with force-directed, grid and radial layouts
+- **Light, dark and system appearance**: Follows your device by default; change it under View Settings
+- **13 map styles** with force-directed, grid and radial layouts
 - **Live data editor**: Edit the JSON in the browser, with validation
 - **Export**: PNG, SVG and JSON
 - **Gesture control (beta)**: Webcam hand tracking with MediaPipe, processed on your device

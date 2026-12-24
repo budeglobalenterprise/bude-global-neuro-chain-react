@@ -1,7 +1,7 @@
 .tooltip {
   position: fixed;
-  background: rgba(12,12,18,0.95);
-  border: 1px solid rgba(255,255,255,0.12);
+  background: color-mix(in srgb, var(--panel) 95%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ink) 12%, transparent);
   padding: 0.6rem 0.8rem;
   border-radius: 3px;
   font-size: 0.7rem;
@@ -12,7 +12,7 @@
   max-width: 260px; /* Slightly wider for better reading */
   z-index: 100;
   backdrop-filter: blur(10px);
-  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--shadow) 40%, transparent);
 }
 
 .tooltip.visible {
@@ -24,7 +24,7 @@
   font-family: 'Playfair Display', serif;
   font-size: 0.95rem;
   margin-bottom: 0.25rem;
-  color: #fff;
+  color: var(--text-strong);
 }
 
 .tooltipMeta {
@@ -41,34 +41,34 @@
 .tooltipYear {
   font-size: 0.7rem;
   font-family: 'JetBrains Mono', monospace;
-  color: #00ffff; /* Cyan for time */
+  color: var(--accent); /* Cyan for time */
   margin-bottom: 0.4rem;
-  border-bottom: 1px solid rgba(255,255,255,0.1);
+  border-bottom: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);
   padding-bottom: 0.3rem;
   display: inline-block;
 }
 
 .tooltipDescription {
   font-size: 0.75rem;
-  color: #ccc;
+  color: var(--text-secondary);
   line-height: 1.5;
   margin-top: 0.2rem;
 }
 
 /* Handle HTML tags in description safely */
 .tooltipDescription strong {
-  color: #fff;
+  color: var(--text-strong);
   font-weight: 600;
 }
 
 .tooltipDescription em {
-  color: #aaa;
+  color: var(--text-dim);
   font-style: italic;
 }
 
 .tooltipHint {
   font-size: 0.55rem;
-  color: #555;
+  color: var(--text-dim);
   text-align: right;
   margin-top: 0.4rem;
   font-style: italic;

@@ -8,7 +8,8 @@ const Minimap = React.memo(({
   zoom, 
   onNavigate,
   hoveredNode,
-  selectedNode 
+  selectedNode,
+  isLight
 }) => {
   const canvasRef = useRef(null);
   const [isDragging, setIsDragging] = useState(false);
@@ -61,12 +62,15 @@ const Minimap = React.memo(({
     canvas.style.height = size + 'px';
     ctx.scale(dpr, dpr);
 
-    // Background - semi-transparent dark
-    ctx.fillStyle = 'rgba(10, 10, 18, 0.9)';
+    const ink = isLight ? '15, 23, 42' : '255, 255, 255';
+    const accent = isLight ? '#0e7490' : '#00ffff';
+
+    // Background
+    ctx.fillStyle = isLight ? '#f8fafc' : 'rgba(10, 10, 18, 0.9)';
     ctx.fillRect(0, 0, size, size);
 
     // Subtle grid lines
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.03)';
+    ctx.strokeStyle = `rgba(${ink}, 0.05)`;
     ctx.lineWidth = 0.5;
     for (let i = 1; i < 4; i++) {
       const pos = (size / 4) * i;
@@ -122,14 +126,14 @@ const Minimap = React.memo(({
       // Node dot
       ctx.beginPath();
       ctx.arc(pos.x, pos.y, isHovered || isSelected ? baseSize + 1.5 : baseSize, 0, Math.PI * 2);
-      ctx.fillStyle = isHovered || isSelected ? '#ffffff' : color;
+      ctx.fillStyle = isHovered || isSelected ? `rgb(${ink})` : color;
       ctx.fill();
     });
 
     // Draw viewport rectangle (on top of nodes)
-    ctx.strokeStyle = '#00ffff';
+    ctx.strokeStyle = accent;
     ctx.lineWidth = 2;
-    ctx.shadowColor = '#00ffff';
+    ctx.shadowColor = accent;
     ctx.shadowBlur = 6;
     ctx.strokeRect(
       viewportPos.x - viewportWidth / 2,
@@ -150,7 +154,7 @@ const Minimap = React.memo(({
 
     // Center origin marker
     const centerPos = toMinimap(0, 0);
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.15)';
+    ctx.strokeStyle = `rgba(${ink}, 0.2)`;
     ctx.lineWidth = 1;
     ctx.beginPath();
     ctx.moveTo(centerPos.x - 4, centerPos.y);
@@ -159,7 +163,7 @@ const Minimap = React.memo(({
     ctx.lineTo(centerPos.x, centerPos.y + 4);
     ctx.stroke();
 
-  }, [nodes, clusters, bounds, camera, zoom, hoveredNode, selectedNode, isExpanded]);
+  }, [nodes, clusters, bounds, camera, zoom, hoveredNode, selectedNode, isExpanded, isLight]);
 
   // The canvas reports view changes ~10x a second; redraw only then
   useEffect(render, [render]);

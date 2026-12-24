@@ -7,7 +7,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 100%);
+  background: linear-gradient(135deg, var(--bg-deep) 0%, var(--card) 100%);
   z-index: 10000;
 }
 
@@ -15,10 +15,10 @@
   max-width: 500px;
   padding: 2.5rem;
   text-align: center;
-  background: rgba(20, 20, 35, 0.9);
+  background: color-mix(in srgb, var(--card) 90%, transparent);
   border: 1px solid rgba(255, 107, 53, 0.3);
   border-radius: 12px;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 20px 60px color-mix(in srgb, var(--shadow) 50%, transparent);
 }
 
 .errorIcon {
@@ -40,14 +40,14 @@
 .errorTitle {
   font-size: 1.5rem;
   font-weight: 600;
-  color: #ff6b35;
+  color: var(--orange);
   margin: 0 0 0.75rem 0;
   font-family: "JetBrains Mono", monospace;
 }
 
 .errorMessage {
   font-size: 0.95rem;
-  color: #a0a0a0;
+  color: var(--text-dim);
   margin: 0 0 1.5rem 0;
   line-height: 1.5;
 }
@@ -55,14 +55,14 @@
 .errorDetails {
   text-align: left;
   margin-bottom: 1.5rem;
-  background: rgba(0, 0, 0, 0.3);
+  background: color-mix(in srgb, var(--well) 30%, transparent);
   border-radius: 8px;
   padding: 0.75rem;
 }
 
 .errorDetails summary {
   cursor: pointer;
-  color: #888;
+  color: var(--text-dim);
   font-size: 0.8rem;
   margin-bottom: 0.5rem;
 }
@@ -70,14 +70,14 @@
 .errorStack {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.7rem;
-  color: #e63946;
+  color: var(--danger);
   white-space: pre-wrap;
   word-break: break-all;
   max-height: 200px;
   overflow-y: auto;
   margin: 0;
   padding: 0.5rem;
-  background: rgba(0, 0, 0, 0.2);
+  background: color-mix(in srgb, var(--well) 20%, transparent);
   border-radius: 4px;
 }
 
@@ -110,11 +110,11 @@
 
 .secondaryButton {
   background: transparent;
-  color: #888;
-  border: 1px solid #444;
+  color: var(--text-dim);
+  border: 1px solid color-mix(in srgb, var(--ink) 30%, transparent);
 }
 
 .secondaryButton:hover {
-  border-color: #666;
-  color: #aaa;
+  border-color: color-mix(in srgb, var(--ink) 30%, transparent);
+  color: var(--text-dim);
 }

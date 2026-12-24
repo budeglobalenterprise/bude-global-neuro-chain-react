@@ -7,15 +7,79 @@
   box-sizing: border-box;
 }
 
+/* Follows the system unless the user pins a scheme (see useColorScheme.js) */
+:root {
+  color-scheme: light dark;
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+}
+
+/* Dark values, also used by browsers without light-dark() */
 :root {
   --bg-deep: #0a0a0f;
   --bg-surface: #12121a;
   --text-primary: #e8e6e3;
-  --text-muted: #6b7280;
-  --grid-line: rgba(255, 255, 255, 0.03);
+  --text-strong: #fff;
+  --text-secondary: #ccc;
+  --text-dim: #9ca3af;
+  --text-muted: #7d8590;
+  --ink: #fff;       /* borders and tints, mixed with transparency */
+  --panel: #0c0c12;
+  --card: #141423;
+  --key: #28283c;
+  --well: #000;      /* recessed areas */
+  --shadow: #000;
+  --scan-line: rgb(0 0 0 / 0.05);
+  --accent: #0ff;
+  --link: #0ea5e9;
+  --orange: #ff6b35;
+  --warn: #ffc107;
+  --danger: #ff6666;
+  --cluster-tint: 100%; /* share of the cluster colour when it is used for text */
+  --grid-line: color-mix(in srgb, var(--ink) 3%, transparent);
   --bude-blue: #0ea5e9;
   --bude-indigo: #6366f1;
   --bude-purple: #8b5cf6;
+}
+
+@supports (color: light-dark(#000, #fff)) {
+  :root {
+    --bg-deep: light-dark(#eef1f5, #0a0a0f);
+    --bg-surface: light-dark(#fff, #12121a);
+    --text-primary: light-dark(#1f2937, #e8e6e3);
+    --text-strong: light-dark(#0f172a, #fff);
+    --text-secondary: light-dark(#334155, #ccc);
+    --text-dim: light-dark(#526075, #9ca3af);
+    --text-muted: light-dark(#526075, #7d8590);
+    --ink: light-dark(#0f172a, #fff);
+    --panel: light-dark(#fff, #0c0c12);
+    --card: light-dark(#fff, #141423);
+    --key: light-dark(#e2e8f0, #28283c);
+    --well: light-dark(#cbd5e1, #000);
+    --shadow: light-dark(#94a3b8, #000);
+    --scan-line: light-dark(transparent, rgb(0 0 0 / 0.05));
+    --accent: light-dark(#0e7490, #0ff);
+    --link: light-dark(#0369a1, #0ea5e9);
+    --orange: light-dark(#b93a0a, #ff6b35);
+    --warn: light-dark(#854d0e, #ffc107);
+    --danger: light-dark(#b91c1c, #ff6666);
+  }
+
+  /* light-dark() only takes colours, so this one branches by hand */
+  :root:has(> head > meta[name="color-scheme"][content="light"]) {
+    --cluster-tint: 60%;
+  }
+
+  @media (prefers-color-scheme: light) {
+    :root:not(:has(> head > meta[name="color-scheme"][content="dark"])) {
+      --cluster-tint: 60%;
+    }
+  }
 }
 
 html,

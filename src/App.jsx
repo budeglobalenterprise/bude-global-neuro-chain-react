@@ -13,6 +13,7 @@ import Onboarding from './components/Onboarding';
 import Minimap from './components/Minimap';
 import StatsPanel from './components/StatsPanel';
 import ViewSettings from './components/ViewSettings';
+import useColorScheme from './hooks/useColorScheme';
 import DetailPanel from './components/DetailPanel';
 import TimelineControl from './components/TimelineControl';
 import PathFinder from './components/PathFinder';
@@ -127,6 +128,7 @@ function App() {
     });
   };
 
+  const { scheme, setScheme, isLight } = useColorScheme();
   const [viewSettings, setViewSettings] = useState({
     renderLabels: true,
     renderGlow: true,
@@ -134,6 +136,8 @@ function App() {
     enableGestures: gestureConfig.enabled,
     theme: 'default'
   });
+
+  const canvasSettings = useMemo(() => ({ ...viewSettings, isLight }), [viewSettings, isLight]);
 
   const handleToggleViewSetting = (key) => {
     setViewSettings((prev) => ({ ...prev, [key]: !prev[key] }));
@@ -242,7 +246,7 @@ function App() {
         onResetView={handleResetView}
         onTogglePause={handleToggleAnimation}
         onViewChange={setView}
-        viewSettings={viewSettings}
+        viewSettings={canvasSettings}
         searchState={searchState}
         hiddenClusters={hiddenClusters}
         maxYear={year}
@@ -314,6 +318,8 @@ function App() {
       {showSettings && (
         <ViewSettings 
             settings={viewSettings}
+            scheme={scheme}
+            onSetScheme={setScheme}
             onToggleSetting={handleToggleViewSetting}
             onSetTheme={handleSetTheme}
             onClose={() => setShowSettings(false)}
@@ -336,6 +342,7 @@ function App() {
       />
       
       <Minimap
+        isLight={isLight}
         nodes={view.nodes}
         clusters={data.clusters}
         camera={view}

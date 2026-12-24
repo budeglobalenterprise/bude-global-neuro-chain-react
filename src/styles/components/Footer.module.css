@@ -4,9 +4,9 @@
   left: 0;
   right: 0;
   z-index: 100; /* Increased z-index to ensure visibility */
-  background: linear-gradient(to top, rgba(10,10,15,0.98) 0%, rgba(10,10,15,0.90) 100%);
+  background: linear-gradient(to top, color-mix(in srgb, var(--panel) 98%, transparent) 0%, color-mix(in srgb, var(--panel) 90%, transparent) 100%);
   backdrop-filter: blur(12px);
-  border-top: 1px solid rgba(255,255,255,0.08);
+  border-top: 1px solid color-mix(in srgb, var(--ink) 8%, transparent);
   padding: 0.5rem 1rem;
   display: flex;
   justify-content: center;
@@ -31,7 +31,7 @@
 }
 
 .brandName {
-  color: #0ea5e9;
+  color: var(--link);
   font-weight: 700;
   font-size: 0.75rem;
   letter-spacing: 0.05em;
@@ -39,31 +39,31 @@
 }
 
 .tagline {
-  color: rgba(255, 255, 255, 0.6);
+  color: color-mix(in srgb, var(--ink) 60%, transparent);
   font-size: 0.7rem;
 }
 
 .separator {
-  color: rgba(255, 255, 255, 0.2);
+  color: color-mix(in srgb, var(--ink) 20%, transparent);
   font-size: 0.6rem;
 }
 
 .divider {
-  color: rgba(255, 255, 255, 0.15);
+  color: color-mix(in srgb, var(--ink) 15%, transparent);
   font-size: 0.8rem;
   margin: 0 0.25rem;
 }
 
 .link, .policyLink {
-  color: rgba(255, 255, 255, 0.5);
+  color: color-mix(in srgb, var(--ink) 60%, transparent);
   text-decoration: none;
   font-size: 0.7rem;
   transition: all 0.2s ease;
 }
 
 .link:hover, .policyLink:hover {
-  color: #0ea5e9;
-  text-shadow: 0 0 8px rgba(14, 165, 233, 0.3);
+  color: var(--link);
+  text-shadow: 0 0 8px color-mix(in srgb, var(--link) 30%, transparent);
 }
 
 .scrollableLinks {
@@ -81,14 +81,14 @@
     opacity: 1;
     width: auto;
     pointer-events: auto;
-    border-left: 1px solid rgba(255,255,255,0.1);
+    border-left: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);
     padding-left: 0.5rem;
     margin-left: 0.5rem;
 }
 
 .policyToggle {
     background: transparent;
-    border: 1px solid rgba(255,255,255,0.2);
+    border: 1px solid color-mix(in srgb, var(--ink) 20%, transparent);
     color: var(--text-muted);
     font-size: 0.65rem;
     padding: 2px 6px;

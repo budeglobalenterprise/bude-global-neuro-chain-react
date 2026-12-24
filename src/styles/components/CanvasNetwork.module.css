@@ -15,7 +15,7 @@
   z-index: 5;
   background: linear-gradient(
     rgba(18, 16, 16, 0) 50%, 
-    rgba(0, 0, 0, 0.05) 50%
+    var(--scan-line) 50%
   ), linear-gradient(
     90deg, 
     rgba(255, 0, 0, 0.01), 
