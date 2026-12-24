@@ -546,12 +546,6 @@
     "weight": 6
   },
   {
-    "source": "steel",
-    "target": "plastics",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "plastics",
     "target": "semiconductors",
     "type": "forward",
@@ -660,12 +654,6 @@
     "weight": 7
   },
   {
-    "source": "universities",
-    "target": "genetics",
-    "type": "backlink",
-    "weight": 6
-  },
-  {
     "source": "glass",
     "target": "telescope",
     "type": "forward",
@@ -724,12 +712,6 @@
     "target": "navigation",
     "type": "forward",
     "weight": 8
-  },
-  {
-    "source": "telescope",
-    "target": "maps",
-    "type": "forward",
-    "weight": 6
   },
   {
     "source": "radio",
@@ -852,12 +834,6 @@
     "weight": 7
   },
   {
-    "source": "vr",
-    "target": "multimodal-ai",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "agi",
     "target": "unknown-1",
     "type": "forward",
@@ -904,18 +880,6 @@
     "target": "gui",
     "type": "forward",
     "weight": 8
-  },
-  {
-    "source": "gui",
-    "target": "language",
-    "type": "backlink",
-    "weight": 1
-  },
-  {
-    "source": "language",
-    "target": "mouse",
-    "type": "forward",
-    "weight": 7
   },
   {
     "source": "internet",
@@ -972,18 +936,6 @@
     "weight": 8
   },
   {
-    "source": "big-data",
-    "target": "telegraph",
-    "type": "backlink",
-    "weight": 1
-  },
-  {
-    "source": "vr",
-    "target": "telephone",
-    "type": "backlink",
-    "weight": 2
-  },
-  {
     "source": "vr",
     "target": "augmented-reality",
     "type": "forward",
@@ -1014,22 +966,10 @@
     "weight": 5
   },
   {
-    "source": "nft",
-    "target": "writing",
-    "type": "backlink",
-    "weight": 1
-  },
-  {
     "source": "blockchain",
     "target": "web3",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "web3",
-    "target": "telegraph",
-    "type": "backlink",
-    "weight": 3
   },
   {
     "source": "smartphone",
@@ -1056,12 +996,6 @@
     "weight": 7
   },
   {
-    "source": "serverless",
-    "target": "telegraph",
-    "type": "backlink",
-    "weight": 2
-  },
-  {
     "source": "cloud-computing",
     "target": "microservices",
     "type": "forward",
@@ -1086,28 +1020,10 @@
     "weight": 5
   },
   {
-    "source": "perceptron",
-    "target": "unknown-2",
-    "type": "backlink",
-    "weight": 2
-  },
-  {
     "source": "deep-learning",
     "target": "neural-networks",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "neural-networks",
-    "target": "unknown-2",
-    "type": "backlink",
-    "weight": 1
-  },
-  {
-    "source": "agi",
-    "target": "backpropagation",
-    "type": "forward",
-    "weight": 7
   },
   {
     "source": "backpropagation",
@@ -1122,34 +1038,10 @@
     "weight": 6
   },
   {
-    "source": "cnn",
-    "target": "quantum-computing",
-    "type": "backlink",
-    "weight": 3
-  },
-  {
     "source": "deep-learning",
     "target": "rnn",
     "type": "forward",
     "weight": 8
-  },
-  {
-    "source": "llm",
-    "target": "transformers",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "transformers",
-    "target": "neuromorphic",
-    "type": "backlink",
-    "weight": 3
-  },
-  {
-    "source": "agi",
-    "target": "attention-mechanism",
-    "type": "forward",
-    "weight": 9
   },
   {
     "source": "deep-learning",
@@ -1158,62 +1050,8 @@
     "weight": 6
   },
   {
-    "source": "gans",
-    "target": "unknown-1",
-    "type": "backlink",
-    "weight": 2
-  },
-  {
     "source": "reinforcement-learning",
     "target": "alphago",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "agi",
-    "target": "expert-systems",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "expert-systems",
-    "target": "unknown-1",
-    "type": "backlink",
-    "weight": 3
-  },
-  {
-    "source": "agi",
-    "target": "computer-vision",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "agi",
-    "target": "nlp",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "nlp",
-    "target": "neuromorphic",
-    "type": "backlink",
-    "weight": 3
-  },
-  {
-    "source": "agi",
-    "target": "speech-recognition",
-    "type": "forward",
-    "weight": 9
-  },
-  {
-    "source": "speech-recognition",
-    "target": "vr",
-    "type": "backlink",
-    "weight": 1
-  },
-  {
-    "source": "agi",
-    "target": "generative-ai",
     "type": "forward",
     "weight": 6
   },
@@ -1224,22 +1062,10 @@
     "weight": 9
   },
   {
-    "source": "agi",
-    "target": "explainable-ai",
-    "type": "forward",
-    "weight": 8
-  },
-  {
     "source": "ml",
     "target": "federated-learning",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "federated-learning",
-    "target": "multimodal-ai",
-    "type": "backlink",
-    "weight": 3
   },
   {
     "source": "robotics",
@@ -1254,40 +1080,10 @@
     "weight": 5
   },
   {
-    "source": "anesthesia",
-    "target": "crispr",
-    "type": "backlink",
-    "weight": 3
-  },
-  {
     "source": "medicine",
     "target": "x-ray",
     "type": "forward",
     "weight": 8
-  },
-  {
-    "source": "agriculture",
-    "target": "mri",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "mri",
-    "target": "fermentation",
-    "type": "backlink",
-    "weight": 2
-  },
-  {
-    "source": "agriculture",
-    "target": "ct-scan",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "ct-scan",
-    "target": "genetics",
-    "type": "backlink",
-    "weight": 2
   },
   {
     "source": "medicine",
@@ -1308,28 +1104,10 @@
     "weight": 5
   },
   {
-    "source": "agriculture",
-    "target": "bionics",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "bionics",
-    "target": "breeding",
-    "type": "backlink",
-    "weight": 1
-  },
-  {
     "source": "medicine",
     "target": "organ-transplant",
     "type": "forward",
     "weight": 8
-  },
-  {
-    "source": "organ-transplant",
-    "target": "breeding",
-    "type": "backlink",
-    "weight": 2
   },
   {
     "source": "genetics",
@@ -1356,12 +1134,6 @@
     "weight": 9
   },
   {
-    "source": "immunotherapy",
-    "target": "fermentation",
-    "type": "backlink",
-    "weight": 3
-  },
-  {
     "source": "internet",
     "target": "telemedicine",
     "type": "forward",
@@ -1386,12 +1158,6 @@
     "weight": 8
   },
   {
-    "source": "agriculture",
-    "target": "neuroplasticity",
-    "type": "forward",
-    "weight": 7
-  },
-  {
     "source": "electricity",
     "target": "hydropower",
     "type": "forward",
@@ -1410,34 +1176,10 @@
     "weight": 9
   },
   {
-    "source": "steam",
-    "target": "tidal-power",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "tidal-power",
-    "target": "electric-motor",
-    "type": "backlink",
-    "weight": 1
-  },
-  {
     "source": "agriculture",
     "target": "biofuels",
     "type": "forward",
     "weight": 9
-  },
-  {
-    "source": "biofuels",
-    "target": "nuclear",
-    "type": "backlink",
-    "weight": 1
-  },
-  {
-    "source": "steam",
-    "target": "hydrogen-fuel",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "batteries",
@@ -1464,12 +1206,6 @@
     "weight": 5
   },
   {
-    "source": "superconductors",
-    "target": "solar",
-    "type": "backlink",
-    "weight": 3
-  },
-  {
     "source": "grid",
     "target": "smart-grid",
     "type": "forward",
@@ -1482,28 +1218,10 @@
     "weight": 1
   },
   {
-    "source": "steam",
-    "target": "carbon-capture",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "carbon-capture",
-    "target": "electric-motor",
-    "type": "backlink",
-    "weight": 2
-  },
-  {
     "source": "rocketry",
     "target": "space-suit",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "space-suit",
-    "target": "gps",
-    "type": "backlink",
-    "weight": 1
   },
   {
     "source": "rocketry",
@@ -1536,12 +1254,6 @@
     "weight": 9
   },
   {
-    "source": "james-webb",
-    "target": "maps",
-    "type": "backlink",
-    "weight": 2
-  },
-  {
     "source": "rocketry",
     "target": "space-shuttle",
     "type": "forward",
@@ -1560,22 +1272,10 @@
     "weight": 5
   },
   {
-    "source": "starlink",
-    "target": "compass",
-    "type": "backlink",
-    "weight": 3
-  },
-  {
     "source": "rocketry",
     "target": "space-tourism",
     "type": "forward",
     "weight": 9
-  },
-  {
-    "source": "space-tourism",
-    "target": "telescope",
-    "type": "backlink",
-    "weight": 2
   },
   {
     "source": "rocketry",
@@ -1590,38 +1290,8 @@
     "weight": 8
   },
   {
-    "source": "sextant",
-    "target": "chisels",
-    "type": "backlink",
-    "weight": 2
-  },
-  {
-    "source": "stone-tools",
-    "target": "gyroscope",
-    "type": "forward",
-    "weight": 9
-  },
-  {
-    "source": "stone-tools",
-    "target": "laser",
-    "type": "forward",
-    "weight": 9
-  },
-  {
     "source": "laser",
     "target": "precision",
-    "type": "backlink",
-    "weight": 1
-  },
-  {
-    "source": "stone-tools",
-    "target": "lidar",
-    "type": "forward",
-    "weight": 9
-  },
-  {
-    "source": "lidar",
-    "target": "machine-tools",
     "type": "backlink",
     "weight": 1
   },
@@ -1668,34 +1338,10 @@
     "weight": 9
   },
   {
-    "source": "silk",
-    "target": "concrete",
-    "type": "backlink",
-    "weight": 1
-  },
-  {
-    "source": "bronze",
-    "target": "gunpowder",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "gunpowder",
-    "target": "steel",
-    "type": "backlink",
-    "weight": 2
-  },
-  {
     "source": "metallurgy",
     "target": "aluminum",
     "type": "forward",
     "weight": 9
-  },
-  {
-    "source": "aluminum",
-    "target": "concrete",
-    "type": "backlink",
-    "weight": 3
   },
   {
     "source": "metallurgy",
@@ -1716,34 +1362,10 @@
     "weight": 7
   },
   {
-    "source": "carbon-fiber",
-    "target": "bronze",
-    "type": "backlink",
-    "weight": 2
-  },
-  {
-    "source": "bronze",
-    "target": "aerogel",
-    "type": "forward",
-    "weight": 8
-  },
-  {
-    "source": "aerogel",
-    "target": "alloys",
-    "type": "backlink",
-    "weight": 2
-  },
-  {
     "source": "plastics",
     "target": "bioplastics",
     "type": "forward",
     "weight": 5
-  },
-  {
-    "source": "bioplastics",
-    "target": "nanotubes",
-    "type": "backlink",
-    "weight": 1
   },
   {
     "source": "markets",
@@ -1822,12 +1444,6 @@
     "target": "libraries",
     "type": "forward",
     "weight": 9
-  },
-  {
-    "source": "libraries",
-    "target": "insurance",
-    "type": "backlink",
-    "weight": 1
   },
   {
     "source": "writing-social",
@@ -2058,12 +1674,6 @@
     "weight": 8
   },
   {
-    "source": "plasma-torch",
-    "target": "laser",
-    "type": "forward",
-    "weight": 8
-  },
-  {
     "source": "laser",
     "target": "laser-cutting",
     "type": "forward",
@@ -2212,12 +1822,6 @@
     "target": "geothermal-plant",
     "type": "forward",
     "weight": 8
-  },
-  {
-    "source": "geothermal-plant",
-    "target": "heat-pump",
-    "type": "forward",
-    "weight": 7
   },
   {
     "source": "wind-power",
@@ -2592,12 +2196,6 @@
     "weight": 8
   },
   {
-    "source": "water-wheel",
-    "target": "waterjet",
-    "type": "forward",
-    "weight": 7
-  },
-  {
     "source": "plasma-torch",
     "target": "plasma-cutter",
     "type": "forward",
@@ -2652,12 +2250,6 @@
     "weight": 8
   },
   {
-    "source": "caliper",
-    "target": "level",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "precision",
     "target": "square",
     "type": "forward",
@@ -2668,12 +2260,6 @@
     "target": "protractor",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "compass",
-    "target": "compass-tool",
-    "type": "backlink",
-    "weight": 5
   },
   {
     "source": "compass-tool",
@@ -2773,12 +2359,6 @@
   },
   {
     "source": "water-wheel",
-    "target": "valve",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "water-wheel",
     "target": "pump",
     "type": "forward",
     "weight": 9
@@ -2872,12 +2452,6 @@
     "target": "blood-type",
     "type": "forward",
     "weight": 9
-  },
-  {
-    "source": "blood-type",
-    "target": "iv-therapy",
-    "type": "forward",
-    "weight": 8
   },
   {
     "source": "medicine",
@@ -2976,12 +2550,6 @@
     "weight": 9
   },
   {
-    "source": "antibiotics",
-    "target": "immunotherapy",
-    "type": "forward",
-    "weight": 7
-  },
-  {
     "source": "medicine",
     "target": "neuroplasticity",
     "type": "forward",
@@ -3010,12 +2578,6 @@
     "target": "gel-electrophoresis",
     "type": "forward",
     "weight": 8
-  },
-  {
-    "source": "medicine",
-    "target": "centrifuge",
-    "type": "forward",
-    "weight": 7
   },
   {
     "source": "microscope",
@@ -3336,34 +2898,10 @@
     "weight": 8
   },
   {
-    "source": "heat-treatment",
-    "target": "beacon",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "beacon",
-    "target": "annealing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "tempering",
-    "target": "beacon",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "blast-furnace",
     "target": "reverberatory-furnace",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "reverberatory-furnace",
-    "target": "coke",
-    "type": "forward",
-    "weight": 6
   },
   {
     "source": "reverberatory-furnace",
@@ -3402,36 +2940,6 @@
     "weight": 5
   },
   {
-    "source": "fluorescent-lamp",
-    "target": "laser",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "induction-heating",
-    "target": "laser",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "incandescent-bulb",
-    "target": "hydrogenation",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "arc-welding",
-    "target": "hydrogenation",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "hydrogenation",
-    "target": "fluorescent-lamp",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "windmill",
     "target": "tidal-mill",
     "type": "forward",
@@ -3460,30 +2968,6 @@
     "target": "wave-energy",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "combustion",
-    "target": "wave-energy",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "flywheel-storage",
-    "target": "compressed-air-storage",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "thermal-storage",
-    "target": "flywheel-storage",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "pumped-hydro",
-    "target": "flywheel-storage",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "thermal-storage",
@@ -3552,42 +3036,6 @@
     "weight": 5
   },
   {
-    "source": "router",
-    "target": "sander",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "assembly-line",
-    "target": "sander",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "sander",
-    "target": "robotics",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "genetics",
-    "target": "chromatography",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "germ-theory",
-    "target": "chromatography",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "antiseptic",
-    "target": "chromatography",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "language",
     "target": "abacus",
     "type": "forward",
@@ -3598,12 +3046,6 @@
     "target": "abacus",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "abacus",
-    "target": "printing",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "slide-rule",
@@ -3618,34 +3060,10 @@
     "weight": 6
   },
   {
-    "source": "slide-rule",
-    "target": "telegraph",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "mechanical-calculator",
-    "target": "telegraph",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "mechanical-calculator",
     "target": "difference-engine",
     "type": "forward",
     "weight": 5
-  },
-  {
-    "source": "tabulating-machine",
-    "target": "ml",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "telephone",
-    "target": "tabulating-machine",
-    "type": "forward",
-    "weight": 6
   },
   {
     "source": "tabulating-machine",
@@ -3660,42 +3078,12 @@
     "weight": 7
   },
   {
-    "source": "difference-engine",
-    "target": "telegraph",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "telegraph",
-    "target": "analytical-engine",
-    "type": "backlink",
-    "weight": 6
-  },
-  {
-    "source": "analytical-engine",
-    "target": "telephone",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "television",
-    "target": "eniac",
-    "type": "forward",
-    "weight": 7
-  },
-  {
     "source": "eniac",
     "target": "computing",
     "type": "forward",
     "weight": 6
   },
   {
-    "source": "eniac",
-    "target": "transistor",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "computing",
     "target": "univac",
     "type": "forward",
@@ -3706,12 +3094,6 @@
     "target": "univac",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "television",
-    "target": "univac",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "computing",
@@ -3726,12 +3108,6 @@
     "weight": 6
   },
   {
-    "source": "television",
-    "target": "mainframe",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "computing",
     "target": "minicomputer",
     "type": "forward",
@@ -3742,12 +3118,6 @@
     "target": "minicomputer",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "ml",
-    "target": "minicomputer",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "computing",
@@ -3762,12 +3132,6 @@
     "weight": 6
   },
   {
-    "source": "internet",
-    "target": "microprocessor",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "computing",
     "target": "personal-computer",
     "type": "forward",
@@ -3778,12 +3142,6 @@
     "target": "personal-computer",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "internet",
-    "target": "personal-computer",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "computing",
@@ -3798,12 +3156,6 @@
     "weight": 6
   },
   {
-    "source": "internet",
-    "target": "workstation",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "computing",
     "target": "laptop",
     "type": "forward",
@@ -3814,12 +3166,6 @@
     "target": "laptop",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "internet",
-    "target": "laptop",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "computing",
@@ -3834,12 +3180,6 @@
     "weight": 6
   },
   {
-    "source": "internet",
-    "target": "tablet",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "computing",
     "target": "cpu",
     "type": "forward",
@@ -3850,30 +3190,6 @@
     "target": "cpu",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "internet",
-    "target": "cpu",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "internet",
-    "target": "gpu",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "ml",
-    "target": "gpu",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "www",
-    "target": "gpu",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "computing",
@@ -3888,12 +3204,6 @@
     "weight": 6
   },
   {
-    "source": "ml",
-    "target": "ram",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "computing",
     "target": "rom",
     "type": "forward",
@@ -3904,12 +3214,6 @@
     "target": "rom",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "television",
-    "target": "rom",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "computing",
@@ -3924,12 +3228,6 @@
     "weight": 6
   },
   {
-    "source": "internet",
-    "target": "ssd",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "computing",
     "target": "hdd",
     "type": "forward",
@@ -3940,12 +3238,6 @@
     "target": "hdd",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "television",
-    "target": "hdd",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "computing",
@@ -3960,12 +3252,6 @@
     "weight": 6
   },
   {
-    "source": "internet",
-    "target": "floppy-disk",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "computing",
     "target": "cd",
     "type": "forward",
@@ -3976,12 +3262,6 @@
     "target": "cd",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "internet",
-    "target": "cd",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "computing",
@@ -3996,64 +3276,10 @@
     "weight": 6
   },
   {
-    "source": "internet",
-    "target": "dvd",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "internet",
-    "target": "blu-ray",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "ml",
-    "target": "blu-ray",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "www",
-    "target": "blu-ray",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "transistor",
     "target": "usb",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "internet",
-    "target": "usb",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "ml",
-    "target": "usb",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "internet",
-    "target": "hdmi",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "ml",
-    "target": "hdmi",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "www",
-    "target": "hdmi",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "computing",
@@ -4066,12 +3292,6 @@
     "target": "pci",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "internet",
-    "target": "pci",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "network-card",
@@ -4104,12 +3324,6 @@
     "weight": 6
   },
   {
-    "source": "television",
-    "target": "modem",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "computing",
     "target": "router-network",
     "type": "forward",
@@ -4120,12 +3334,6 @@
     "target": "router-network",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "ml",
-    "target": "router-network",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "computing",
@@ -4164,54 +3372,6 @@
     "weight": 7
   },
   {
-    "source": "ml",
-    "target": "wifi",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "www",
-    "target": "wifi",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "internet",
-    "target": "bluetooth",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "ml",
-    "target": "bluetooth",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "www",
-    "target": "bluetooth",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "internet",
-    "target": "nfc",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "ml",
-    "target": "nfc",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "www",
-    "target": "nfc",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "computing",
     "target": "tcp-ip",
     "type": "forward",
@@ -4276,12 +3436,6 @@
     "target": "css",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "ml",
-    "target": "css",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "computing",
@@ -4350,12 +3504,6 @@
     "weight": 6
   },
   {
-    "source": "internet",
-    "target": "c-language",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "computing",
     "target": "cpp",
     "type": "forward",
@@ -4366,12 +3514,6 @@
     "target": "cpp",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "internet",
-    "target": "cpp",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "computing",
@@ -4386,12 +3528,6 @@
     "weight": 6
   },
   {
-    "source": "television",
-    "target": "fortran",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "computing",
     "target": "cobol",
     "type": "forward",
@@ -4404,12 +3540,6 @@
     "weight": 6
   },
   {
-    "source": "television",
-    "target": "cobol",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "computing",
     "target": "assembly",
     "type": "forward",
@@ -4418,24 +3548,6 @@
   {
     "source": "transistor",
     "target": "assembly",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "television",
-    "target": "assembly",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "machine-code",
-    "target": "ml",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "machine-code",
-    "target": "virtual-machine-software",
     "type": "forward",
     "weight": 6
   },
@@ -4452,12 +3564,6 @@
     "weight": 6
   },
   {
-    "source": "television",
-    "target": "compiler",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "computing",
     "target": "interpreter",
     "type": "forward",
@@ -4468,12 +3574,6 @@
     "target": "interpreter",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "television",
-    "target": "interpreter",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "computing",
@@ -4488,12 +3588,6 @@
     "weight": 6
   },
   {
-    "source": "television",
-    "target": "operating-system",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "computing",
     "target": "unix",
     "type": "forward",
@@ -4504,12 +3598,6 @@
     "target": "unix",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "ml",
-    "target": "unix",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "computing",
@@ -4570,12 +3658,6 @@
     "target": "android",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "ml",
-    "target": "android",
-    "type": "forward",
-    "weight": 6
   },
   {
     "source": "smartphone",
@@ -4588,18 +3670,6 @@
     "target": "ios",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "ml",
-    "target": "ios",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "cloud-computing",
-    "target": "ios",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "relational-database",
@@ -4633,21 +3703,9 @@
   },
   {
     "source": "internet",
-    "target": "sql",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "internet",
     "target": "nosql",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "ml",
-    "target": "nosql",
-    "type": "forward",
-    "weight": 6
   },
   {
     "source": "www",
@@ -4692,12 +3750,6 @@
     "weight": 7
   },
   {
-    "source": "ml",
-    "target": "hadoop",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "www",
     "target": "hadoop",
     "type": "forward",
@@ -4710,64 +3762,16 @@
     "weight": 7
   },
   {
-    "source": "blockchain",
-    "target": "spark",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "smartphone",
-    "target": "spark",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "ml",
-    "target": "virtual-machine-software",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "tabulating-machine",
-    "target": "virtual-machine-software",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "internet",
     "target": "docker",
     "type": "forward",
     "weight": 7
   },
   {
-    "source": "blockchain",
-    "target": "docker",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "smartphone",
-    "target": "docker",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "internet",
     "target": "kubernetes",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "blockchain",
-    "target": "kubernetes",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "smartphone",
-    "target": "kubernetes",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "computing",
@@ -4782,22 +3786,10 @@
     "weight": 6
   },
   {
-    "source": "ml",
-    "target": "api",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "internet",
     "target": "rest",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "ml",
-    "target": "rest",
-    "type": "forward",
-    "weight": 6
   },
   {
     "source": "www",
@@ -4812,18 +3804,6 @@
     "weight": 7
   },
   {
-    "source": "blockchain",
-    "target": "graphql",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "smartphone",
-    "target": "graphql",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "transistor",
     "target": "xml",
     "type": "forward",
@@ -4836,22 +3816,10 @@
     "weight": 6
   },
   {
-    "source": "ml",
-    "target": "xml",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "internet",
     "target": "json-format",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "ml",
-    "target": "json-format",
-    "type": "forward",
-    "weight": 6
   },
   {
     "source": "www",
@@ -4872,22 +3840,10 @@
     "weight": 6
   },
   {
-    "source": "television",
-    "target": "regex",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "internet",
     "target": "git",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "ml",
-    "target": "git",
-    "type": "forward",
-    "weight": 6
   },
   {
     "source": "www",
@@ -4924,18 +3880,6 @@
     "target": "ide",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "internet",
-    "target": "ide",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "television",
-    "target": "debugger",
-    "type": "forward",
-    "weight": 7
   },
   {
     "source": "eniac",
@@ -4962,88 +3906,10 @@
     "weight": 6
   },
   {
-    "source": "internet",
-    "target": "profiler",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "leather",
-    "target": "bone-tools",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "bone-tools",
-    "target": "bronze",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "bone-tools",
-    "target": "iron",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "leather",
-    "target": "bronze",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "leather",
-    "target": "iron",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "leather",
-    "target": "steel",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "cotton",
-    "target": "tanning",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "silver",
-    "target": "tanning",
-    "type": "backlink",
-    "weight": 6
-  },
-  {
     "source": "bone-tools",
     "target": "tanning",
     "type": "forward",
     "weight": 5
-  },
-  {
-    "source": "terracotta",
-    "target": "papyrus",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "cement",
-    "target": "papyrus",
-    "type": "backlink",
-    "weight": 6
-  },
-  {
-    "source": "silk",
-    "target": "papyrus",
-    "type": "backlink",
-    "weight": 5
-  },
-  {
-    "source": "concrete",
-    "target": "parchment",
-    "type": "forward",
-    "weight": 7
   },
   {
     "source": "parchment",
@@ -5052,212 +3918,8 @@
     "weight": 6
   },
   {
-    "source": "bronze",
-    "target": "parchment",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "concrete",
-    "target": "paper",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "titanium",
-    "target": "cardboard",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "tungsten",
-    "target": "cardboard",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "chromium",
-    "target": "cardboard",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "bronze",
-    "target": "porcelain",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "iron",
-    "target": "porcelain",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "concrete",
-    "target": "porcelain",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "mercury",
-    "target": "stoneware",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "stoneware",
-    "target": "iron",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "bronze",
-    "target": "stoneware",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "wool",
-    "target": "earthenware",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "gold",
-    "target": "earthenware",
-    "type": "backlink",
-    "weight": 6
-  },
-  {
-    "source": "bone-tools",
-    "target": "earthenware",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "cement",
-    "target": "terracotta",
-    "type": "backlink",
-    "weight": 6
-  },
-  {
-    "source": "silk",
-    "target": "terracotta",
-    "type": "backlink",
-    "weight": 5
-  },
-  {
-    "source": "linen",
-    "target": "brick",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "bone-tools",
-    "target": "brick",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "leather",
-    "target": "brick",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "copper",
-    "target": "mortar",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "bone-tools",
-    "target": "mortar",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "leather",
-    "target": "mortar",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "silk",
-    "target": "cement",
-    "type": "backlink",
-    "weight": 5
-  },
-  {
-    "source": "cardboard",
-    "target": "portland-cement",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "titanium",
-    "target": "portland-cement",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "tungsten",
-    "target": "portland-cement",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "rubber",
-    "target": "reinforced-concrete",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "cardboard",
-    "target": "reinforced-concrete",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "portland-cement",
     "target": "reinforced-concrete",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "silver",
-    "target": "cotton",
-    "type": "backlink",
-    "weight": 6
-  },
-  {
-    "source": "bone-tools",
-    "target": "cotton",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "gold",
-    "target": "wool",
-    "type": "backlink",
-    "weight": 6
-  },
-  {
-    "source": "bone-tools",
-    "target": "wool",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "bone-tools",
-    "target": "linen",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "leather",
-    "target": "linen",
     "type": "forward",
     "weight": 5
   },
@@ -5268,406 +3930,10 @@
     "weight": 7
   },
   {
-    "source": "glass-fiber",
-    "target": "nylon",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "aerogel",
-    "target": "nylon",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "plastics",
     "target": "polyester",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "glass-fiber",
-    "target": "polyester",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "fiberglass",
-    "target": "polyester",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "rubber",
-    "target": "rayon",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "cardboard",
-    "target": "rayon",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "portland-cement",
-    "target": "rayon",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "semiconductors",
-    "target": "spandex",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "glass-fiber",
-    "target": "spandex",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "fiberglass",
-    "target": "spandex",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "cardboard",
-    "target": "aluminum",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "portland-cement",
-    "target": "aluminum",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "titanium",
-    "target": "aluminum",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "tungsten",
-    "target": "titanium",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "nickel",
-    "target": "titanium",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "nickel",
-    "target": "tungsten",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "titanium",
-    "target": "chromium",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "tungsten",
-    "target": "chromium",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "nickel",
-    "target": "chromium",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "bone-tools",
-    "target": "copper",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "leather",
-    "target": "copper",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "papyrus",
-    "target": "tin",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "terracotta",
-    "target": "tin",
-    "type": "backlink",
-    "weight": 6
-  },
-  {
-    "source": "cement",
-    "target": "tin",
-    "type": "backlink",
-    "weight": 5
-  },
-  {
-    "source": "zinc",
-    "target": "platinum",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "zinc",
-    "target": "steel",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "zinc",
-    "target": "rubber",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "bone-tools",
-    "target": "lead",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "leather",
-    "target": "lead",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "brick",
-    "target": "lead",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "mercury",
-    "target": "iron",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "bronze",
-    "target": "mercury",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "bone-tools",
-    "target": "silver",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "bone-tools",
-    "target": "gold",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "platinum",
-    "target": "nickel",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "platinum",
-    "target": "steel",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "titanium",
-    "target": "rare-earth",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "tungsten",
-    "target": "rare-earth",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "nickel",
-    "target": "rare-earth",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "semiconductors",
-    "target": "neodymium",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "fiber-optics",
-    "target": "neodymium",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "fiberglass",
-    "target": "neodymium",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "semiconductors",
-    "target": "kevlar",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "glass-fiber",
-    "target": "kevlar",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "fiberglass",
-    "target": "kevlar",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "glass-fiber",
-    "target": "carbon-fiber",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "carbon-fiber",
-    "target": "fiber-optics",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "carbon-fiber",
-    "target": "nanotubes",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "plastics",
-    "target": "aerogel",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "liquid-crystal",
-    "target": "aerogel",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "ferrite",
-    "target": "aerogel",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "semiconductors",
-    "target": "buckyballs",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "fiber-optics",
-    "target": "buckyballs",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "fiberglass",
-    "target": "buckyballs",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "semiconductors",
-    "target": "fullerene",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "fiber-optics",
-    "target": "fullerene",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "fiberglass",
-    "target": "fullerene",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "plastics",
-    "target": "shape-memory-alloy",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "aerogel",
-    "target": "shape-memory-alloy",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "liquid-crystal",
-    "target": "shape-memory-alloy",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "steel",
-    "target": "liquid-crystal",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "rubber",
-    "target": "liquid-crystal",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "reinforced-concrete",
-    "target": "liquid-crystal",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "plastics",
-    "target": "ferrite",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "liquid-crystal",
-    "target": "ferrite",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "laminate",
-    "target": "ferrite",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "plastics",
@@ -5676,34 +3942,10 @@
     "weight": 7
   },
   {
-    "source": "glass-fiber",
-    "target": "teflon",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "nylon",
-    "target": "teflon",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "plastics",
     "target": "silicone",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "glass-fiber",
-    "target": "silicone",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "fiberglass",
-    "target": "silicone",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "plastics",
@@ -5712,52 +3954,10 @@
     "weight": 7
   },
   {
-    "source": "glass-fiber",
-    "target": "epoxy",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "aerogel",
-    "target": "epoxy",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "plastics",
     "target": "polycarbonate",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "semiconductors",
-    "target": "polycarbonate",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "glass-fiber",
-    "target": "polycarbonate",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "semiconductors",
-    "target": "peek",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "fiber-optics",
-    "target": "peek",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "glass-fiber",
-    "target": "peek",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "plastics",
@@ -5770,24 +3970,12 @@
     "target": "composite-material",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "aerogel",
-    "target": "composite-material",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "plastics",
     "target": "laminate",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "liquid-crystal",
-    "target": "laminate",
-    "type": "forward",
-    "weight": 6
   },
   {
     "source": "chipboard",
@@ -5796,80 +3984,8 @@
     "weight": 5
   },
   {
-    "source": "plywood",
-    "target": "bronze",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "bone-tools",
-    "target": "plywood",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "leather",
-    "target": "plywood",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "semiconductors",
-    "target": "mdf",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "glass-fiber",
-    "target": "mdf",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "fiberglass",
-    "target": "mdf",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "steel",
-    "target": "chipboard",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "rubber",
-    "target": "chipboard",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "reinforced-concrete",
-    "target": "chipboard",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "plastics",
     "target": "bio-plastic",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "liquid-crystal",
-    "target": "bio-plastic",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "laminate",
-    "target": "bio-plastic",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "monarchy",
-    "target": "trade-routes",
     "type": "forward",
     "weight": 7
   },
@@ -5878,18 +3994,6 @@
     "target": "archive",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "calendar",
-    "target": "monarchy",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "oligarchy",
-    "target": "money",
-    "type": "forward",
-    "weight": 7
   },
   {
     "source": "oligarchy",
@@ -5902,12 +4006,6 @@
     "target": "republic",
     "type": "forward",
     "weight": 5
-  },
-  {
-    "source": "postal-service",
-    "target": "republic",
-    "type": "forward",
-    "weight": 7
   },
   {
     "source": "republic",
@@ -5928,112 +4026,10 @@
     "weight": 7
   },
   {
-    "source": "universities",
-    "target": "parliament",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "merchant-guild",
-    "target": "parliament",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "peer-review",
-    "target": "constitution",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "constitution",
-    "target": "trade-union",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "constitution",
-    "target": "think-tank",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "central-bank",
-    "target": "bill-of-rights",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "magazine",
-    "target": "bill-of-rights",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "journal",
-    "target": "bill-of-rights",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "universities",
-    "target": "magna-carta",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "merchant-guild",
-    "target": "magna-carta",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "franchise",
-    "target": "suffrage",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "limited-liability",
-    "target": "suffrage",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "cooperative",
-    "target": "suffrage",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "archive",
-    "target": "trade-routes",
-    "type": "backlink",
-    "weight": 6
-  },
-  {
-    "source": "public-library",
-    "target": "silk-road",
-    "type": "forward",
-    "weight": 7
-  },
-  {
     "source": "money",
     "target": "silk-road",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "democracy",
-    "target": "silk-road",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "universities",
-    "target": "merchant-guild",
-    "type": "forward",
-    "weight": 7
   },
   {
     "source": "stock-exchange",
@@ -6066,18 +4062,6 @@
     "weight": 5
   },
   {
-    "source": "bill-of-rights",
-    "target": "futures-market",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "copyright",
-    "target": "futures-market",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "derivatives",
     "target": "options",
     "type": "forward",
@@ -6085,51 +4069,9 @@
   },
   {
     "source": "credit-card",
-    "target": "options",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "debit-card",
-    "target": "options",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "credit-card",
-    "target": "derivatives",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "debit-card",
-    "target": "derivatives",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "atm",
-    "target": "derivatives",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "credit-card",
     "target": "debit-card",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "federal-reserve",
-    "target": "credit-card",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "ngo",
-    "target": "credit-card",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "atm",
@@ -6138,218 +4080,20 @@
     "weight": 6
   },
   {
-    "source": "ngo",
-    "target": "debit-card",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "credit-card",
     "target": "atm",
     "type": "forward",
     "weight": 7
   },
   {
-    "source": "federal-reserve",
-    "target": "atm",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "ngo",
-    "target": "atm",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "options",
-    "target": "online-banking",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "derivatives",
-    "target": "online-banking",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "credit-card",
     "target": "online-banking",
     "type": "forward",
     "weight": 5
-  },
-  {
-    "source": "options",
-    "target": "cryptocurrency",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "derivatives",
-    "target": "cryptocurrency",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "debit-card",
-    "target": "cryptocurrency",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "options",
-    "target": "bitcoin",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "derivatives",
-    "target": "bitcoin",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "debit-card",
-    "target": "bitcoin",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "options",
-    "target": "ethereum",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "derivatives",
-    "target": "ethereum",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "debit-card",
-    "target": "ethereum",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "primary-school",
-    "target": "central-bank",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "magazine",
-    "target": "central-bank",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "journal",
-    "target": "central-bank",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "suffrage",
-    "target": "federal-reserve",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "standardization",
-    "target": "federal-reserve",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "time-zone",
-    "target": "federal-reserve",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "corporations",
-    "target": "primary-school",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "stock-market",
-    "target": "primary-school",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "newspaper",
-    "target": "primary-school",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "grammar-school",
-    "target": "patent",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "parliament",
-    "target": "grammar-school",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "magna-carta",
-    "target": "grammar-school",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "money",
-    "target": "public-library",
-    "type": "forward",
-    "weight": 6
   },
   {
     "source": "democracy",
     "target": "public-library",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "bill-of-rights",
-    "target": "printing-library",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "futures-market",
-    "target": "printing-library",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "copyright",
-    "target": "printing-library",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "calendar",
-    "target": "archive",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "money",
-    "target": "postal-service",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "postal-service",
-    "target": "democracy",
     "type": "forward",
     "weight": 5
   },
@@ -6360,166 +4104,16 @@
     "weight": 7
   },
   {
-    "source": "calendar",
-    "target": "courier",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "monarchy",
     "target": "courier",
     "type": "forward",
     "weight": 5
   },
   {
-    "source": "trade-union",
-    "target": "postage-stamp",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "think-tank",
-    "target": "postage-stamp",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "metric-system",
-    "target": "postage-stamp",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "corporations",
-    "target": "newspaper",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "stock-market",
-    "target": "newspaper",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "primary-school",
-    "target": "magazine",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "primary-school",
-    "target": "journal",
-    "type": "forward",
-    "weight": 7
-  },
-  {
     "source": "magazine",
     "target": "journal",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "futures-market",
-    "target": "peer-review",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "printing-library",
-    "target": "peer-review",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "copyright",
-    "target": "peer-review",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "trademark",
-    "target": "patent",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "patent",
-    "target": "corporations",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "bill-of-rights",
-    "target": "copyright",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "central-bank",
-    "target": "copyright",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "magazine",
-    "target": "copyright",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "universities",
-    "target": "trademark",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "parliament",
-    "target": "trademark",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "magna-carta",
-    "target": "trademark",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "postage-stamp",
-    "target": "franchise",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "cooperative",
-    "target": "franchise",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "think-tank",
-    "target": "franchise",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "postage-stamp",
-    "target": "limited-liability",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "franchise",
-    "target": "limited-liability",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "cooperative",
-    "target": "limited-liability",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "joint-stock-company",
@@ -6534,218 +4128,14 @@
     "weight": 5
   },
   {
-    "source": "peer-review",
-    "target": "trade-union",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "postage-stamp",
-    "target": "cooperative",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "think-tank",
-    "target": "cooperative",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "metric-system",
-    "target": "cooperative",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "federal-reserve",
-    "target": "ngo",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "standardization",
-    "target": "ngo",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "ngo",
-    "target": "options",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "trade-union",
-    "target": "think-tank",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "metric-system",
-    "target": "think-tank",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "suffrage",
-    "target": "standardization",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "limited-liability",
-    "target": "standardization",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "time-zone",
     "target": "standardization",
     "type": "forward",
     "weight": 5
   },
   {
-    "source": "constitution",
-    "target": "metric-system",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "peer-review",
-    "target": "metric-system",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "trade-union",
-    "target": "metric-system",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "postage-stamp",
-    "target": "time-zone",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "franchise",
-    "target": "time-zone",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "limited-liability",
-    "target": "time-zone",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "almanac",
-    "target": "astrolabe",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "observatory",
-    "target": "astrolabe",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "astrolabe",
-    "target": "telescope",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "orrery",
-    "target": "sextant",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "sextant",
-    "target": "chronometer",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "telescope",
-    "target": "sextant",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "quadrant",
-    "target": "telescope",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "quadrant",
-    "target": "microscope",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "quadrant",
-    "target": "refracting-telescope",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "orrery",
-    "target": "chronometer",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "telescope",
-    "target": "chronometer",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "observatory",
     "target": "almanac",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "almanac",
-    "target": "telescope",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "observatory",
-    "target": "telescope",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "interferometry",
-    "target": "planetarium",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "space-elevator",
-    "target": "planetarium",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "planetarium",
-    "target": "rocketry",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "reflecting-telescope",
-    "target": "orrery",
     "type": "forward",
     "weight": 7
   },
@@ -6780,18 +4170,6 @@
     "weight": 7
   },
   {
-    "source": "radio-telescope",
-    "target": "x-ray-telescope",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "radio-telescope",
-    "target": "gamma-ray-telescope",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "x-ray-telescope",
     "target": "space-telescope",
     "type": "forward",
@@ -6810,70 +4188,10 @@
     "weight": 5
   },
   {
-    "source": "satellites",
-    "target": "adaptive-optics",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "space-stations",
-    "target": "adaptive-optics",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "radar",
-    "target": "adaptive-optics",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "spectrograph",
     "target": "interferometry",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "redshift",
-    "target": "interferometry",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "interferometry",
-    "target": "rocketry",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "redshift",
-    "target": "spectrograph",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "spectrograph",
-    "target": "space-elevator",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "rocketry",
-    "target": "ccd-camera",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "satellites",
-    "target": "ccd-camera",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "radar",
-    "target": "ccd-camera",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "redshift",
@@ -6898,18 +4216,6 @@
     "target": "cosmic-inflation",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "rocketry",
-    "target": "cosmic-background",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "satellites",
-    "target": "cosmic-background",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "mercury-program",
@@ -6970,12 +4276,6 @@
     "target": "mir",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "gps",
-    "target": "mir",
-    "type": "forward",
-    "weight": 6
   },
   {
     "source": "space-stations",
@@ -7050,12 +4350,6 @@
     "weight": 6
   },
   {
-    "source": "hubble",
-    "target": "dragon-capsule",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "gps",
     "target": "orion",
     "type": "forward",
@@ -7066,12 +4360,6 @@
     "target": "orion",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "hubble",
-    "target": "orion",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "curiosity-rover",
@@ -7080,82 +4368,10 @@
     "weight": 7
   },
   {
-    "source": "gps",
-    "target": "curiosity-rover",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "space-stations",
-    "target": "curiosity-rover",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "gps",
-    "target": "perseverance-rover",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "space-stations",
-    "target": "perseverance-rover",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "gps",
-    "target": "ingenuity-helicopter",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "hubble",
-    "target": "ingenuity-helicopter",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "space-shuttle",
-    "target": "ingenuity-helicopter",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "satellites",
     "target": "cassini",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "gps",
-    "target": "cassini",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "space-stations",
-    "target": "cassini",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "gps",
-    "target": "juno",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "space-stations",
-    "target": "juno",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "hubble",
-    "target": "juno",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "satellites",
@@ -7164,130 +4380,16 @@
     "weight": 7
   },
   {
-    "source": "gps",
-    "target": "new-horizons",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "space-stations",
-    "target": "new-horizons",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "gps",
-    "target": "parker-solar-probe",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "space-stations",
-    "target": "parker-solar-probe",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "hubble",
-    "target": "parker-solar-probe",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "gps",
-    "target": "kepler",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "space-stations",
-    "target": "kepler",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "hubble",
     "target": "kepler",
     "type": "forward",
     "weight": 5
   },
   {
-    "source": "gps",
-    "target": "tess",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "space-stations",
-    "target": "tess",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "hubble",
     "target": "tess",
     "type": "forward",
     "weight": 5
-  },
-  {
-    "source": "exoplanet",
-    "target": "dark-energy",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "dark-matter",
-    "target": "exoplanet",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "gps",
-    "target": "gravitational-waves",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "space-stations",
-    "target": "gravitational-waves",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "hubble",
-    "target": "gravitational-waves",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "satellites",
-    "target": "ligo",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "gps",
-    "target": "ligo",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "space-stations",
-    "target": "ligo",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "space-telescope",
-    "target": "event-horizon-telescope",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "gamma-ray-telescope",
-    "target": "event-horizon-telescope",
-    "type": "forward",
-    "weight": 6
   },
   {
     "source": "radio-telescope",
@@ -7296,64 +4398,10 @@
     "weight": 5
   },
   {
-    "source": "gps",
-    "target": "black-hole-image",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "space-stations",
-    "target": "black-hole-image",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "hubble",
-    "target": "black-hole-image",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "dark-matter",
     "target": "dark-energy",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "rocketry",
-    "target": "dark-matter",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "satellites",
-    "target": "cosmic-inflation",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "gps",
-    "target": "cosmic-inflation",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "space-elevator",
-    "target": "space-stations",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "space-elevator",
-    "target": "space-shuttle",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "space-elevator",
-    "target": "space-telescope",
-    "type": "forward",
-    "weight": 5
   },
   {
     "source": "ion-thruster",
@@ -7387,31 +4435,7 @@
   },
   {
     "source": "turing-test",
-    "target": "reinforcement-learning",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "turing-test",
-    "target": "cnn",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "turing-test",
     "target": "dartmouth-conference",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "dartmouth-conference",
-    "target": "reinforcement-learning",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "dartmouth-conference",
-    "target": "cnn",
     "type": "forward",
     "weight": 5
   },
@@ -7422,24 +4446,6 @@
     "weight": 7
   },
   {
-    "source": "symbolic-ai",
-    "target": "reinforcement-learning",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "symbolic-ai",
-    "target": "cnn",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "turing-test",
-    "target": "lisp",
-    "type": "forward",
-    "weight": 7
-  },
-  {
     "source": "dartmouth-conference",
     "target": "lisp",
     "type": "forward",
@@ -7450,12 +4456,6 @@
     "target": "lisp",
     "type": "forward",
     "weight": 5
-  },
-  {
-    "source": "turing-test",
-    "target": "prolog",
-    "type": "forward",
-    "weight": 7
   },
   {
     "source": "dartmouth-conference",
@@ -7488,86 +4488,8 @@
     "weight": 5
   },
   {
-    "source": "turing-test",
-    "target": "fuzzy-logic",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "dartmouth-conference",
-    "target": "fuzzy-logic",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "symbolic-ai",
-    "target": "fuzzy-logic",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "turing-test",
-    "target": "genetic-algorithm",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "dartmouth-conference",
-    "target": "genetic-algorithm",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "symbolic-ai",
-    "target": "genetic-algorithm",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "cnn",
-    "target": "q-learning",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "turing-test",
-    "target": "q-learning",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "dartmouth-conference",
-    "target": "q-learning",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "reinforcement-learning",
-    "target": "dropout",
-    "type": "forward",
-    "weight": 7
-  },
-  {
     "source": "cnn",
     "target": "dropout",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "transformers",
-    "target": "dropout",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "neuromorphic",
-    "target": "batch-normalization",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "reinforcement-learning",
-    "target": "batch-normalization",
     "type": "forward",
     "weight": 6
   },
@@ -7578,28 +4500,10 @@
     "weight": 5
   },
   {
-    "source": "neuromorphic",
-    "target": "resnet",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "reinforcement-learning",
-    "target": "resnet",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "cnn",
     "target": "resnet",
     "type": "forward",
     "weight": 5
-  },
-  {
-    "source": "reinforcement-learning",
-    "target": "alexnet",
-    "type": "forward",
-    "weight": 7
   },
   {
     "source": "cnn",
@@ -7608,34 +4512,10 @@
     "weight": 6
   },
   {
-    "source": "transformers",
-    "target": "alexnet",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "reinforcement-learning",
-    "target": "vgg",
-    "type": "forward",
-    "weight": 7
-  },
-  {
     "source": "cnn",
     "target": "vgg",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "transformers",
-    "target": "vgg",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "reinforcement-learning",
-    "target": "inception",
-    "type": "forward",
-    "weight": 7
   },
   {
     "source": "cnn",
@@ -7644,94 +4524,10 @@
     "weight": 6
   },
   {
-    "source": "transformers",
-    "target": "inception",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "neuromorphic",
-    "target": "bert",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "reinforcement-learning",
-    "target": "bert",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "vr",
-    "target": "bert",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "neuromorphic",
-    "target": "gpt",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "reinforcement-learning",
-    "target": "gpt",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "vr",
-    "target": "gpt",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "quantum-computing",
-    "target": "gpt-4",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "neuromorphic",
-    "target": "gpt-4",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "diffusion-models",
-    "target": "gpt-4",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "diffusion-models",
     "target": "stable-diffusion",
     "type": "forward",
     "weight": 7
-  },
-  {
-    "source": "quantum-computing",
-    "target": "stable-diffusion",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "neuromorphic",
-    "target": "stable-diffusion",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "quantum-computing",
-    "target": "dall-e",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "neuromorphic",
-    "target": "dall-e",
-    "type": "forward",
-    "weight": 6
   },
   {
     "source": "diffusion-models",
@@ -7740,34 +4536,10 @@
     "weight": 5
   },
   {
-    "source": "quantum-computing",
-    "target": "midjourney",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "neuromorphic",
-    "target": "midjourney",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "diffusion-models",
     "target": "midjourney",
     "type": "forward",
     "weight": 5
-  },
-  {
-    "source": "neuromorphic",
-    "target": "tpu",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "reinforcement-learning",
-    "target": "tpu",
-    "type": "forward",
-    "weight": 6
   },
   {
     "source": "cnn",
@@ -7782,22 +4554,10 @@
     "weight": 7
   },
   {
-    "source": "reinforcement-learning",
-    "target": "ai-accelerator",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "cnn",
     "target": "ai-accelerator",
     "type": "forward",
     "weight": 5
-  },
-  {
-    "source": "reinforcement-learning",
-    "target": "distributed-training",
-    "type": "forward",
-    "weight": 7
   },
   {
     "source": "cnn",
@@ -7810,46 +4570,10 @@
     "target": "distributed-training",
     "type": "forward",
     "weight": 5
-  },
-  {
-    "source": "reinforcement-learning",
-    "target": "few-shot-learning",
-    "type": "forward",
-    "weight": 7
   },
   {
     "source": "zero-shot-learning",
     "target": "few-shot-learning",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "neuromorphic",
-    "target": "few-shot-learning",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "reinforcement-learning",
-    "target": "zero-shot-learning",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "cnn",
-    "target": "zero-shot-learning",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "warmth",
-    "target": "cooking",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "light",
-    "target": "cooking",
     "type": "forward",
     "weight": 6
   },
@@ -7866,200 +4590,14 @@
     "weight": 6
   },
   {
-    "source": "metamaterials",
-    "target": "bronze",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "metamaterials",
-    "target": "iron",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "cardboard",
-    "target": "rubber",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "portland-cement",
-    "target": "rubber",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "calendar",
-    "target": "money",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "grammar-school",
-    "target": "banking",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "patent",
-    "target": "banking",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "space-telescope",
-    "target": "space-stations",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "space-stations",
-    "target": "space-shuttle",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "infinity",
-    "target": "quantum-computing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "algorithms",
-    "target": "writing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "binary-code",
     "target": "machine-code",
     "type": "forward",
     "weight": 6
   },
   {
-    "source": "mouse",
-    "target": "writing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "hypertext",
-    "target": "language",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "hypertext",
-    "target": "writing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "search-engine",
-    "target": "difference-engine",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "search-engine",
-    "target": "analytical-engine",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "streaming",
-    "target": "language",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "streaming",
-    "target": "writing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "cybersecurity",
-    "target": "language",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "cybersecurity",
-    "target": "writing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "smart-contracts",
-    "target": "language",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "smart-contracts",
-    "target": "writing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "dao",
-    "target": "language",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "dao",
-    "target": "writing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "blockchain",
-    "target": "5g",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "ml",
-    "target": "iot",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "edge-computing",
-    "target": "computing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "microservices",
-    "target": "language",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "microservices",
-    "target": "writing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "rnn",
     "target": "agi",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "rnn",
-    "target": "quantum-computing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "attention-mechanism",
-    "target": "quantum-computing",
     "type": "forward",
     "weight": 6
   },
@@ -8070,170 +4608,20 @@
     "weight": 6
   },
   {
-    "source": "alphago",
-    "target": "quantum-computing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "computer-vision",
-    "target": "quantum-computing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "generative-ai",
-    "target": "quantum-computing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "automl",
     "target": "agi",
     "type": "forward",
     "weight": 6
   },
   {
-    "source": "automl",
-    "target": "quantum-computing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "explainable-ai",
-    "target": "quantum-computing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "embodied-ai",
     "target": "agi",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "embodied-ai",
-    "target": "quantum-computing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "ultrasound",
-    "target": "agriculture",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "ultrasound",
-    "target": "breeding",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "stem-cells",
-    "target": "agriculture",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "stem-cells",
-    "target": "breeding",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "cloning",
-    "target": "agriculture",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "cloning",
-    "target": "breeding",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "gene-therapy",
-    "target": "iv-therapy",
     "type": "forward",
     "weight": 6
   },
   {
     "source": "gene-therapy",
     "target": "targeted-therapy",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "telemedicine",
-    "target": "agriculture",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "telemedicine",
-    "target": "breeding",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "wearables",
-    "target": "agriculture",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "wearables",
-    "target": "breeding",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "bioinformatics",
-    "target": "agriculture",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "bioinformatics",
-    "target": "breeding",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "brain-computer-interface",
-    "target": "agriculture",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "brain-computer-interface",
-    "target": "breeding",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "wireless-power",
-    "target": "grid",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "wireless-power",
-    "target": "nuclear",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "lunar-lander",
-    "target": "telescope",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "lunar-lander",
-    "target": "microscope",
     "type": "forward",
     "weight": 6
   },
@@ -8250,128 +4638,8 @@
     "weight": 6
   },
   {
-    "source": "voyager",
-    "target": "telescope",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "voyager",
-    "target": "microscope",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "satellites",
     "target": "hubble",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "gps",
-    "target": "hubble",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "space-telescope",
-    "target": "space-shuttle",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "reusable-rockets",
-    "target": "telescope",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "reusable-rockets",
-    "target": "microscope",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "asteroid-mining",
-    "target": "telescope",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "asteroid-mining",
-    "target": "microscope",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "gyroscope",
-    "target": "cutting",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "drone",
-    "target": "stone-tools",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "drone",
-    "target": "cutting",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "autonomous-vehicles",
-    "target": "stone-tools",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "autonomous-vehicles",
-    "target": "cutting",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "exoskeleton",
-    "target": "stone-tools",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "exoskeleton",
-    "target": "cutting",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "paper",
-    "target": "bronze",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "titanium",
-    "target": "bronze",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "silicon",
-    "target": "bronze",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "silicon",
-    "target": "iron",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "currency",
-    "target": "writing-social",
     "type": "forward",
     "weight": 6
   },
@@ -8388,36 +4656,6 @@
     "weight": 6
   },
   {
-    "source": "human-rights",
-    "target": "writing-social",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "universal-healthcare",
-    "target": "suffrage",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "universal-healthcare",
-    "target": "writing-social",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "museums",
-    "target": "money",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "annealing",
-    "target": "lighthouse",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "furnace",
     "target": "tempering",
     "type": "forward",
@@ -8430,68 +4668,14 @@
     "weight": 6
   },
   {
-    "source": "case-hardening",
-    "target": "blast-furnace",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "fire",
     "target": "case-hardening",
     "type": "forward",
     "weight": 6
   },
   {
-    "source": "coke",
-    "target": "stove",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "gas-lighting",
     "target": "lighter",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "microwave",
-    "target": "oled",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "fluorescent-lamp",
-    "target": "microwave",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "arc-furnace",
-    "target": "microwave",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "fluorescent-lamp",
-    "target": "laser-cutting",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "incandescent-bulb",
-    "target": "oxy-fuel-welding",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "brazing",
-    "target": "candle",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "soldering",
-    "target": "candle",
     "type": "forward",
     "weight": 6
   },
@@ -8504,18 +4688,6 @@
   {
     "source": "fire",
     "target": "pyrometallurgy",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "human-power",
-    "target": "grid",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "human-power",
-    "target": "nuclear",
     "type": "forward",
     "weight": 6
   },
@@ -8546,66 +4718,6 @@
   {
     "source": "steam-turbine",
     "target": "gas-turbine",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "batteries",
-    "target": "hydro-turbine",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "electric-motor",
-    "target": "hydro-turbine",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "biomass-energy",
-    "target": "wave-energy",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "biomass-energy",
-    "target": "energy-harvesting",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "electric-motor",
-    "target": "biogas",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "dynamo",
-    "target": "biogas",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "ethanol-fuel",
-    "target": "fuel-cell",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "batteries",
-    "target": "ethanol-fuel",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "electricity",
-    "target": "biodiesel",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "grid",
-    "target": "biodiesel",
     "type": "forward",
     "weight": 6
   },
@@ -8646,32 +4758,8 @@
     "weight": 6
   },
   {
-    "source": "fuel-cell",
-    "target": "photovoltaic",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "wave-energy",
-    "target": "photovoltaic",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "solar",
     "target": "concentrated-solar",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "nuclear",
-    "target": "concentrated-solar",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "gas-turbine",
-    "target": "breeder-reactor",
     "type": "forward",
     "weight": 6
   },
@@ -8682,31 +4770,7 @@
     "weight": 6
   },
   {
-    "source": "solar",
-    "target": "tokamak",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "gas-turbine",
-    "target": "stellarator",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "wave-energy",
-    "target": "stellarator",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "nuclear",
-    "target": "inertial-confinement",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "solar",
     "target": "inertial-confinement",
     "type": "forward",
     "weight": 6
@@ -8736,43 +4800,7 @@
     "weight": 6
   },
   {
-    "source": "fuse",
-    "target": "electric-motor",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "batteries",
-    "target": "inductor",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "electric-motor",
-    "target": "inductor",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "nuclear",
-    "target": "hybrid-vehicle",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "solar",
-    "target": "hybrid-vehicle",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "electric-motor",
-    "target": "heat-pump",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "dynamo",
     "target": "heat-pump",
     "type": "forward",
     "weight": 6
@@ -8790,12 +4818,6 @@
     "weight": 6
   },
   {
-    "source": "generator",
-    "target": "piezoelectric-gen",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "thermoelectric",
     "target": "piezoelectric-gen",
     "type": "forward",
@@ -8808,74 +4830,8 @@
     "weight": 6
   },
   {
-    "source": "hydrogen-economy",
-    "target": "wireless-charging",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "hydrogen-economy",
-    "target": "fast-charging",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "wave-energy",
-    "target": "energy-harvesting",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "nuclear",
-    "target": "energy-harvesting",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "nuclear",
-    "target": "regenerative-braking",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "solar",
-    "target": "regenerative-braking",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "file",
     "target": "plane",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "clamp",
-    "target": "plane",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "vise",
-    "target": "lathe",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "vise",
-    "target": "clock",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "clamp",
-    "target": "file",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "clamp",
-    "target": "bellows",
     "type": "forward",
     "weight": 6
   },
@@ -8886,32 +4842,8 @@
     "weight": 6
   },
   {
-    "source": "bellows",
-    "target": "file",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "anvil",
-    "target": "compass-tool",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "anvil",
     "target": "rivet",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "tongs",
-    "target": "square",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "tongs",
-    "target": "divider",
     "type": "forward",
     "weight": 6
   },
@@ -8924,18 +4856,6 @@
   {
     "source": "forge-hammer",
     "target": "clamp",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "milling-machine",
-    "target": "power-hammer",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "shaper",
-    "target": "power-hammer",
     "type": "forward",
     "weight": 6
   },
@@ -8982,50 +4902,14 @@
     "weight": 6
   },
   {
-    "source": "power-hammer",
-    "target": "turret-lathe",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "milling-machine",
     "target": "turret-lathe",
     "type": "forward",
     "weight": 6
   },
   {
-    "source": "edm",
-    "target": "cnc-mill",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "turret-lathe",
     "target": "cnc-lathe",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "waterjet",
-    "target": "edm",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "router",
-    "target": "edm",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "waterjet",
-    "target": "plasma-cutter",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "router",
-    "target": "waterjet",
     "type": "forward",
     "weight": 6
   },
@@ -9048,66 +4932,6 @@
     "weight": 6
   },
   {
-    "source": "milling-machine",
-    "target": "chainsaw",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "planer",
-    "target": "chainsaw",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "edm",
-    "target": "jigsaw",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "waterjet",
-    "target": "jigsaw",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "pneumatic-tool",
-    "target": "router",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "ball-bearing",
-    "target": "router",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "edm",
-    "target": "nail-gun",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "waterjet",
-    "target": "nail-gun",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "power-hammer",
-    "target": "pneumatic-tool",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "shaper",
-    "target": "pneumatic-tool",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "drill-press",
     "target": "hydraulic-press",
     "type": "forward",
@@ -9126,12 +4950,6 @@
     "weight": 6
   },
   {
-    "source": "screw-press",
-    "target": "trip-hammer",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "machine-tools",
     "target": "micrometer",
     "type": "forward",
@@ -9140,36 +4958,6 @@
   {
     "source": "micrometer",
     "target": "milling-machine",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "piston",
-    "target": "vernier-scale",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "vernier-scale",
-    "target": "level",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "vacuum-pump",
-    "target": "level",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "drill-press",
-    "target": "protractor",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "circular-saw",
-    "target": "protractor",
     "type": "forward",
     "weight": 6
   },
@@ -9186,98 +4974,20 @@
     "weight": 6
   },
   {
-    "source": "screwdriver",
-    "target": "centrifugal-pump",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "milling-machine",
-    "target": "wrench",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "planer",
-    "target": "wrench",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "pliers",
-    "target": "tongs",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "pliers",
-    "target": "square",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "rivet",
-    "target": "compass-tool",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "bolt",
-    "target": "centrifugal-pump",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "power-hammer",
-    "target": "ball-bearing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "spring",
     "target": "valve",
     "type": "forward",
     "weight": 6
   },
   {
-    "source": "plane",
-    "target": "spring",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "cam",
     "target": "trip-hammer",
     "type": "forward",
     "weight": 6
   },
   {
-    "source": "cam",
-    "target": "screw-press",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "crankshaft",
     "target": "trip-hammer",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "crankshaft",
-    "target": "screw-press",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "plane",
-    "target": "valve",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "bellows-pump",
-    "target": "file",
     "type": "forward",
     "weight": 6
   },
@@ -9288,182 +4998,8 @@
     "weight": 6
   },
   {
-    "source": "vernier-scale",
-    "target": "compressor",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "compressor",
-    "target": "level",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "genetics",
-    "target": "sterilization",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "germ-theory",
     "target": "sterilization",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "antibiotics",
-    "target": "iv-therapy",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "antibiotics",
-    "target": "dialysis",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "blood-type",
-    "target": "dialysis",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "sterilization",
-    "target": "ventilator",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "blood-type",
-    "target": "ventilator",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "antibiotics",
-    "target": "defibrillator",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "blood-type",
-    "target": "defibrillator",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "genetics",
-    "target": "ecg",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "germ-theory",
-    "target": "ecg",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "sterilization",
-    "target": "eeg",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "blood-type",
-    "target": "eeg",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "vaccines",
-    "target": "endoscope",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "morphine",
-    "target": "endoscope",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "vaccines",
-    "target": "stethoscope",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "endoscope",
-    "target": "stethoscope",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "genetics",
-    "target": "thermometer",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "germ-theory",
-    "target": "thermometer",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "sphygmomanometer",
-    "target": "blood-type",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "blood-transfusion",
-    "target": "sphygmomanometer",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "antibiotics",
-    "target": "pet-scan",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "iv-therapy",
-    "target": "pet-scan",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "dna-sequencing",
-    "target": "fmri",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "dialysis",
-    "target": "fmri",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "antibiotics",
-    "target": "gel-electrophoresis",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "blood-type",
-    "target": "gel-electrophoresis",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "germ-theory",
-    "target": "centrifuge",
     "type": "forward",
     "weight": 6
   },
@@ -9474,67 +5010,13 @@
     "weight": 6
   },
   {
-    "source": "genetics",
-    "target": "mass-spectrometry",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "antiseptic",
-    "target": "mass-spectrometry",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "genetics",
-    "target": "petri-dish",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "germ-theory",
     "target": "petri-dish",
     "type": "forward",
     "weight": 6
   },
   {
-    "source": "genetics",
-    "target": "agar",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "antibiotics",
-    "target": "plasmid",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "iv-therapy",
-    "target": "plasmid",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "antibiotics",
-    "target": "restriction-enzyme",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "iv-therapy",
-    "target": "restriction-enzyme",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "dna-sequencing",
-    "target": "dna-fingerprinting",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "iv-therapy",
     "target": "dna-fingerprinting",
     "type": "forward",
     "weight": 6
@@ -9546,86 +5028,8 @@
     "weight": 6
   },
   {
-    "source": "pet-scan",
-    "target": "talen",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "dna-sequencing",
     "target": "zinc-finger",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "defibrillator",
-    "target": "zinc-finger",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "genetics",
-    "target": "aspirin",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "germ-theory",
-    "target": "aspirin",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "sterilization",
-    "target": "insulin-drug",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "blood-type",
-    "target": "insulin-drug",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "vaccines",
-    "target": "morphine",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "threshing-machine",
-    "target": "morphine",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "vaccines",
-    "target": "quinine",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "blood-transfusion",
-    "target": "quinine",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "genetics",
-    "target": "radiotherapy",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "germ-theory",
-    "target": "radiotherapy",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "iv-therapy",
-    "target": "targeted-therapy",
     "type": "forward",
     "weight": 6
   },
@@ -9636,97 +5040,13 @@
     "weight": 6
   },
   {
-    "source": "antibiotics",
-    "target": "monoclonal-antibody",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "iv-therapy",
-    "target": "monoclonal-antibody",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "dna-sequencing",
-    "target": "statins",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "iv-therapy",
-    "target": "statins",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "dna-sequencing",
-    "target": "ssri",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "iv-therapy",
-    "target": "ssri",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "antibiotics",
-    "target": "contraceptive",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "iv-therapy",
-    "target": "contraceptive",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "genetics",
     "target": "artificial-insemination",
     "type": "forward",
     "weight": 6
   },
   {
-    "source": "germ-theory",
-    "target": "artificial-insemination",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "dna-sequencing",
-    "target": "surrogacy",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "iv-therapy",
-    "target": "surrogacy",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "antibiotics",
-    "target": "prenatal-testing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "iv-therapy",
-    "target": "prenatal-testing",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "dna-sequencing",
-    "target": "bt-cotton",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "defibrillator",
     "target": "bt-cotton",
     "type": "forward",
     "weight": 6
@@ -9734,180 +5054,12 @@
   {
     "source": "dna-sequencing",
     "target": "golden-rice",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "pet-scan",
-    "target": "golden-rice",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "antibiotics",
-    "target": "aquaponics",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "iv-therapy",
-    "target": "aquaponics",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "antibiotics",
-    "target": "aeroponics",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "blood-type",
-    "target": "aeroponics",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "antibiotics",
-    "target": "drip-irrigation",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "iv-therapy",
-    "target": "drip-irrigation",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "crop-rotation",
-    "target": "irrigation",
     "type": "forward",
     "weight": 6
   },
   {
     "source": "crop-rotation",
     "target": "fertilizer",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "fertilizer",
-    "target": "irrigation",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "genetics",
-    "target": "herbicide",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "germ-theory",
-    "target": "herbicide",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "genetics",
-    "target": "tractor",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "germ-theory",
-    "target": "tractor",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "vaccines",
-    "target": "combine-harvester",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "blood-transfusion",
-    "target": "combine-harvester",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "seed-drill",
-    "target": "refrigeration",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "seed-drill",
-    "target": "genetics",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "vaccines",
-    "target": "mechanical-reaper",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "blood-transfusion",
-    "target": "mechanical-reaper",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "refrigeration",
-    "target": "threshing-machine",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "threshing-machine",
-    "target": "vaccines",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "fermentation",
-    "target": "greenhouse",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "vaccines",
-    "target": "canning",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "endoscope",
-    "target": "canning",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "genetics",
-    "target": "freeze-drying",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "germ-theory",
-    "target": "freeze-drying",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "antibiotics",
-    "target": "food-irradiation",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "iv-therapy",
-    "target": "food-irradiation",
     "type": "forward",
     "weight": 6
   },
@@ -9990,20 +5142,8 @@
     "weight": 8
   },
   {
-    "source": "light",
-    "target": "warmth",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "cooking",
     "target": "kiln",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "cutting",
-    "target": "pulley",
     "type": "forward",
     "weight": 6
   },
@@ -10032,18 +5172,6 @@
     "weight": 6
   },
   {
-    "source": "printing",
-    "target": "gui",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "printing",
-    "target": "mouse",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "data-warehouse",
     "target": "big-data",
     "type": "forward",
@@ -10056,38 +5184,8 @@
     "weight": 6
   },
   {
-    "source": "ethernet",
-    "target": "5g",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "printing",
-    "target": "serverless",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "deep-learning",
-    "target": "containers",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "multimodal-ai",
-    "target": "neural-networks",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "expert-system",
     "target": "expert-systems",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "multimodal-ai",
-    "target": "nlp",
     "type": "forward",
     "weight": 6
   },
@@ -10098,74 +5196,8 @@
     "weight": 6
   },
   {
-    "source": "multimodal-ai",
-    "target": "explainable-ai",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "few-shot-learning",
     "target": "federated-learning",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "fermentation",
-    "target": "pacemaker",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "fermentation",
-    "target": "neuroplasticity",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "steam",
-    "target": "superconductors",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "space-shuttle",
-    "target": "space-suit",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "space-suit",
-    "target": "space-tourism",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "cutting",
-    "target": "sextant",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "hammers",
-    "target": "gyroscope",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "cutting",
-    "target": "lidar",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "hammers",
-    "target": "microchip",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "rubber",
-    "target": "bioplastics",
     "type": "forward",
     "weight": 6
   },
@@ -10182,24 +5214,6 @@
     "weight": 6
   },
   {
-    "source": "markets",
-    "target": "social-security",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "markets",
-    "target": "education",
-    "type": "forward",
-    "weight": 6
-  },
-  {
-    "source": "markets",
-    "target": "libraries",
-    "type": "forward",
-    "weight": 6
-  },
-  {
     "source": "hearth",
     "target": "oil-lamp",
     "type": "forward",
@@ -10212,26 +5226,8 @@
     "weight": 7
   },
   {
-    "source": "smelting",
-    "target": "gas-lighting",
-    "type": "forward",
-    "weight": 7
-  },
-  {
     "source": "gas-lighting",
     "target": "match",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "lighter",
-    "target": "incandescent-bulb",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "plasma-torch",
-    "target": "oled",
     "type": "forward",
     "weight": 7
   },
@@ -10240,12 +5236,6 @@
     "target": "oven",
     "type": "forward",
     "weight": 6
-  },
-  {
-    "source": "oxy-fuel-welding",
-    "target": "fluorescent-lamp",
-    "type": "forward",
-    "weight": 7
   },
   {
     "source": "turbine",
@@ -10266,56 +5256,14 @@
     "weight": 7
   },
   {
-    "source": "wave-energy",
-    "target": "supercapacitor",
-    "type": "forward",
-    "weight": 7
-  },
-  {
     "source": "fission",
     "target": "nuclear-reactor",
     "type": "forward",
     "weight": 7
   },
   {
-    "source": "gas-turbine",
-    "target": "thermonuclear",
-    "type": "forward",
-    "weight": 7
-  },
-  {
     "source": "power-plant",
     "target": "geothermal-plant",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "combustion",
-    "target": "rectifier",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "combustion",
-    "target": "voltage-regulator",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "combustion",
-    "target": "circuit-breaker",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "capacitor",
-    "target": "solar-thermal",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "screw-cutter",
-    "target": "3d-printing",
     "type": "forward",
     "weight": 7
   },
@@ -10338,158 +5286,8 @@
     "weight": 7
   },
   {
-    "source": "bearing",
-    "target": "power-hammer",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "industrial-robot",
-    "target": "3d-printing",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "spectroscopy",
-    "target": "antiseptic",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "ivf",
-    "target": "crispr",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "fermentation",
-    "target": "pesticide",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "pasteurization",
-    "target": "antiseptic",
-    "type": "forward",
-    "weight": 7
-  },
-  {
-    "source": "diffusion-models",
-    "target": "wind-power",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "cooking",
-    "target": "alloys",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "cooking",
-    "target": "insurance",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "cooking",
-    "target": "infinity",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "cooking",
-    "target": "binary-code",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "3d-printing",
-    "target": "nft",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "3d-printing",
-    "target": "web3",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "3d-printing",
-    "target": "iot",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "3d-printing",
-    "target": "edge-computing",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "cooking",
-    "target": "perceptron",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "warmth",
-    "target": "backpropagation",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "warmth",
-    "target": "attention-mechanism",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "warmth",
-    "target": "gans",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
     "source": "personal-computer",
     "target": "computer-vision",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "warmth",
-    "target": "speech-recognition",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "nanotubes",
-    "target": "carbon-capture",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "warmth",
-    "target": "james-webb",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "warmth",
-    "target": "starlink",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "warmth",
-    "target": "gunpowder",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "light",
-    "target": "museums",
     "type": "accelerates",
     "weight": 5
   },
@@ -10500,146 +5298,8 @@
     "weight": 5
   },
   {
-    "source": "power-hammer",
-    "target": "animal-power",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "radio",
-    "target": "agar",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "water-wheel",
-    "target": "greenhouse",
-    "type": "accelerates",
-    "weight": 5
-  },
-  {
-    "source": "rubber",
-    "target": "neuroplasticity",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "silk",
-    "target": "bt-cotton",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "tanning",
-    "target": "silk",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "tanning",
-    "target": "bt-cotton",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "cotton",
-    "target": "silk",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "cotton",
     "target": "bt-cotton",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "wool",
-    "target": "silk",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "wool",
-    "target": "bt-cotton",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "linen",
-    "target": "silk",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "linen",
-    "target": "bt-cotton",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "nylon",
-    "target": "silk",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "nylon",
-    "target": "bt-cotton",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "polyester",
-    "target": "silk",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "glass",
-    "target": "concrete",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "porcelain",
-    "target": "glass",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "stoneware",
-    "target": "glass",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "stoneware",
-    "target": "concrete",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "earthenware",
-    "target": "glass",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "earthenware",
-    "target": "concrete",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "terracotta",
-    "target": "glass",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "carbon-fiber",
-    "target": "kevlar",
     "type": "forward",
     "weight": 5
   },
@@ -10650,97 +5310,7 @@
     "weight": 5
   },
   {
-    "source": "laminate",
-    "target": "carbon-fiber",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "plywood",
-    "target": "carbon-fiber",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "mdf",
-    "target": "carbon-fiber",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "chipboard",
-    "target": "carbon-fiber",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "pyrometallurgy",
-    "target": "ceramics",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "micrometer",
-    "target": "ceramics",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "mass-spectrometry",
-    "target": "ceramics",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "chromatography",
-    "target": "ceramics",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "mainframe",
-    "target": "ceramics",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "microprocessor",
-    "target": "ceramics",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "5g",
-    "target": "router",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "modem",
-    "target": "5g",
-    "type": "forward",
-    "weight": 5
-  },
-  {
     "source": "router-network",
-    "target": "5g",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "wifi",
-    "target": "5g",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "bluetooth",
-    "target": "5g",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "nfc",
     "target": "5g",
     "type": "forward",
     "weight": 5
@@ -10748,72 +5318,6 @@
   {
     "source": "tcp-ip",
     "target": "5g",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "neural-interface",
-    "target": "deep-learning",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "multimodal-ai",
-    "target": "neural-interface",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "containers",
-    "target": "neural-interface",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "neural-networks",
-    "target": "neural-interface",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "rnn",
-    "target": "neural-interface",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "transformers",
-    "target": "neural-interface",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "nlp",
-    "target": "neural-interface",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "generative-ai",
-    "target": "crispr",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "x-ray",
-    "target": "crispr",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "mri",
-    "target": "crispr",
-    "type": "forward",
-    "weight": 5
-  },
-  {
-    "source": "ct-scan",
-    "target": "crispr",
     "type": "forward",
     "weight": 5
   },
