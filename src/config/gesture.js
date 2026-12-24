@@ -72,7 +72,6 @@ export const gestureConfig = {
     maxAlpha: 0.72,
     trendDamping: 0.82,
     prediction: 0.35,
-    depthAlpha: 0.28,
     zoomAlpha: 0.24,
     historySize: 10,
   },
@@ -133,18 +132,19 @@ export const gestureConfig = {
       EXPAND_DETAILS: { holdDuration: 300, gracePeriod: 120, cooldown: 1000, confidenceThreshold: 0.6 },
       CLUSTER_EXPAND: { holdDuration: 300, gracePeriod: 120, cooldown: 900, confidenceThreshold: 0.6 },
       CLUSTER_COLLAPSE: { holdDuration: 300, gracePeriod: 120, cooldown: 900, confidenceThreshold: 0.6 },
-      PUSH_CLICK: { holdDuration: 65, gracePeriod: 90, cooldown: 420, confidenceThreshold: 0.82 },
     },
   },
 
-  depthGestures: {
-    pushClick: {
-      enabled: true,
-      activationThreshold: 0.12,
-      releaseThreshold: 0.055,
-      minVelocity: 0.004,
-      cooldown: 420,
-    },
+  // Air mouse and motion patterns. Distances are fractions of the camera picture unless noted;
+  // these are the numbers to tune against real hands and cameras.
+  airControls: {
+    reach: { left: 0.2, right: 0.8, top: 0.25, bottom: 0.8 }, // part of the picture that covers the whole screen
+    pinchPress: 0.3,        // thumb-to-index gap, in hand sizes, that presses
+    pinchRelease: 0.45,     // wider than pinchPress so the button doesn't flicker
+    swipeDistance: 0.3,
+    swipeMs: 350,
+    circleRadius: 0.05,
+    patternCooldown: 900,   // ms before the next pattern, long enough to bring the hand back
   },
 
   geometry: {
@@ -162,8 +162,6 @@ export const gestureConfig = {
     SPATIAL_SCALE: { enabled: true },
     AXIAL_ROLL: { enabled: true },
     PIVOT_MOVE: { enabled: true },
-    HOVER_FOCUS: { enabled: true, holdTime: 800 },
-    INSPECT_PRECISE: { enabled: true, sensitivity: 1.2 },
   },
 
   invent: {

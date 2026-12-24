@@ -44,5 +44,12 @@ export const isNodeVisible = (node, hiddenClusters, maxYear) =>
   !hiddenClusters.has(node.cluster) &&
   (maxYear === null || (node.year !== undefined && node.year <= maxYear));
 
+/** The dated node before (-1) or after (1) the given one in time; the first in time if none is given. */
+export const stepInTime = (nodes, id, step) => {
+  const dated = nodes.filter((n) => n.year !== undefined).sort((a, b) => a.year - b.year);
+  const index = dated.findIndex((n) => n.id === id);
+  return index === -1 ? dated[0] : dated[index + step];
+};
+
 export const formatYear = (year) =>
   year < 0 ? `${Math.abs(year).toLocaleString()} BCE` : `${year} CE`;

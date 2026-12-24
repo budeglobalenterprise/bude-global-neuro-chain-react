@@ -5,6 +5,28 @@ import { useGestureIntents } from '../hooks/useGestureIntents';
 import GesturePreview from './GesturePreview';
 import styles from '../styles/components/GestureStatus.module.css';
 
+const GUIDE = [
+  ['Air mouse', [
+    ['☝️', 'Point and move your hand', 'Move the cursor'],
+    ['🤏', 'Pinch thumb and index finger', 'Click'],
+    ['↕️', 'Pinch, hold and move', 'Drag or scroll'],
+  ]],
+  ['Patterns', [
+    ['👈', 'Sweep an open hand left', 'Next in time'],
+    ['👉', 'Sweep an open hand right', 'Previous in time'],
+    ['⭕', 'Draw a circle with one finger', 'Switch 2D / 3D'],
+  ]],
+  ['Hand signs', [
+    ['✋', 'Open hand, move slowly', 'Move or turn the view'],
+    ['🙌', 'Two hands apart or together', 'Zoom'],
+    ['🤟', 'Thumb, index and little finger', 'Zoom in'],
+    ['👎', 'Thumb down', 'Zoom out'],
+    ['👍', 'Thumb up after pointing', 'Open that node'],
+    ['✌️', 'Two fingers up', 'Reset the view'],
+    ['✊', 'Fist', 'Pause or resume'],
+  ]],
+];
+
 const formatGestureName = (value) => {
   if (!value) {
     return 'SCAN_IDLE';
@@ -27,7 +49,7 @@ export function GestureStatus({ enabled }) {
     handCount: 0,
   });
   const [showPreview, setShowPreview] = useState(false);
-  const [showGuide, setShowGuide] = useState(false);
+  const [showGuide, setShowGuide] = useState(true); // shown when gestures are turned on, until closed
   const [feedbackIntent, setFeedbackIntent] = useState(null);
   const [isStuck, setIsStuck] = useState(false);
   const feedbackTimerRef = useRef(null);
@@ -118,28 +140,26 @@ export function GestureStatus({ enabled }) {
       {showGuide && (
         <div className={styles.guideModal} onClick={() => setShowGuide(false)}>
           <div className={styles.guideHeader}>
-            <h3>Gesture HUD</h3>
-            <button className={styles.closeBtn} type="button" onClick={() => setShowGuide(false)}>
+            <h3>Hand gestures</h3>
+            <button className={styles.closeBtn} type="button" aria-label="Close gesture guide" onClick={() => setShowGuide(false)}>
               X
             </button>
           </div>
           <div className={styles.guideContent}>
-            <div className={styles.guideBlock}>
-              <strong>Confidence Arc</strong>
-              <p>Use a circular confidence ring around the cursor that turns amber during hold and cyan on active lock.</p>
-            </div>
-            <div className={styles.guideBlock}>
-              <strong>Transition Rail</strong>
-              <p>Render a thin horizontal rail for hold and grace timers so users see when a gesture is about to engage or decay.</p>
-            </div>
-            <div className={styles.guideBlock}>
-              <strong>Depth Pulse</strong>
-              <p>For push-to-click, animate a forward pulse and a short reticle contraction when the depth threshold is crossed.</p>
-            </div>
-            <div className={styles.guideBlock}>
-              <strong>Selection Beacon</strong>
-              <p>Highlight the current target with segmented brackets and a confidence label instead of a generic hover glow.</p>
-            </div>
+            {GUIDE.map(([title, moves]) => (
+              <div key={title} className={styles.guideBlock}>
+                <strong>{title}</strong>
+                <ul className={styles.guideList}>
+                  {moves.map(([icon, move, result]) => (
+                    <li key={move}>
+                      <span aria-hidden="true">{icon}</span>
+                      <span>{move}</span>
+                      <span className={styles.guideResult}>{result}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
         </div>
       )}

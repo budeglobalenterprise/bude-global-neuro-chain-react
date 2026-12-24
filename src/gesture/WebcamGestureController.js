@@ -143,7 +143,8 @@ export class WebcamGestureController extends GestureController {
       pos,
       zoomScale,
       handCount,
-      inspectPos,
+      cursor = null,
+      pattern = null,
       gestureMeta = {},
       justActivated = [],
       primaryGesture = null,
@@ -169,16 +170,14 @@ export class WebcamGestureController extends GestureController {
         x: Math.max(0, Math.min(1, pos.x)),
         y: Math.max(0, Math.min(1, pos.y))
       };
-      this.emitIntent(INTENTS.HOVER_FOCUS, this.smoothedPosition);
     }
 
-    if (justActivated.includes('PUSH_CLICK')) {
-      // Select where the finger points if available, else the palm position.
-      const selectPos = inspectPos
-        ? { x: Math.max(0, Math.min(1, 1 - inspectPos.x)), y: Math.max(0, Math.min(1, inspectPos.y)) }
-        : this.smoothedPosition;
-      this.emitIntent(INTENTS.SELECT, { ...selectPos, sourceGesture: 'PUSH_CLICK' });
-    }
+    if (cursor) this.emitIntent(INTENTS.CURSOR, cursor);
+    else if (this.hadCursor) this.emitIntent(INTENTS.CURSOR_END);
+    this.hadCursor = Boolean(cursor);
+
+    if (pattern === 'CIRCLE') this.emitIntent(INTENTS.CIRCLE);
+    else if (pattern) this.emitIntent(INTENTS.SWIPE, { direction: pattern === 'SWIPE_LEFT' ? 'left' : 'right' });
 
     // One-shot gestures: fire once on activation (debounced by the state machine).
     const ONE_SHOT = {
@@ -198,7 +197,7 @@ export class WebcamGestureController extends GestureController {
       const stab = this.config.stabilization;
       switch (state) {
         case 'NAV_PAN':
-            if (this.lastPalm) {
+            if (this.lastPalm && !cursor) {
                 const dx = this.smoothedPosition.x - this.lastPalm.x;
                 const dy = this.smoothedPosition.y - this.lastPalm.y;
                 if (Math.abs(dx) > stab.panDeadzone || Math.abs(dy) > stab.panDeadzone) {
@@ -206,14 +205,6 @@ export class WebcamGestureController extends GestureController {
                     const finalDy = dy * (1 / this.zoomLevel) * panSpeed;
                     this.emitIntent(INTENTS.PAN, { deltaX: finalDx, deltaY: finalDy });
                 }
-            }
-            break;
-        case 'POINTING_MODE':
-            if (inspectPos) {
-              this.emitIntent(INTENTS.INSPECT_PRECISE, {
-                x: Math.max(0, Math.min(1, 1 - inspectPos.x)),
-                y: Math.max(0, Math.min(1, inspectPos.y)),
-              });
             }
             break;
       }

@@ -4,6 +4,8 @@
  * The main thread only grabs camera frames; all inference happens here.
  */
 
+import { createAirControls } from './airControls.js';
+
 const EPSILON = 1e-6;
 
 /**
@@ -12,7 +14,7 @@ const EPSILON = 1e-6;
  * gesture, change ONE line. (Continuous = held to drive movement; the rest fire
  * once per pose, debounced by the state machine's hold/cooldown.)
  *   Open_Palm   -> move/pan          (continuous)
- *   Pointing_Up -> cursor/inspect    (continuous)
+ *   Pointing_Up -> air mouse         (continuous, see airControls.js)
  *   Closed_Fist -> pause/resume layout
  *   Victory     -> reset/recenter view
  *   Thumb_Up    -> open focused node (view just one)
@@ -53,7 +55,7 @@ const LANDMARKS = {
   PINKY_TIP: 20,
 };
 
-const GESTURE_KEYS = [...new Set(Object.values(GESTURE_MAP)), 'PUSH_CLICK'];
+const GESTURE_KEYS = [...new Set(Object.values(GESTURE_MAP))];
 
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -102,13 +104,6 @@ const centroid = (points) => {
     sum = add(sum, points[i]);
   }
   return scale(sum, 1 / Math.max(points.length, 1));
-};
-
-const confidenceFromThreshold = (value, threshold, softness = 0.18) => {
-  if (threshold <= EPSILON) {
-    return 0;
-  }
-  return clamp((value - threshold) / Math.max(threshold * softness, EPSILON), 0, 1);
 };
 
 class DoubleExponentialFilter2D {
@@ -355,11 +350,8 @@ let config = null;
 let stateMachine = null;
 let positionFilter = null;
 let zoomFilter = null;
-let depthFilter = null;
+let airControls = null;
 let lastPalmDistance = null;
-let lastFrameAt = 0;
-let baselineDepth = 0;
-let lastDepth = 0;
 
 onmessage = (event) => {
   const { type, payload } = event.data;
@@ -372,26 +364,24 @@ onmessage = (event) => {
       adaptiveSmoothing: config.stabilization?.adaptiveSmoothing,
       velocityGain: config.stabilization?.velocityGain ?? 2.4,
     });
+    airControls = createAirControls(config.airControls, new DoubleExponentialFilter2D({
+      ...config.smoothing,
+      adaptiveSmoothing: config.stabilization?.adaptiveSmoothing,
+      velocityGain: config.stabilization?.velocityGain ?? 2.4,
+    }));
     zoomFilter = new DoubleExponentialFilter1D(
       config.smoothing.zoomAlpha ?? 0.24,
       0.08,
       config.smoothing.trendDamping ?? 0.82,
     );
-    depthFilter = new DoubleExponentialFilter1D(
-      config.smoothing.depthAlpha ?? 0.28,
-      0.12,
-      config.smoothing.trendDamping ?? 0.82,
-    );
     return;
   }
 
-  if (type !== 'PROCESS' || !config || !stateMachine || !positionFilter || !zoomFilter || !depthFilter) {
+  if (type !== 'PROCESS' || !config || !stateMachine || !positionFilter || !zoomFilter || !airControls) {
     return;
   }
 
   const now = performance.now();
-  const dt = Math.max(now - (lastFrameAt || now - 16.67), 1);
-  lastFrameAt = now;
 
   // Detection runs on the main thread (MediaPipe tasks-vision can't load in a
   // module worker); the worker just does the cheap scoring + smoothing.
@@ -401,18 +391,17 @@ onmessage = (event) => {
 
   if (!handCount) {
     lastPalmDistance = null;
-    baselineDepth = 0;
-    lastDepth = 0;
     positionFilter.reset();
     zoomFilter.reset(1);
-    depthFilter.reset(0);
+    const { cursor } = airControls.update([], now);
     const transition = stateMachine.update({}, now);
     postMessage({
       type: 'RESULTS',
       activeStates: Array.from(transition.activeStates),
       pos: null,
       zoomScale: 1,
-      inspectPos: null,
+      cursor,
+      pattern: null,
       handCount: 0,
       gestureMeta: transition.gestureMeta,
       justActivated: transition.justActivated,
@@ -455,16 +444,16 @@ onmessage = (event) => {
       if (key) scores[key] = Math.max(scores[key], hand.gestureScore);
     }
 
-    // The pointing hand drives the cursor.
-    let inspectPos = null;
-    const pointerHand = hands.find((h) => h.gesture === 'Pointing_Up') || hands[0];
-    if (scores.POINTING_MODE > 0) {
-      inspectPos = pointerHand.landmarks[LANDMARKS.INDEX_TIP];
+    // While the air mouse is in use, a half-closed pinch must not count as a fist or a pan
+    const { cursor, pattern } = airControls.update(hands, now);
+    if (cursor) {
+      for (const key of GESTURE_KEYS) scores[key] = 0;
     }
+    scores.POINTING_MODE = cursor ? 1 : 0;
 
     // Two hands -> pinch/spread zoom from the distance between palms.
     let zoomScale = 1;
-    if (handCount === 2) {
+    if (handCount === 2 && !cursor) {
       const palmDistance = distance3(hands[0].palm, hands[1].palm);
       if (lastPalmDistance !== null) {
         zoomScale = zoomFilter.update(palmDistance / Math.max(lastPalmDistance, EPSILON));
@@ -472,39 +461,6 @@ onmessage = (event) => {
       lastPalmDistance = palmDistance;
     } else {
       lastPalmDistance = null;
-    }
-
-    const pointerCandidate = pointerHand;
-
-    const pushConfig = config.depthGestures?.pushClick;
-    if (pushConfig?.enabled) {
-      const pointerPalm = pointerCandidate.palm;
-      const pointerTip = pointerCandidate.landmarks[LANDMARKS.INDEX_TIP];
-      const relativeDepth = (pointerPalm.z - pointerTip.z) / Math.max(pointerCandidate.fingerStates.index.awayFromPalm, 0.8);
-      const smoothedDepth = depthFilter.update(relativeDepth);
-      const depthVelocity = (smoothedDepth - lastDepth) / dt;
-      const deltaFromBaseline = smoothedDepth - baselineDepth;
-      lastDepth = smoothedDepth;
-
-      if (scores.POINTING_MODE > 0.5) {
-        baselineDepth = lerp(baselineDepth, smoothedDepth, 0.04);
-      } else {
-        baselineDepth = lerp(baselineDepth, smoothedDepth, 0.18);
-      }
-
-      const depthScore = confidenceFromThreshold(deltaFromBaseline, pushConfig.activationThreshold, 0.28);
-      const velocityScore = confidenceFromThreshold(depthVelocity, pushConfig.minVelocity, 0.35);
-      scores.PUSH_CLICK = clamp(
-        scores.POINTING_MODE * 0.45 +
-        depthScore * 0.4 +
-        velocityScore * 0.15,
-        0,
-        1,
-      );
-
-      if (deltaFromBaseline < pushConfig.releaseThreshold) {
-        scores.PUSH_CLICK *= 0.5;
-      }
     }
 
     const transition = stateMachine.update(scores, now);
@@ -517,7 +473,8 @@ onmessage = (event) => {
       activeStates: Array.from(transition.activeStates),
       pos,
       zoomScale,
-      inspectPos,
+      cursor,
+      pattern,
       handCount,
       gestureMeta: transition.gestureMeta,
       justActivated: transition.justActivated,

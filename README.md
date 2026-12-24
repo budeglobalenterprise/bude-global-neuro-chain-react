@@ -33,7 +33,9 @@ Navigate the network with your webcam. Turn it on under ⚙️ View Settings →
 
 ### Key interaction Features:
 
-- **Zero-Touch Navigation**: Pan, zoom and select in the network with simple hand signs.
+- **Air Mouse**: Point to move an on-screen cursor, pinch to click, pinch and move to drag or scroll. It works on the buttons and panels too.
+- **Motion Patterns**: Sweep an open hand left or right to step through history. Draw a circle with one finger to switch between 2D and 3D.
+- **Hand Signs**: ✋ move the view, 🙌 two hands to zoom, 🤟 zoom in, 👎 zoom out, 👍 open the node you pointed at, ✌️ reset, ✊ pause.
 - **Dynamic LOD (Level of Detail)**: Draws fewer links and no glow while a gesture is moving the view.
 - **Background Intelligence**: Pre-trained MediaPipe `GestureRecognizer` (Tasks-Vision) classifies named hand gestures, frame-throttled (~24fps) to stay smooth. Gesture scoring, smoothing and the state machine run in a dedicated **Web Worker** to keep that work off the render path.
 - **Cinematic Feedback**: High-tech HUD with scanning effects, lock-on crosshairs, and spatial ripples on intent execution.

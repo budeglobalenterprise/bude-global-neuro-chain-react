@@ -4,8 +4,11 @@
  */
 
 import { intentBus } from './IntentBus.js';
-import { INTENTS } from './types.js';
+import { INTENTS, createIntentEvent } from './types.js';
 import { gestureConfig } from '../config/gesture.js';
+
+const NETWORK = 'canvas[role="img"]'; // the 2D or 3D view, not the minimap
+const DRAG_SLOP = 30; // px a pinch may drift and still count as a click
 
 export class InventInteractionAdapter {
   constructor(platform) {
@@ -14,6 +17,8 @@ export class InventInteractionAdapter {
     this.config = gestureConfig.invent.gestureInteraction;
     this.unsubscribes = [];
     this.isMouseMoving = false;
+    this.press = null; // air mouse pinch in progress
+    this.panBlockedUntil = 0;
     this.mouseThrottleTimer = null;
 
     // Inertia state
@@ -49,7 +54,9 @@ export class InventInteractionAdapter {
     // Exploration Group
     if (this.config.groups.exploration) {
       this.unsubscribes.push(intentBus.subscribe(INTENTS.SELECT, (e) => this.handleSelect(e)));
-      this.unsubscribes.push(intentBus.subscribe(INTENTS.HOVER_FOCUS, (e) => this.handleHover(e)));
+      this.unsubscribes.push(intentBus.subscribe(INTENTS.CURSOR, (e) => this.handleCursor(e)));
+      this.unsubscribes.push(intentBus.subscribe(INTENTS.CURSOR_END, () => this.handleCursorEnd()));
+      this.unsubscribes.push(intentBus.subscribe(INTENTS.SWIPE, () => this.handleSwipe()));
       this.unsubscribes.push(intentBus.subscribe(INTENTS.EXPAND_DETAILS, () => this.handleExpandDetails()));
       this.unsubscribes.push(intentBus.subscribe(INTENTS.CLUSTER_EXPAND, () => this.handleClusterExpand()));
       this.unsubscribes.push(intentBus.subscribe(INTENTS.CLUSTER_COLLAPSE, () => this.handleClusterCollapse()));
@@ -59,7 +66,6 @@ export class InventInteractionAdapter {
     if (this.config.groups.modeControl) {
       this.unsubscribes.push(intentBus.subscribe(INTENTS.PAUSE, () => this.handlePause()));
       this.unsubscribes.push(intentBus.subscribe(INTENTS.LOCK, () => this.handleLock()));
-      this.unsubscribes.push(intentBus.subscribe(INTENTS.INSPECT_PRECISE, (e) => this.handleInspect(e)));
     }
 
     // Listen for mouse movement to implement "Mouse Priority"
@@ -73,6 +79,8 @@ export class InventInteractionAdapter {
    * Stop listening
    */
   stop() {
+    clearTimeout(this.hoverTimer);
+    clearTimeout(this.mouseThrottleTimer);
     this.unsubscribes.forEach(unsub => unsub());
     this.unsubscribes = [];
     window.removeEventListener('mousemove', this.onMouseMove);
@@ -139,7 +147,7 @@ export class InventInteractionAdapter {
    * Handle Pan intent
    */
   handlePan(event) {
-    if (this.isMouseMoving) return;
+    if (this.isMouseMoving || performance.now() < this.panBlockedUntil) return;
     
     // Inject velocity for inertia - physics loop handles the platform.pan call
     if (!this.velocity) this.velocity = { x: 0, y: 0, zoom: 0 };
@@ -180,13 +188,72 @@ export class InventInteractionAdapter {
   }
 
   /**
-   * Handle Hover intent
+   * Air mouse: move to hover, pinch to click, pinch and move to drag or scroll.
+   * Works on the whole page. The click lands where the pinch began, once the fingers open.
    */
-  handleHover(event) {
-    if (this.isMouseMoving) return;
-    if (this.platform.hoverNode) {
-      this.platform.hoverNode(event.payload.x, event.payload.y);
+  handleCursor({ payload: { x, y, down } }) {
+    clearTimeout(this.hoverTimer);
+    if (this.isMouseMoving) {
+      this.press = null;
+      return;
     }
+    const px = x * window.innerWidth;
+    const py = y * window.innerHeight;
+
+    if (down && !this.press) {
+      const el = document.elementFromPoint(px, py);
+      this.press = { el, onNetwork: Boolean(el?.matches(NETWORK)), x, y, px, py, lastX: px, lastY: py, moved: false };
+    } else if (down) {
+      const press = this.press;
+      if (!press.moved && Math.hypot(px - press.px, py - press.py) < DRAG_SLOP) return;
+      if (press.moved) this.drag(press, px - press.lastX, py - press.lastY);
+      else this.platform.hoverNode?.(-1, -1); // no tooltip in the way while dragging
+      press.moved = true;
+      press.lastX = px;
+      press.lastY = py;
+    } else if (this.press) {
+      const press = this.press;
+      this.press = null;
+      if (!press.moved) this.click(press);
+    } else {
+      const onNetwork = document.elementFromPoint(px, py)?.matches(NETWORK);
+      this.platform.hoverNode?.(onNetwork ? x : -1, onNetwork ? y : -1); // -1: nothing there
+    }
+  }
+
+  drag({ el, onNetwork }, dx, dy) {
+    if (onNetwork) {
+      this.platform.pan?.(dx / 100, dy / 100); // platform.pan works in hundreds of pixels
+      return;
+    }
+    let box = el;
+    while (box && !(box.scrollHeight > box.clientHeight && /auto|scroll/.test(getComputedStyle(box).overflowY))) {
+      box = box.parentElement;
+    }
+    box?.scrollBy(0, -dy);
+  }
+
+  click({ el, onNetwork, x, y, px, py }) {
+    if (onNetwork) {
+      intentBus.emit(createIntentEvent(INTENTS.SELECT, { x, y }, 'air-mouse'));
+      return;
+    }
+    if (!el?.isConnected) return;
+    const options = { bubbles: true, cancelable: true, clientX: px, clientY: py };
+    ['mousedown', 'mouseup', 'click'].forEach((type) => el.dispatchEvent(new MouseEvent(type, options)));
+    el.closest('input, select, textarea')?.focus();
+  }
+
+  handleCursorEnd() {
+    this.press = null; // a hand that disappears must not click
+    // Leave the node hovered for a moment: thumb up opens it
+    this.hoverTimer = setTimeout(() => this.platform.hoverNode?.(-1, -1), 3000);
+  }
+
+  /** Stop panning, or the same sweep would push the view away from where the swipe sends it */
+  handleSwipe() {
+    this.velocity = { x: 0, y: 0, zoom: 0 };
+    this.panBlockedUntil = performance.now() + gestureConfig.airControls.patternCooldown;
   }
 
   /**
@@ -252,17 +319,6 @@ export class InventInteractionAdapter {
   handleLock() {
     if (this.platform.toggleLock) {
       this.platform.toggleLock();
-    }
-  }
-
-  /**
-   * Handle high-precision inspection targeting
-   */
-  handleInspect(event) {
-    if (this.isMouseMoving) return;
-    if (this.platform.hoverNode) {
-      // Map coordinates to platform hover
-      this.platform.hoverNode(event.payload.x, event.payload.y);
     }
   }
 }

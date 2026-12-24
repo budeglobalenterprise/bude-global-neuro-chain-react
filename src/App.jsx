@@ -22,8 +22,10 @@ import useKeyboardShortcuts from './hooks/useKeyboardShortcuts';
 import { config, validateEnv, debug } from './config/env';
 import { initializeFeatures, cleanupFeatures } from './config/featureRegistry';
 import { gestureConfig } from './config/gesture';
+import AirCursor from './components/AirCursor';
+import { useGestureIntents } from './hooks/useGestureIntents';
 import GestureStatus from './components/GestureStatus';
-import { edgeKey, findPath, getNeighbors } from './utils/graph';
+import { edgeKey, findPath, getNeighbors, isNodeVisible, stepInTime } from './utils/graph';
 import { exportToSVG, generateShareLink, parseShareLink } from './utils/exportHelpers';
 
 // Import data
@@ -166,6 +168,21 @@ function App() {
   }, []);
   const handleResetView = useCallback(() => setFocus({ x: 0, y: 0, zoom: 1 }), []);
   const handleToggleAnimation = useCallback(() => setAnimating((prev) => !prev), []);
+
+  const handleToggle3D = () => {
+    setHoveredNode(null);
+    setView3d((prev) => !prev);
+  };
+
+  useGestureIntents({
+    // Like turning a page: sweep left for the next innovation in time, right for the previous one
+    SWIPE: ({ payload }) => {
+      const shown = data.nodes.filter((n) => isNodeVisible(n, hiddenClusters, year));
+      const node = stepInTime(shown, selectedId, payload.direction === 'left' ? 1 : -1);
+      if (node) handleNodeSelect(node);
+    },
+    CIRCLE: handleToggle3D
+  }, { enabled: viewSettings.enableGestures });
 
   const nudge = (dx, dy) => () => setFocus({ dx, dy });
   useKeyboardShortcuts({
@@ -316,10 +333,7 @@ function App() {
         onToggleTimeline={() => setYear(year === null ? years[years.length - 1] : null)}
         pathOpen={route !== null}
         view3d={view3d}
-        onToggle3D={() => {
-          setHoveredNode(null);
-          setView3d(!view3d);
-        }}
+        onToggle3D={handleToggle3D}
         onTogglePath={() => setRoute(route ? null : { from: selectedId, to: null })}
         canvasRef={canvasRef}
       />
@@ -367,6 +381,7 @@ function App() {
 
       <Onboarding onStepChange={handleTourStepChange} />
       
+      {viewSettings.enableGestures && <AirCursor />}
       <GestureStatus enabled={viewSettings.enableGestures} />
       
       <Footer />

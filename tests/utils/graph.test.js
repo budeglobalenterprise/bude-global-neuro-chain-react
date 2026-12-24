@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { findPath, formatYear, getNeighbors, isNodeVisible } from '../../src/utils/graph';
+import { findPath, formatYear, getNeighbors, isNodeVisible, stepInTime } from '../../src/utils/graph';
 
 const edge = (source, target, type = 'forward', weight = 5) => ({ source, target, type, weight });
 const edges = [
@@ -39,4 +39,16 @@ it('isNodeVisible applies cluster and timeline filters', () => {
 it('formatYear', () => {
   expect(formatYear(-400000)).toBe(`${(400000).toLocaleString()} BCE`);
   expect(formatYear(1947)).toBe('1947 CE');
+});
+
+describe('stepInTime', () => {
+  const nodes = [{ id: 'web', year: 1989 }, { id: 'myth' }, { id: 'fire', year: -400000 }, { id: 'print', year: 1440 }];
+
+  it('walks dated nodes in order and stops at both ends', () => {
+    expect(stepInTime(nodes, null, 1).id).toBe('fire');
+    expect(stepInTime(nodes, 'fire', 1).id).toBe('print');
+    expect(stepInTime(nodes, 'web', -1).id).toBe('print');
+    expect(stepInTime(nodes, 'web', 1)).toBeUndefined();
+    expect(stepInTime(nodes, 'fire', -1)).toBeUndefined();
+  });
 });
