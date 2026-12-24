@@ -114,7 +114,8 @@ Este proyecto hace visibles esas relaciones. Es para cualquiera que sienta curio
 - **Buscador de caminos**: Elegí dos innovaciones y mirá la cadena que las une, por ejemplo Fuego → Cocción → Agricultura → Cría selectiva → Genética → CRISPR
 - **Rastreo de dependencias**: Seleccioná una innovación para ver en qué se basó y a qué dio lugar
 - **Línea de tiempo**: Reproducí la historia desde las primeras herramientas de piedra hasta hoy
-- **Enlaces para compartir**: Copiá un enlace que restaura la innovación o el camino, el año y el zoom
+- **Vista 3D**: Girá la red en perspectiva, con cada cluster como una nube propia. Abrila directamente con `?view=3d`
+- **Enlaces para compartir**: Copiá un enlace que restaura la innovación o el camino, el año, el zoom y la vista 3D
 - **Búsqueda**: Encontrá una innovación y llevá la cámara hasta ella
 - **Apariencia clara, oscura o del sistema**: Sigue a tu dispositivo por defecto; se cambia en View Settings
 - **13 estilos de mapa** con disposiciones dirigidas por fuerzas, en cuadrícula y radiales
@@ -223,6 +224,7 @@ bude-global-neuro-chain-react/
 - **Botón ⏸/▶**: Pausar/Continuar animación
 - **Botón ⏳**: Abrir la línea de tiempo
 - **Botón 🧭**: Buscar un camino entre dos innovaciones
+- **Botón 3D**: Cambiar a la vista 3D: arrastrá o usá las flechas para girar, Shift + arrastrar (o dos dedos) para mover, rueda o pellizco para hacer zoom
 - **Botón ↓**: Exportar PNG, SVG o JSON, o copiar un enlace para compartir
 - **Teclado**: Ctrl+K buscar, Espacio pausar, R restablecer, flechas desplazar, Esc cerrar, ? ayuda
 
