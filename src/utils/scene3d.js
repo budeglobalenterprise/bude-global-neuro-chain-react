@@ -127,6 +127,22 @@ export const slide = (camera, dx, dy, width, height) => {
   camera.z -= -right * Math.sin(camera.yaw) - down * sinPitch * Math.cos(camera.yaw);
 };
 
+/**
+ * Pull the camera's target back until some point is near it, so the view can't be moved off the scene.
+ * Within 400 / zoom of the target, a point is on screen from every angle; 200 keeps it clear of the toolbar.
+ */
+export const keepNear = (camera, points) => {
+  let nearest = null;
+  let best = Infinity;
+  points.forEach((p) => {
+    const distance = Math.hypot(p.x - camera.x, p.y - camera.y, p.z - camera.z);
+    if (distance < best) { best = distance; nearest = p; }
+  });
+  const limit = Math.min(200, 400 / camera.zoom);
+  if (!nearest || best <= limit) return;
+  ['x', 'y', 'z'].forEach((k) => { camera[k] = nearest[k] + (camera[k] - nearest[k]) * (limit / best); });
+};
+
 /** Centre of some points, and the zoom at which they all fit. */
 export function frame(points) {
   const centre = { x: 0, y: 0, z: 0 };

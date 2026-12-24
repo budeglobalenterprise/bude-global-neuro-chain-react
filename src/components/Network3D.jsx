@@ -1,7 +1,7 @@
 import React, { useRef, useEffect, useLayoutEffect, useState, useMemo } from 'react';
 import styles from '../styles/components/CanvasNetwork.module.css';
 import { edgeKey, isNodeVisible } from '../utils/graph';
-import { HOME, clampZoom3D, createProjector, fog, frame, layout3D, orbit, slide } from '../utils/scene3d';
+import { HOME, clampZoom3D, createProjector, fog, frame, keepNear, layout3D, orbit, slide } from '../utils/scene3d';
 import { soundManager } from '../utils/SoundManager';
 import { resolveTheme } from '../config/themes';
 import { setGesturePlatform, syncGestureZoom } from '../config/featureRegistry';
@@ -377,6 +377,7 @@ const Network3D = React.memo(({
       if (turning) cameraRef.current.yaw += elapsed * TURN_SPEED;
       if (eased || turning || dirtyRef.current) {
         dirtyRef.current = false;
+        if (!targetRef.current) keepNear(cameraRef.current, p.shownNodes.map((n) => p.points.get(n.id)));
         broadcastPending = true;
         draw();
       }
