@@ -1,7 +1,8 @@
 import React from 'react';
 import styles from '../styles/components/DetailPanel.module.css';
 import { sanitizeHTML } from '../config/security.js';
-import { formatYear } from '../utils/graph';
+import { edgeKey, formatYear } from '../utils/graph';
+import SourceLink from './SourceLink';
 
 const TagList = ({ title, tags }) => (
   tags?.length > 0 && (
@@ -14,22 +15,25 @@ const TagList = ({ title, tags }) => (
   )
 );
 
-const LinkList = ({ title, nodes, onNodeSelect }) => (
+const LinkList = ({ title, nodes, refsFor, onNodeSelect }) => (
   nodes.length > 0 && (
     <div className={styles.section}>
       <h3>{title} ({nodes.length})</h3>
       <div className={styles.tags}>
         {nodes.map((n) => (
-          <button key={n.id} className={`${styles.tag} ${styles.tagLink}`} onClick={() => onNodeSelect(n)}>
-            {n.label}
-          </button>
+          <span key={n.id} className={styles.link}>
+            <button className={`${styles.tag} ${styles.tagLink}`} onClick={() => onNodeSelect(n)}>
+              {n.label}
+            </button>
+            <SourceLink refs={refsFor(n.id)} />
+          </span>
         ))}
       </div>
     </div>
   )
 );
 
-const DetailPanel = React.memo(({ node, cluster, builtOn, ledTo, onClose, onNodeSelect, onFindPath }) => {
+const DetailPanel = React.memo(({ node, cluster, builtOn, ledTo, refs, onClose, onNodeSelect, onFindPath }) => {
   if (!node) return null;
 
   return (
@@ -62,8 +66,8 @@ const DetailPanel = React.memo(({ node, cluster, builtOn, ledTo, onClose, onNode
           </div>
         )}
 
-        <LinkList title="Built on" nodes={builtOn} onNodeSelect={onNodeSelect} />
-        <LinkList title="Led to" nodes={ledTo} onNodeSelect={onNodeSelect} />
+        <LinkList title="Built on" nodes={builtOn} refsFor={(id) => refs.get(edgeKey(id, node.id))} onNodeSelect={onNodeSelect} />
+        <LinkList title="Led to" nodes={ledTo} refsFor={(id) => refs.get(edgeKey(node.id, id))} onNodeSelect={onNodeSelect} />
 
         {/* Description */}
         {node.description && (

@@ -80,6 +80,8 @@ function App() {
   );
   const undatedCount = useMemo(() => data.nodes.filter((n) => n.year === undefined).length, [data.nodes]);
 
+  const refs = useMemo(() => new Map(data.edges.map((e) => [edgeKey(e.source, e.target), e.refs])), [data.edges]);
+
   const selectedNode = nodeById.get(selectedId) || null;
   const neighbors = useMemo(() => {
     if (!selectedNode) return null;
@@ -272,6 +274,7 @@ function App() {
           nodes={data.nodes}
           route={route}
           path={path}
+          refs={refs}
           onRouteChange={setRoute}
           onStepClick={(id) => setFocus({ nodeId: id, zoom: 1.2 })}
           onClose={() => setRoute(null)}
@@ -284,6 +287,7 @@ function App() {
           cluster={data.clusters[selectedNode.cluster]}
           builtOn={neighbors.builtOn}
           ledTo={neighbors.ledTo}
+          refs={refs}
           onNodeSelect={handleNodeSelect}
           onFindPath={() => setRoute({ from: selectedNode.id, to: null })}
           onClose={() => setSelectedId(null)}

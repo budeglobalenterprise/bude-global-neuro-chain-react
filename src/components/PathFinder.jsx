@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
-import { formatYear } from '../utils/graph';
+import { edgeKey, formatYear } from '../utils/graph';
+import SourceLink from './SourceLink';
 import styles from '../styles/components/PathFinder.module.css';
 
 const NodeInput = ({ label, value, nodeById, idByLabel, onChange }) => {
@@ -21,7 +22,7 @@ const NodeInput = ({ label, value, nodeById, idByLabel, onChange }) => {
   );
 };
 
-const PathFinder = ({ nodes, route, path, onRouteChange, onStepClick, onClose }) => {
+const PathFinder = ({ nodes, route, path, refs, onRouteChange, onStepClick, onClose }) => {
   const nodeById = useMemo(() => new Map(nodes.map((n) => [n.id, n])), [nodes]);
   const idByLabel = useMemo(() => new Map(nodes.map((n) => [n.label.toLowerCase(), n.id])), [nodes]);
   const { from, to } = route;
@@ -41,10 +42,15 @@ const PathFinder = ({ nodes, route, path, onRouteChange, onStepClick, onClose })
         {path && (
           <>
             <ol className={styles.steps}>
-              {path.map((id) => {
+              {path.map((id, i) => {
                 const node = nodeById.get(id);
                 return (
                   <li key={id}>
+                    {i > 0 && (
+                      <div className={styles.arrow}>
+                        ↓ <SourceLink refs={refs.get(edgeKey(path[i - 1], id))} />
+                      </div>
+                    )}
                     <button onClick={() => onStepClick(id)}>
                       {node.label}
                       {node.year !== undefined && <small>{formatYear(node.year)}</small>}
@@ -55,6 +61,7 @@ const PathFinder = ({ nodes, route, path, onRouteChange, onStepClick, onClose })
             </ol>
             <p className={styles.note}>
               Shortest route through the links in this dataset. It shows influence, not proof of historical cause.
+              Steps marked “source” link to an article that describes the connection.
             </p>
           </>
         )}

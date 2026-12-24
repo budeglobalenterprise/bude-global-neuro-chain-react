@@ -3,37 +3,73 @@
     "source": "fire",
     "target": "cooking",
     "type": "accelerates",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Fire",
+        "url": "https://en.wikipedia.org/w/index.php?title=Fire&oldid=1392332814#Prehistoric"
+      }
+    ]
   },
   {
     "source": "fire",
     "target": "warmth",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Fire",
+        "url": "https://en.wikipedia.org/w/index.php?title=Fire&oldid=1392332814"
+      }
+    ]
   },
   {
     "source": "fire",
     "target": "light",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Light",
+        "url": "https://en.wikipedia.org/w/index.php?title=Light&oldid=1392573039"
+      }
+    ]
   },
   {
     "source": "fire",
     "target": "ceramics",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Ceramic",
+        "url": "https://en.wikipedia.org/w/index.php?title=Ceramic&oldid=1389193650"
+      }
+    ]
   },
   {
     "source": "fire",
     "target": "metallurgy",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Metallurgy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Metallurgy&oldid=1389713642#History"
+      }
+    ]
   },
   {
     "source": "fire",
     "target": "charcoal",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Fire",
+        "url": "https://en.wikipedia.org/w/index.php?title=Fire&oldid=1392332814#Prehistoric"
+      }
+    ]
   },
   {
     "source": "fire",
@@ -45,13 +81,25 @@
     "source": "fire",
     "target": "kiln",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Kiln",
+        "url": "https://en.wikipedia.org/w/index.php?title=Kiln&oldid=1390594090#Ceramic_kilns"
+      }
+    ]
   },
   {
     "source": "stone-tools",
     "target": "fire",
     "type": "backlink",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Stone tool",
+        "url": "https://en.wikipedia.org/w/index.php?title=Stone_tool&oldid=1385829873#Modern_uses"
+      }
+    ]
   },
   {
     "source": "ceramics",
@@ -63,25 +111,49 @@
     "source": "charcoal",
     "target": "metallurgy",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Charcoal",
+        "url": "https://en.wikipedia.org/w/index.php?title=Charcoal&oldid=1391868202"
+      }
+    ]
   },
   {
     "source": "kiln",
     "target": "ceramics",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Kiln",
+        "url": "https://en.wikipedia.org/w/index.php?title=Kiln&oldid=1390594090"
+      }
+    ]
   },
   {
     "source": "stone-tools",
     "target": "cutting",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Stone tool",
+        "url": "https://en.wikipedia.org/w/index.php?title=Stone_tool&oldid=1385829873#Aboriginal_Australian_use"
+      }
+    ]
   },
   {
     "source": "stone-tools",
     "target": "hammers",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Hammer",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hammer&oldid=1392882508"
+      }
+    ]
   },
   {
     "source": "stone-tools",
@@ -99,37 +171,73 @@
     "source": "hammers",
     "target": "metallurgy",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Hammer",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hammer&oldid=1392882508"
+      }
+    ]
   },
   {
     "source": "hammers",
     "target": "chisels",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Hammer",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hammer&oldid=1392882508#Small_manual_tools"
+      }
+    ]
   },
   {
     "source": "chisels",
     "target": "lathe",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Chisel",
+        "url": "https://en.wikipedia.org/w/index.php?title=Chisel&oldid=1390781230#Lathe_tools"
+      }
+    ]
   },
   {
     "source": "lathe",
     "target": "precision",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Lathe",
+        "url": "https://en.wikipedia.org/w/index.php?title=Lathe&oldid=1391673049#History"
+      }
+    ]
   },
   {
     "source": "lathe",
     "target": "machine-tools",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Lathe",
+        "url": "https://en.wikipedia.org/w/index.php?title=Lathe&oldid=1391673049"
+      }
+    ]
   },
   {
     "source": "precision",
     "target": "machine-tools",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Precision engineering",
+        "url": "https://en.wikipedia.org/w/index.php?title=Precision_engineering&oldid=1341458282"
+      }
+    ]
   },
   {
     "source": "machine-tools",
@@ -153,13 +261,25 @@
     "source": "wheel",
     "target": "gear",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Gear",
+        "url": "https://en.wikipedia.org/w/index.php?title=Gear&oldid=1380681664"
+      }
+    ]
   },
   {
     "source": "wheel",
     "target": "pulley",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Pulley",
+        "url": "https://en.wikipedia.org/w/index.php?title=Pulley&oldid=1382050747"
+      }
+    ]
   },
   {
     "source": "lever",
@@ -171,13 +291,25 @@
     "source": "gear",
     "target": "clock",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Clock",
+        "url": "https://en.wikipedia.org/w/index.php?title=Clock&oldid=1389057025#Mechanical_water_clocks"
+      }
+    ]
   },
   {
     "source": "clock",
     "target": "precision",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Clock",
+        "url": "https://en.wikipedia.org/w/index.php?title=Clock&oldid=1389057025#Quartz"
+      }
+    ]
   },
   {
     "source": "gear",
@@ -195,55 +327,109 @@
     "source": "steam",
     "target": "electricity",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Steam engine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Steam_engine&oldid=1390693587#Turbine_engines"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "grid",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Electrical grid",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electrical_grid&oldid=1390683038"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "batteries",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Electric battery",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electric_battery&oldid=1392592984#Invention"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "electric-motor",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Electricity",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electricity&oldid=1391184323#History"
+      }
+    ]
   },
   {
     "source": "steam",
     "target": "combustion",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Steam engine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Steam_engine&oldid=1390693587"
+      }
+    ]
   },
   {
     "source": "grid",
     "target": "nuclear",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Electrical grid",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electrical_grid&oldid=1390683038#Generation"
+      }
+    ]
   },
   {
     "source": "grid",
     "target": "solar",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Solar cell",
+        "url": "https://en.wikipedia.org/w/index.php?title=Solar_cell&oldid=1392651303"
+      }
+    ]
   },
   {
     "source": "grid",
     "target": "wind-power",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Electrical grid",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electrical_grid&oldid=1390683038#Storage"
+      }
+    ]
   },
   {
     "source": "nuclear",
     "target": "fusion",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Nuclear power",
+        "url": "https://en.wikipedia.org/w/index.php?title=Nuclear_power&oldid=1391272320"
+      }
+    ]
   },
   {
     "source": "electricity",
@@ -255,13 +441,25 @@
     "source": "electric-motor",
     "target": "robotics",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Electric motor",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electric_motor&oldid=1392414334#Pancake_or_axial_rotor_motor"
+      }
+    ]
   },
   {
     "source": "combustion",
     "target": "rocketry",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Internal combustion engine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Internal_combustion_engine&oldid=1391012768"
+      }
+    ]
   },
   {
     "source": "cooking",
@@ -273,13 +471,25 @@
     "source": "cutting",
     "target": "agriculture",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Agriculture",
+        "url": "https://en.wikipedia.org/w/index.php?title=Agriculture&oldid=1391458829#Types"
+      }
+    ]
   },
   {
     "source": "agriculture",
     "target": "breeding",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Selective breeding",
+        "url": "https://en.wikipedia.org/w/index.php?title=Selective_breeding&oldid=1388063483"
+      }
+    ]
   },
   {
     "source": "agriculture",
@@ -291,7 +501,13 @@
     "source": "agriculture",
     "target": "irrigation",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Irrigation",
+        "url": "https://en.wikipedia.org/w/index.php?title=Irrigation&oldid=1391163289"
+      }
+    ]
   },
   {
     "source": "fermentation",
@@ -303,25 +519,49 @@
     "source": "breeding",
     "target": "genetics",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Genetics",
+        "url": "https://en.wikipedia.org/w/index.php?title=Genetics&oldid=1392230736#Notation_and_diagrams"
+      }
+    ]
   },
   {
     "source": "genetics",
     "target": "crispr",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "CRISPR",
+        "url": "https://en.wikipedia.org/w/index.php?title=CRISPR&oldid=1389644556"
+      }
+    ]
   },
   {
     "source": "genetics",
     "target": "dna-sequencing",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "DNA sequencing",
+        "url": "https://en.wikipedia.org/w/index.php?title=DNA_sequencing&oldid=1391377973#Applications"
+      }
+    ]
   },
   {
     "source": "crispr",
     "target": "synbio",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Synthetic biology",
+        "url": "https://en.wikipedia.org/w/index.php?title=Synthetic_biology&oldid=1392651181#History"
+      }
+    ]
   },
   {
     "source": "medicine",
@@ -333,7 +573,13 @@
     "source": "medicine",
     "target": "vaccines",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Medicine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Medicine&oldid=1392195747#Modern"
+      }
+    ]
   },
   {
     "source": "medicine",
@@ -357,43 +603,85 @@
     "source": "glass",
     "target": "microscope",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Microscope",
+        "url": "https://en.wikipedia.org/w/index.php?title=Microscope&oldid=1392134478"
+      }
+    ]
   },
   {
     "source": "microscope",
     "target": "medicine",
     "type": "backlink",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Medicine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Medicine&oldid=1392195747#Middle_Ages"
+      }
+    ]
   },
   {
     "source": "microscope",
     "target": "germ-theory",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Germ theory of disease",
+        "url": "https://en.wikipedia.org/w/index.php?title=Germ_theory_of_disease&oldid=1388881328#Early_Modern_period"
+      }
+    ]
   },
   {
     "source": "vaccines",
     "target": "mrna",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "mRNA vaccine",
+        "url": "https://en.wikipedia.org/w/index.php?title=MRNA_vaccine&oldid=1391432728"
+      }
+    ]
   },
   {
     "source": "genetics",
     "target": "mrna",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "mRNA vaccine",
+        "url": "https://en.wikipedia.org/w/index.php?title=MRNA_vaccine&oldid=1391432728#Early_research"
+      }
+    ]
   },
   {
     "source": "language",
     "target": "writing",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Writing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Writing&oldid=1392556038#Overview_of_origins"
+      }
+    ]
   },
   {
     "source": "writing",
     "target": "printing",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Printing press",
+        "url": "https://en.wikipedia.org/w/index.php?title=Printing_press&oldid=1389929880#Technological_factors"
+      }
+    ]
   },
   {
     "source": "printing",
@@ -405,49 +693,97 @@
     "source": "electricity",
     "target": "telegraph",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Electricity",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electricity&oldid=1391184323#Applications"
+      }
+    ]
   },
   {
     "source": "telegraph",
     "target": "telephone",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Telephone",
+        "url": "https://en.wikipedia.org/w/index.php?title=Telephone&oldid=1391200978#Timeline_of_early_development"
+      }
+    ]
   },
   {
     "source": "telegraph",
     "target": "radio",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Radio",
+        "url": "https://en.wikipedia.org/w/index.php?title=Radio&oldid=1388709490#Etymology"
+      }
+    ]
   },
   {
     "source": "radio",
     "target": "television",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Radio",
+        "url": "https://en.wikipedia.org/w/index.php?title=Radio&oldid=1388709490"
+      }
+    ]
   },
   {
     "source": "telegraph",
     "target": "computing",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Telegraphy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Telegraphy&oldid=1390404945#Decline"
+      }
+    ]
   },
   {
     "source": "transistor",
     "target": "computing",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Transistor",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transistor&oldid=1393019389#Importance"
+      }
+    ]
   },
   {
     "source": "transistor",
     "target": "television",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Transistor",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transistor&oldid=1393019389#Transistor_as_an_amplifier"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "internet",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Internet",
+        "url": "https://en.wikipedia.org/w/index.php?title=Internet&oldid=1392900574"
+      }
+    ]
   },
   {
     "source": "internet",
@@ -459,91 +795,181 @@
     "source": "internet",
     "target": "www",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "World Wide Web",
+        "url": "https://en.wikipedia.org/w/index.php?title=World_Wide_Web&oldid=1388884677"
+      }
+    ]
   },
   {
     "source": "internet",
     "target": "cloud-computing",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Internet",
+        "url": "https://en.wikipedia.org/w/index.php?title=Internet&oldid=1392900574#Software"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "cryptography",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Cryptography",
+        "url": "https://en.wikipedia.org/w/index.php?title=Cryptography&oldid=1392643186"
+      }
+    ]
   },
   {
     "source": "cryptography",
     "target": "blockchain",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Blockchain",
+        "url": "https://en.wikipedia.org/w/index.php?title=Blockchain&oldid=1391263987#History"
+      }
+    ]
   },
   {
     "source": "telephone",
     "target": "smartphone",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Telephone",
+        "url": "https://en.wikipedia.org/w/index.php?title=Telephone&oldid=1391200978"
+      }
+    ]
   },
   {
     "source": "internet",
     "target": "smartphone",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Internet",
+        "url": "https://en.wikipedia.org/w/index.php?title=Internet&oldid=1392900574#21st_century"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "smartphone",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Smartphone",
+        "url": "https://en.wikipedia.org/w/index.php?title=Smartphone&oldid=1392896925#Central_processing_unit"
+      }
+    ]
   },
   {
     "source": "ml",
     "target": "deep-learning",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Deep learning",
+        "url": "https://en.wikipedia.org/w/index.php?title=Deep_learning&oldid=1392845319"
+      }
+    ]
   },
   {
     "source": "deep-learning",
     "target": "llm",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Large language model",
+        "url": "https://en.wikipedia.org/w/index.php?title=Large_language_model&oldid=1392901057"
+      }
+    ]
   },
   {
     "source": "fiber-optics",
     "target": "internet",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Internet",
+        "url": "https://en.wikipedia.org/w/index.php?title=Internet&oldid=1392900574#Access"
+      }
+    ]
   },
   {
     "source": "metallurgy",
     "target": "bronze",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Metallurgy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Metallurgy&oldid=1389713642#History"
+      }
+    ]
   },
   {
     "source": "bronze",
     "target": "iron",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Iron",
+        "url": "https://en.wikipedia.org/w/index.php?title=Iron&oldid=1392980686#Development_of_iron_metallurgy"
+      }
+    ]
   },
   {
     "source": "iron",
     "target": "steel",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Steel",
+        "url": "https://en.wikipedia.org/w/index.php?title=Steel&oldid=1390769447"
+      }
+    ]
   },
   {
     "source": "iron",
     "target": "alloys",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Alloy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Alloy&oldid=1392684679#Iron"
+      }
+    ]
   },
   {
     "source": "steel",
     "target": "concrete",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Concrete",
+        "url": "https://en.wikipedia.org/w/index.php?title=Concrete&oldid=1392466282#Composition"
+      }
+    ]
   },
   {
     "source": "plastics",
@@ -555,19 +981,37 @@
     "source": "plastics",
     "target": "rubber",
     "type": "backlink",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Plastic",
+        "url": "https://en.wikipedia.org/w/index.php?title=Plastic&oldid=1386973607#History"
+      }
+    ]
   },
   {
     "source": "semiconductors",
     "target": "transistor",
     "type": "backlink",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Semiconductor",
+        "url": "https://en.wikipedia.org/w/index.php?title=Semiconductor&oldid=1387658601"
+      }
+    ]
   },
   {
     "source": "semiconductors",
     "target": "graphene",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Graphene",
+        "url": "https://en.wikipedia.org/w/index.php?title=Graphene&oldid=1392628166"
+      }
+    ]
   },
   {
     "source": "semiconductors",
@@ -585,19 +1029,37 @@
     "source": "graphene",
     "target": "nanotubes",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Carbon nanotube",
+        "url": "https://en.wikipedia.org/w/index.php?title=Carbon_nanotube&oldid=1391264444#History"
+      }
+    ]
   },
   {
     "source": "glass",
     "target": "fiber-optics",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Glass",
+        "url": "https://en.wikipedia.org/w/index.php?title=Glass&oldid=1392500951"
+      }
+    ]
   },
   {
     "source": "writing",
     "target": "writing-social",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Writing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Writing&oldid=1392556038#Motivations_and_purposes"
+      }
+    ]
   },
   {
     "source": "writing-social",
@@ -615,7 +1077,13 @@
     "source": "money",
     "target": "banking",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Money",
+        "url": "https://en.wikipedia.org/w/index.php?title=Money&oldid=1389576371"
+      }
+    ]
   },
   {
     "source": "markets",
@@ -651,13 +1119,25 @@
     "source": "law",
     "target": "universities",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "University",
+        "url": "https://en.wikipedia.org/w/index.php?title=University&oldid=1390146789#Medieval_Europe"
+      }
+    ]
   },
   {
     "source": "glass",
     "target": "telescope",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Telescope",
+        "url": "https://en.wikipedia.org/w/index.php?title=Telescope&oldid=1387365661"
+      }
+    ]
   },
   {
     "source": "telescope",
@@ -669,19 +1149,37 @@
     "source": "rocketry",
     "target": "satellites",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Rocket",
+        "url": "https://en.wikipedia.org/w/index.php?title=Rocket&oldid=1390227773"
+      }
+    ]
   },
   {
     "source": "satellites",
     "target": "gps",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Global Positioning System",
+        "url": "https://en.wikipedia.org/w/index.php?title=Global_Positioning_System&oldid=1392348825#History"
+      }
+    ]
   },
   {
     "source": "satellites",
     "target": "space-stations",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Space station",
+        "url": "https://en.wikipedia.org/w/index.php?title=Space_station&oldid=1392122067"
+      }
+    ]
   },
   {
     "source": "gps",
@@ -693,31 +1191,61 @@
     "source": "gps",
     "target": "smartphone",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Global Positioning System",
+        "url": "https://en.wikipedia.org/w/index.php?title=Global_Positioning_System&oldid=1392348825"
+      }
+    ]
   },
   {
     "source": "compass",
     "target": "navigation",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Navigation",
+        "url": "https://en.wikipedia.org/w/index.php?title=Navigation&oldid=1390098270#History"
+      }
+    ]
   },
   {
     "source": "navigation",
     "target": "gps",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Navigation",
+        "url": "https://en.wikipedia.org/w/index.php?title=Navigation&oldid=1390098270#History"
+      }
+    ]
   },
   {
     "source": "maps",
     "target": "navigation",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Navigation",
+        "url": "https://en.wikipedia.org/w/index.php?title=Navigation&oldid=1390098270#History"
+      }
+    ]
   },
   {
     "source": "radio",
     "target": "radar",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Radar",
+        "url": "https://en.wikipedia.org/w/index.php?title=Radar&oldid=1391536920"
+      }
+    ]
   },
   {
     "source": "radar",
@@ -735,13 +1263,25 @@
     "source": "deep-learning",
     "target": "agi",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Artificial general intelligence",
+        "url": "https://en.wikipedia.org/w/index.php?title=Artificial_general_intelligence&oldid=1392753332#Whole_brain_emulation"
+      }
+    ]
   },
   {
     "source": "llm",
     "target": "agi",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Large language model",
+        "url": "https://en.wikipedia.org/w/index.php?title=Large_language_model&oldid=1392901057#Understanding_and_intelligence"
+      }
+    ]
   },
   {
     "source": "neural-interface",
@@ -759,7 +1299,13 @@
     "source": "computing",
     "target": "quantum-computing",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Computing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Computing&oldid=1391615232#Research_and_emerging_technologies"
+      }
+    ]
   },
   {
     "source": "quantum-computing",
@@ -795,7 +1341,13 @@
     "source": "deep-learning",
     "target": "diffusion-models",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Deep learning",
+        "url": "https://en.wikipedia.org/w/index.php?title=Deep_learning&oldid=1392845319#Deep_learning_revolution"
+      }
+    ]
   },
   {
     "source": "diffusion-models",
@@ -807,13 +1359,25 @@
     "source": "llm",
     "target": "multimodal-ai",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Large language model",
+        "url": "https://en.wikipedia.org/w/index.php?title=Large_language_model&oldid=1392901057#History"
+      }
+    ]
   },
   {
     "source": "ml",
     "target": "reinforcement-learning",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Machine learning",
+        "url": "https://en.wikipedia.org/w/index.php?title=Machine_learning&oldid=1392544201#Association_rules"
+      }
+    ]
   },
   {
     "source": "reinforcement-learning",
@@ -831,7 +1395,13 @@
     "source": "computing",
     "target": "vr",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Virtual reality",
+        "url": "https://en.wikipedia.org/w/index.php?title=Virtual_reality&oldid=1392590689#Hardware"
+      }
+    ]
   },
   {
     "source": "agi",
@@ -879,25 +1449,49 @@
     "source": "computing",
     "target": "gui",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Graphical user interface",
+        "url": "https://en.wikipedia.org/w/index.php?title=Graphical_user_interface&oldid=1391448599"
+      }
+    ]
   },
   {
     "source": "internet",
     "target": "hypertext",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Internet",
+        "url": "https://en.wikipedia.org/w/index.php?title=Internet&oldid=1392900574"
+      }
+    ]
   },
   {
     "source": "www",
     "target": "search-engine",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Search engine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Search_engine&oldid=1389167355"
+      }
+    ]
   },
   {
     "source": "www",
     "target": "social-media",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Social media",
+        "url": "https://en.wikipedia.org/w/index.php?title=Social_media&oldid=1392548278#Early_computing"
+      }
+    ]
   },
   {
     "source": "social-media",
@@ -909,7 +1503,13 @@
     "source": "www",
     "target": "e-commerce",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "E-commerce",
+        "url": "https://en.wikipedia.org/w/index.php?title=E-commerce&oldid=1391651064#Defining_e-commerce"
+      }
+    ]
   },
   {
     "source": "e-commerce",
@@ -921,25 +1521,49 @@
     "source": "internet",
     "target": "streaming",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Streaming media",
+        "url": "https://en.wikipedia.org/w/index.php?title=Streaming_media&oldid=1391170519"
+      }
+    ]
   },
   {
     "source": "internet",
     "target": "cybersecurity",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Computer security",
+        "url": "https://en.wikipedia.org/w/index.php?title=Computer_security&oldid=1392594055"
+      }
+    ]
   },
   {
     "source": "cloud-computing",
     "target": "big-data",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Big data",
+        "url": "https://en.wikipedia.org/w/index.php?title=Big_data&oldid=1391263811#Technologies"
+      }
+    ]
   },
   {
     "source": "vr",
     "target": "augmented-reality",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Virtual reality",
+        "url": "https://en.wikipedia.org/w/index.php?title=Virtual_reality&oldid=1392590689#Forms_and_methods"
+      }
+    ]
   },
   {
     "source": "augmented-reality",
@@ -951,49 +1575,97 @@
     "source": "blockchain",
     "target": "smart-contracts",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Smart contract",
+        "url": "https://en.wikipedia.org/w/index.php?title=Smart_contract&oldid=1388605168#Legal_status_of_smart_contracts"
+      }
+    ]
   },
   {
     "source": "blockchain",
     "target": "dao",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Decentralized autonomous organization",
+        "url": "https://en.wikipedia.org/w/index.php?title=Decentralized_autonomous_organization&oldid=1389890044#Background"
+      }
+    ]
   },
   {
     "source": "blockchain",
     "target": "nft",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Non-fungible token",
+        "url": "https://en.wikipedia.org/w/index.php?title=Non-fungible_token&oldid=1386675895"
+      }
+    ]
   },
   {
     "source": "blockchain",
     "target": "web3",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Web3",
+        "url": "https://en.wikipedia.org/w/index.php?title=Web3&oldid=1392985448#Terminology_and_concept"
+      }
+    ]
   },
   {
     "source": "smartphone",
     "target": "5g",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Smartphone",
+        "url": "https://en.wikipedia.org/w/index.php?title=Smartphone&oldid=1392896925"
+      }
+    ]
   },
   {
     "source": "internet",
     "target": "iot",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Internet of things",
+        "url": "https://en.wikipedia.org/w/index.php?title=Internet_of_things&oldid=1392127746#History"
+      }
+    ]
   },
   {
     "source": "cloud-computing",
     "target": "edge-computing",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Edge computing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Edge_computing&oldid=1390033315#Definition"
+      }
+    ]
   },
   {
     "source": "cloud-computing",
     "target": "serverless",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Cloud computing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Cloud_computing&oldid=1390920739#Serverless_computing"
+      }
+    ]
   },
   {
     "source": "cloud-computing",
@@ -1005,7 +1677,13 @@
     "source": "cloud-computing",
     "target": "containers",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Containerization (computing)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Containerization_(computing)&oldid=1379457872"
+      }
+    ]
   },
   {
     "source": "containers",
@@ -1017,7 +1695,13 @@
     "source": "ml",
     "target": "perceptron",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Machine learning",
+        "url": "https://en.wikipedia.org/w/index.php?title=Machine_learning&oldid=1392544201#Artificial_intelligence"
+      }
+    ]
   },
   {
     "source": "deep-learning",
@@ -1035,37 +1719,73 @@
     "source": "deep-learning",
     "target": "cnn",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Deep learning",
+        "url": "https://en.wikipedia.org/w/index.php?title=Deep_learning&oldid=1392845319#Overview"
+      }
+    ]
   },
   {
     "source": "deep-learning",
     "target": "rnn",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Recurrent neural network",
+        "url": "https://en.wikipedia.org/w/index.php?title=Recurrent_neural_network&oldid=1383645247#Neural_history_compressor"
+      }
+    ]
   },
   {
     "source": "deep-learning",
     "target": "gans",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Deep learning",
+        "url": "https://en.wikipedia.org/w/index.php?title=Deep_learning&oldid=1392845319"
+      }
+    ]
   },
   {
     "source": "reinforcement-learning",
     "target": "alphago",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "AlphaGo",
+        "url": "https://en.wikipedia.org/w/index.php?title=AlphaGo&oldid=1390497878"
+      }
+    ]
   },
   {
     "source": "ml",
     "target": "automl",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Automated machine learning",
+        "url": "https://en.wikipedia.org/w/index.php?title=Automated_machine_learning&oldid=1381632716"
+      }
+    ]
   },
   {
     "source": "ml",
     "target": "federated-learning",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Federated learning",
+        "url": "https://en.wikipedia.org/w/index.php?title=Federated_learning&oldid=1388272095#Definition"
+      }
+    ]
   },
   {
     "source": "robotics",
@@ -1077,79 +1797,157 @@
     "source": "medicine",
     "target": "anesthesia",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Medicine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Medicine&oldid=1392195747#Specialties"
+      }
+    ]
   },
   {
     "source": "medicine",
     "target": "x-ray",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "X-ray",
+        "url": "https://en.wikipedia.org/w/index.php?title=X-ray&oldid=1392954163"
+      }
+    ]
   },
   {
     "source": "medicine",
     "target": "ultrasound",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Ultrasound",
+        "url": "https://en.wikipedia.org/w/index.php?title=Ultrasound&oldid=1383085225"
+      }
+    ]
   },
   {
     "source": "medicine",
     "target": "pacemaker",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Pacemaker",
+        "url": "https://en.wikipedia.org/w/index.php?title=Pacemaker&oldid=1389085638#Implantable"
+      }
+    ]
   },
   {
     "source": "medicine",
     "target": "prosthetics",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Prosthesis",
+        "url": "https://en.wikipedia.org/w/index.php?title=Prosthesis&oldid=1391974863"
+      }
+    ]
   },
   {
     "source": "medicine",
     "target": "organ-transplant",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Transplantation (medicine)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transplantation_(medicine)&oldid=1392974956"
+      }
+    ]
   },
   {
     "source": "genetics",
     "target": "stem-cells",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Stem cell",
+        "url": "https://en.wikipedia.org/w/index.php?title=Stem_cell&oldid=1393077395#Induced_pluripotent"
+      }
+    ]
   },
   {
     "source": "genetics",
     "target": "cloning",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Cloning",
+        "url": "https://en.wikipedia.org/w/index.php?title=Cloning&oldid=1392462271#Molecular_cloning"
+      }
+    ]
   },
   {
     "source": "genetics",
     "target": "gene-therapy",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Gene therapy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Gene_therapy&oldid=1392778959"
+      }
+    ]
   },
   {
     "source": "medicine",
     "target": "immunotherapy",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Immunotherapy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Immunotherapy&oldid=1392349654"
+      }
+    ]
   },
   {
     "source": "internet",
     "target": "telemedicine",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Telehealth",
+        "url": "https://en.wikipedia.org/w/index.php?title=Telehealth&oldid=1390897336#Methods_and_modalities"
+      }
+    ]
   },
   {
     "source": "smartphone",
     "target": "wearables",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Wearable technology",
+        "url": "https://en.wikipedia.org/w/index.php?title=Wearable_technology&oldid=1389459053#History"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "bioinformatics",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Bioinformatics",
+        "url": "https://en.wikipedia.org/w/index.php?title=Bioinformatics&oldid=1392543301#History"
+      }
+    ]
   },
   {
     "source": "neural-interface",
@@ -1161,31 +1959,61 @@
     "source": "electricity",
     "target": "hydropower",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Hydropower",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hydropower&oldid=1391851335"
+      }
+    ]
   },
   {
     "source": "hydropower",
     "target": "grid",
     "type": "backlink",
-    "weight": 2
+    "weight": 2,
+    "refs": [
+      {
+        "title": "Hydropower",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hydropower&oldid=1391851335#Europe"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "geothermal",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Geothermal energy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Geothermal_energy&oldid=1392934799"
+      }
+    ]
   },
   {
     "source": "agriculture",
     "target": "biofuels",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Biofuel",
+        "url": "https://en.wikipedia.org/w/index.php?title=Biofuel&oldid=1391642234"
+      }
+    ]
   },
   {
     "source": "batteries",
     "target": "solid-state-battery",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Solid-state battery",
+        "url": "https://en.wikipedia.org/w/index.php?title=Solid-state_battery&oldid=1389729452"
+      }
+    ]
   },
   {
     "source": "solid-state-battery",
@@ -1197,7 +2025,13 @@
     "source": "electricity",
     "target": "wireless-power",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Wireless power transfer",
+        "url": "https://en.wikipedia.org/w/index.php?title=Wireless_power_transfer&oldid=1391305287#Lasers"
+      }
+    ]
   },
   {
     "source": "electricity",
@@ -1209,13 +2043,25 @@
     "source": "grid",
     "target": "smart-grid",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Smart grid",
+        "url": "https://en.wikipedia.org/w/index.php?title=Smart_grid&oldid=1392241117"
+      }
+    ]
   },
   {
     "source": "smart-grid",
     "target": "solar",
     "type": "backlink",
-    "weight": 1
+    "weight": 1,
+    "refs": [
+      {
+        "title": "Smart grid",
+        "url": "https://en.wikipedia.org/w/index.php?title=Smart_grid&oldid=1392241117"
+      }
+    ]
   },
   {
     "source": "rocketry",
@@ -1227,7 +2073,13 @@
     "source": "rocketry",
     "target": "lunar-lander",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Lunar lander",
+        "url": "https://en.wikipedia.org/w/index.php?title=Lunar_lander&oldid=1388197415#Landing_stages"
+      }
+    ]
   },
   {
     "source": "rocketry",
@@ -1245,49 +2097,97 @@
     "source": "telescope",
     "target": "hubble",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Telescope",
+        "url": "https://en.wikipedia.org/w/index.php?title=Telescope&oldid=1387365661#By_electromagnetic_spectrum"
+      }
+    ]
   },
   {
     "source": "telescope",
     "target": "james-webb",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Telescope",
+        "url": "https://en.wikipedia.org/w/index.php?title=Telescope&oldid=1387365661#In_space"
+      }
+    ]
   },
   {
     "source": "rocketry",
     "target": "space-shuttle",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Space Shuttle",
+        "url": "https://en.wikipedia.org/w/index.php?title=Space_Shuttle&oldid=1390737690"
+      }
+    ]
   },
   {
     "source": "rocketry",
     "target": "reusable-rockets",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Rocket",
+        "url": "https://en.wikipedia.org/w/index.php?title=Rocket&oldid=1390227773#Costs_and_economics"
+      }
+    ]
   },
   {
     "source": "satellites",
     "target": "starlink",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Starlink",
+        "url": "https://en.wikipedia.org/w/index.php?title=Starlink&oldid=1393080899"
+      }
+    ]
   },
   {
     "source": "rocketry",
     "target": "space-tourism",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Space tourism",
+        "url": "https://en.wikipedia.org/w/index.php?title=Space_tourism&oldid=1390204264#Cancelled_projects"
+      }
+    ]
   },
   {
     "source": "rocketry",
     "target": "asteroid-mining",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Asteroid mining",
+        "url": "https://en.wikipedia.org/w/index.php?title=Asteroid_mining&oldid=1392566021#The_2020s"
+      }
+    ]
   },
   {
     "source": "navigation",
     "target": "sextant",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Navigation",
+        "url": "https://en.wikipedia.org/w/index.php?title=Navigation&oldid=1390098270#History"
+      }
+    ]
   },
   {
     "source": "laser",
@@ -1299,7 +2199,13 @@
     "source": "transistor",
     "target": "microchip",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Integrated circuit",
+        "url": "https://en.wikipedia.org/w/index.php?title=Integrated_circuit&oldid=1389558096"
+      }
+    ]
   },
   {
     "source": "microchip",
@@ -1311,67 +2217,133 @@
     "source": "robotics",
     "target": "drone",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Robotics",
+        "url": "https://en.wikipedia.org/w/index.php?title=Robotics&oldid=1389412634#Locomotion"
+      }
+    ]
   },
   {
     "source": "robotics",
     "target": "autonomous-vehicles",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Robotics",
+        "url": "https://en.wikipedia.org/w/index.php?title=Robotics&oldid=1389412634#Developments_in_autonomy"
+      }
+    ]
   },
   {
     "source": "robotics",
     "target": "exoskeleton",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Robotics",
+        "url": "https://en.wikipedia.org/w/index.php?title=Robotics&oldid=1389412634#Applications"
+      }
+    ]
   },
   {
     "source": "writing",
     "target": "paper",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Writing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Writing&oldid=1392556038#Tools%2C_materials%2C_and_motivations_to_write"
+      }
+    ]
   },
   {
     "source": "agriculture",
     "target": "silk",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Agriculture",
+        "url": "https://en.wikipedia.org/w/index.php?title=Agriculture&oldid=1391458829#Civilizations"
+      }
+    ]
   },
   {
     "source": "metallurgy",
     "target": "aluminum",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Metallurgy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Metallurgy&oldid=1389713642#Metal_and_its_alloys"
+      }
+    ]
   },
   {
     "source": "metallurgy",
     "target": "titanium",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Metallurgy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Metallurgy&oldid=1389713642#Metal_and_its_alloys"
+      }
+    ]
   },
   {
     "source": "semiconductors",
     "target": "silicon",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Silicon",
+        "url": "https://en.wikipedia.org/w/index.php?title=Silicon&oldid=1386715773"
+      }
+    ]
   },
   {
     "source": "plastics",
     "target": "carbon-fiber",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Carbon fibers",
+        "url": "https://en.wikipedia.org/w/index.php?title=Carbon_fibers&oldid=1387094601"
+      }
+    ]
   },
   {
     "source": "plastics",
     "target": "bioplastics",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Bioplastic",
+        "url": "https://en.wikipedia.org/w/index.php?title=Bioplastic&oldid=1376121572"
+      }
+    ]
   },
   {
     "source": "markets",
     "target": "trade-routes",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Trade route",
+        "url": "https://en.wikipedia.org/w/index.php?title=Trade_route&oldid=1386674637"
+      }
+    ]
   },
   {
     "source": "trade-routes",
@@ -1383,19 +2355,37 @@
     "source": "money",
     "target": "currency",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Currency",
+        "url": "https://en.wikipedia.org/w/index.php?title=Currency&oldid=1392082232"
+      }
+    ]
   },
   {
     "source": "markets",
     "target": "stock-market",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Market (economics)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Market_(economics)&oldid=1390057514#Financial_markets"
+      }
+    ]
   },
   {
     "source": "democracy",
     "target": "human-rights",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Democracy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Democracy&oldid=1391266286"
+      }
+    ]
   },
   {
     "source": "writing-social",
@@ -1425,25 +2415,49 @@
     "source": "medicine",
     "target": "universal-healthcare",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Medicine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Medicine&oldid=1392195747#Institutions"
+      }
+    ]
   },
   {
     "source": "universities",
     "target": "education",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Education",
+        "url": "https://en.wikipedia.org/w/index.php?title=Education&oldid=1391393269#Role_of_institutions"
+      }
+    ]
   },
   {
     "source": "education",
     "target": "law",
     "type": "backlink",
-    "weight": 1
+    "weight": 1,
+    "refs": [
+      {
+        "title": "Law",
+        "url": "https://en.wikipedia.org/w/index.php?title=Law&oldid=1389754599#Legal_profession"
+      }
+    ]
   },
   {
     "source": "writing",
     "target": "libraries",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Library",
+        "url": "https://en.wikipedia.org/w/index.php?title=Library&oldid=1392423702#History"
+      }
+    ]
   },
   {
     "source": "writing-social",
@@ -1467,7 +2481,13 @@
     "source": "candle",
     "target": "gas-lighting",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Gas lighting",
+        "url": "https://en.wikipedia.org/w/index.php?title=Gas_lighting&oldid=1387889905#Theatrical_use"
+      }
+    ]
   },
   {
     "source": "gas-lighting",
@@ -1479,115 +2499,229 @@
     "source": "incandescent-bulb",
     "target": "fluorescent-lamp",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Fluorescent lamp",
+        "url": "https://en.wikipedia.org/w/index.php?title=Fluorescent_lamp&oldid=1389723571#Lamp_shape"
+      }
+    ]
   },
   {
     "source": "fluorescent-lamp",
     "target": "led",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Fluorescent lamp",
+        "url": "https://en.wikipedia.org/w/index.php?title=Fluorescent_lamp&oldid=1389723571#Cold-cathode_fluorescent_lamp"
+      }
+    ]
   },
   {
     "source": "led",
     "target": "oled",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "OLED",
+        "url": "https://en.wikipedia.org/w/index.php?title=OLED&oldid=1392396569"
+      }
+    ]
   },
   {
     "source": "torch",
     "target": "lantern",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Lantern",
+        "url": "https://en.wikipedia.org/w/index.php?title=Lantern&oldid=1386843652#History"
+      }
+    ]
   },
   {
     "source": "lantern",
     "target": "lighthouse",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Lighthouse",
+        "url": "https://en.wikipedia.org/w/index.php?title=Lighthouse&oldid=1393002398#Components"
+      }
+    ]
   },
   {
     "source": "fire",
     "target": "torch",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Torch",
+        "url": "https://en.wikipedia.org/w/index.php?title=Torch&oldid=1380937085"
+      }
+    ]
   },
   {
     "source": "fire",
     "target": "hearth",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Hearth",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hearth&oldid=1386176694"
+      }
+    ]
   },
   {
     "source": "hearth",
     "target": "stove",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Stove",
+        "url": "https://en.wikipedia.org/w/index.php?title=Stove&oldid=1381274023"
+      }
+    ]
   },
   {
     "source": "stove",
     "target": "oven",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Oven",
+        "url": "https://en.wikipedia.org/w/index.php?title=Oven&oldid=1382976592#History"
+      }
+    ]
   },
   {
     "source": "oven",
     "target": "microwave",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Oven",
+        "url": "https://en.wikipedia.org/w/index.php?title=Oven&oldid=1382976592"
+      }
+    ]
   },
   {
     "source": "fire",
     "target": "forge",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Forge",
+        "url": "https://en.wikipedia.org/w/index.php?title=Forge&oldid=1378496581#Coal%2Fcoke%2Fcharcoal_forge"
+      }
+    ]
   },
   {
     "source": "forge",
     "target": "furnace",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Metallurgical furnace",
+        "url": "https://en.wikipedia.org/w/index.php?title=Metallurgical_furnace&oldid=1370446738#Other_furnaces"
+      }
+    ]
   },
   {
     "source": "furnace",
     "target": "blast-furnace",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Blast furnace",
+        "url": "https://en.wikipedia.org/w/index.php?title=Blast_furnace&oldid=1391462281"
+      }
+    ]
   },
   {
     "source": "blast-furnace",
     "target": "arc-furnace",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Electric arc furnace",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electric_arc_furnace&oldid=1391609491#Advantages_for_steelmaking"
+      }
+    ]
   },
   {
     "source": "fire",
     "target": "smelting",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Smelting",
+        "url": "https://en.wikipedia.org/w/index.php?title=Smelting&oldid=1392208615#Tin_and_lead"
+      }
+    ]
   },
   {
     "source": "smelting",
     "target": "pyrometallurgy",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Pyrometallurgy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Pyrometallurgy&oldid=1344336927#Smelting"
+      }
+    ]
   },
   {
     "source": "metallurgy",
     "target": "tempering",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Metallurgy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Metallurgy&oldid=1389713642#Heat_treatment"
+      }
+    ]
   },
   {
     "source": "metallurgy",
     "target": "annealing",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Metallurgy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Metallurgy&oldid=1389713642#Heat_treatment"
+      }
+    ]
   },
   {
     "source": "metallurgy",
     "target": "case-hardening",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Case-hardening",
+        "url": "https://en.wikipedia.org/w/index.php?title=Case-hardening&oldid=1392303739#History"
+      }
+    ]
   },
   {
     "source": "fire",
@@ -1599,7 +2733,13 @@
     "source": "welding",
     "target": "arc-welding",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Arc welding",
+        "url": "https://en.wikipedia.org/w/index.php?title=Arc_welding&oldid=1346200941"
+      }
+    ]
   },
   {
     "source": "arc-welding",
@@ -1623,49 +2763,97 @@
     "source": "charcoal",
     "target": "coke",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Coke (fuel)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Coke_(fuel)&oldid=1386994855#China"
+      }
+    ]
   },
   {
     "source": "glass",
     "target": "glass-fiber",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Glass fiber",
+        "url": "https://en.wikipedia.org/w/index.php?title=Glass_fiber&oldid=1383703393"
+      }
+    ]
   },
   {
     "source": "glass-fiber",
     "target": "fiberglass",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Fiberglass",
+        "url": "https://en.wikipedia.org/w/index.php?title=Fiberglass&oldid=1391155743"
+      }
+    ]
   },
   {
     "source": "fire",
     "target": "match",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Match",
+        "url": "https://en.wikipedia.org/w/index.php?title=Match&oldid=1377418670#Friction_matches"
+      }
+    ]
   },
   {
     "source": "match",
     "target": "lighter",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Lighter",
+        "url": "https://en.wikipedia.org/w/index.php?title=Lighter&oldid=1392838224#Permanent_match"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "incandescent-bulb",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Electricity",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electricity&oldid=1391184323#Applications"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "arc-furnace",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Electric arc furnace",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electric_arc_furnace&oldid=1391609491#Advantages_for_steelmaking"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "induction-heating",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Induction heating",
+        "url": "https://en.wikipedia.org/w/index.php?title=Induction_heating&oldid=1364504193#Details"
+      }
+    ]
   },
   {
     "source": "induction-heating",
@@ -1677,7 +2865,13 @@
     "source": "laser",
     "target": "laser-cutting",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Laser cutting",
+        "url": "https://en.wikipedia.org/w/index.php?title=Laser_cutting&oldid=1389712456#History"
+      }
+    ]
   },
   {
     "source": "human-power",
@@ -1701,61 +2895,121 @@
     "source": "water-wheel",
     "target": "hydro-turbine",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Water wheel",
+        "url": "https://en.wikipedia.org/w/index.php?title=Water_wheel&oldid=1385065013#Efficiency"
+      }
+    ]
   },
   {
     "source": "windmill",
     "target": "wind-turbine",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Wind turbine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Wind_turbine&oldid=1389731021#History"
+      }
+    ]
   },
   {
     "source": "steam",
     "target": "steam-turbine",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Steam engine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Steam_engine&oldid=1390693587#Marine_engines"
+      }
+    ]
   },
   {
     "source": "combustion",
     "target": "gas-turbine",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Gas-turbine engine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Gas-turbine_engine&oldid=1389723830"
+      }
+    ]
   },
   {
     "source": "turbine",
     "target": "generator",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Turbine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Turbine&oldid=1388525986"
+      }
+    ]
   },
   {
     "source": "generator",
     "target": "dynamo",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Dynamo",
+        "url": "https://en.wikipedia.org/w/index.php?title=Dynamo&oldid=1390643394"
+      }
+    ]
   },
   {
     "source": "dynamo",
     "target": "alternator",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Dynamo",
+        "url": "https://en.wikipedia.org/w/index.php?title=Dynamo&oldid=1390643394"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "transformer",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Electricity",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electricity&oldid=1391184323#Electric_circuits"
+      }
+    ]
   },
   {
     "source": "transformer",
     "target": "grid",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Transformer",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transformer&oldid=1391180807"
+      }
+    ]
   },
   {
     "source": "grid",
     "target": "power-plant",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Power station",
+        "url": "https://en.wikipedia.org/w/index.php?title=Power_station&oldid=1389728323"
+      }
+    ]
   },
   {
     "source": "power-plant",
@@ -1767,7 +3021,13 @@
     "source": "batteries",
     "target": "lead-acid-battery",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Lead–acid battery",
+        "url": "https://en.wikipedia.org/w/index.php?title=Lead%E2%80%93acid_battery&oldid=1379664734"
+      }
+    ]
   },
   {
     "source": "lead-acid-battery",
@@ -1785,19 +3045,37 @@
     "source": "lithium-ion-battery",
     "target": "solid-state-battery",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Solid-state battery",
+        "url": "https://en.wikipedia.org/w/index.php?title=Solid-state_battery&oldid=1389729452"
+      }
+    ]
   },
   {
     "source": "batteries",
     "target": "flow-battery",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Flow battery",
+        "url": "https://en.wikipedia.org/w/index.php?title=Flow_battery&oldid=1393025573"
+      }
+    ]
   },
   {
     "source": "batteries",
     "target": "supercapacitor",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Supercapacitor",
+        "url": "https://en.wikipedia.org/w/index.php?title=Supercapacitor&oldid=1391275533#Battery-type_electrodes"
+      }
+    ]
   },
   {
     "source": "grid",
@@ -1809,25 +3087,49 @@
     "source": "hydropower",
     "target": "pumped-hydro",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Hydropower",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hydropower&oldid=1391851335"
+      }
+    ]
   },
   {
     "source": "grid",
     "target": "geothermal",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Electrical grid",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electrical_grid&oldid=1390683038#Generation"
+      }
+    ]
   },
   {
     "source": "geothermal",
     "target": "geothermal-plant",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Geothermal energy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Geothermal_energy&oldid=1392934799"
+      }
+    ]
   },
   {
     "source": "wind-power",
     "target": "wind-turbine",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Wind turbine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Wind_turbine&oldid=1389731021"
+      }
+    ]
   },
   {
     "source": "solar",
@@ -1839,49 +3141,97 @@
     "source": "solar",
     "target": "solar-thermal",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Solar thermal energy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Solar_thermal_energy&oldid=1389898944#High-temperature_collectors"
+      }
+    ]
   },
   {
     "source": "solar-thermal",
     "target": "concentrated-solar",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Solar thermal energy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Solar_thermal_energy&oldid=1389898944"
+      }
+    ]
   },
   {
     "source": "biomass-energy",
     "target": "biofuels",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Biofuel",
+        "url": "https://en.wikipedia.org/w/index.php?title=Biofuel&oldid=1391642234"
+      }
+    ]
   },
   {
     "source": "biofuels",
     "target": "biogas",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Biofuel",
+        "url": "https://en.wikipedia.org/w/index.php?title=Biofuel&oldid=1391642234#Biogas_and_biomethane"
+      }
+    ]
   },
   {
     "source": "biofuels",
     "target": "ethanol-fuel",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Biofuel",
+        "url": "https://en.wikipedia.org/w/index.php?title=Biofuel&oldid=1391642234#Ethanol"
+      }
+    ]
   },
   {
     "source": "biofuels",
     "target": "biodiesel",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Biodiesel",
+        "url": "https://en.wikipedia.org/w/index.php?title=Biodiesel&oldid=1392219553"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "hydrogen-fuel",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Hydrogen economy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hydrogen_economy&oldid=1392522050#Later_evolution"
+      }
+    ]
   },
   {
     "source": "hydrogen-fuel",
     "target": "fuel-cell",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Fuel cell",
+        "url": "https://en.wikipedia.org/w/index.php?title=Fuel_cell&oldid=1392650984#Proton-exchange_membrane_fuel_cells"
+      }
+    ]
   },
   {
     "source": "hydrogen-fuel",
@@ -1893,19 +3243,37 @@
     "source": "nuclear",
     "target": "nuclear-reactor",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Nuclear power",
+        "url": "https://en.wikipedia.org/w/index.php?title=Nuclear_power&oldid=1391272320#Origins"
+      }
+    ]
   },
   {
     "source": "nuclear-reactor",
     "target": "breeder-reactor",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Nuclear reactor",
+        "url": "https://en.wikipedia.org/w/index.php?title=Nuclear_reactor&oldid=1391272348"
+      }
+    ]
   },
   {
     "source": "fission",
     "target": "nuclear",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Nuclear power",
+        "url": "https://en.wikipedia.org/w/index.php?title=Nuclear_power&oldid=1391272320"
+      }
+    ]
   },
   {
     "source": "fission",
@@ -1917,43 +3285,85 @@
     "source": "thermonuclear",
     "target": "fusion",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Nuclear fusion",
+        "url": "https://en.wikipedia.org/w/index.php?title=Nuclear_fusion&oldid=1392931098"
+      }
+    ]
   },
   {
     "source": "fusion",
     "target": "tokamak",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Tokamak",
+        "url": "https://en.wikipedia.org/w/index.php?title=Tokamak&oldid=1391506555"
+      }
+    ]
   },
   {
     "source": "fusion",
     "target": "stellarator",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Stellarator",
+        "url": "https://en.wikipedia.org/w/index.php?title=Stellarator&oldid=1382793754"
+      }
+    ]
   },
   {
     "source": "fusion",
     "target": "inertial-confinement",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Fusion power",
+        "url": "https://en.wikipedia.org/w/index.php?title=Fusion_power&oldid=1392756051"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "capacitor",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Electricity",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electricity&oldid=1391184323#Electric_circuits"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "inductor",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Electricity",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electricity&oldid=1391184323#Electric_circuits"
+      }
+    ]
   },
   {
     "source": "capacitor",
     "target": "supercapacitor",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Supercapacitor",
+        "url": "https://en.wikipedia.org/w/index.php?title=Supercapacitor&oldid=1391275533#Potential_distribution"
+      }
+    ]
   },
   {
     "source": "electricity",
@@ -1965,13 +3375,25 @@
     "source": "rectifier",
     "target": "inverter",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Power inverter",
+        "url": "https://en.wikipedia.org/w/index.php?title=Power_inverter&oldid=1390789158#Controlled_rectifier_inverters"
+      }
+    ]
   },
   {
     "source": "grid",
     "target": "circuit-breaker",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Circuit breaker",
+        "url": "https://en.wikipedia.org/w/index.php?title=Circuit_breaker&oldid=1391265010#Origins"
+      }
+    ]
   },
   {
     "source": "circuit-breaker",
@@ -1989,19 +3411,37 @@
     "source": "electric-motor",
     "target": "electric-car",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Electric car",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electric_car&oldid=1392510869#Early_developments"
+      }
+    ]
   },
   {
     "source": "lithium-ion-battery",
     "target": "electric-car",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Lithium-ion battery",
+        "url": "https://en.wikipedia.org/w/index.php?title=Lithium-ion_battery&oldid=1393061776"
+      }
+    ]
   },
   {
     "source": "electric-car",
     "target": "hybrid-vehicle",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Hybrid vehicle",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hybrid_vehicle&oldid=1390241290#Hybrid_electric-petroleum_vehicles"
+      }
+    ]
   },
   {
     "source": "lithium-ion-battery",
@@ -2019,67 +3459,133 @@
     "source": "solar",
     "target": "energy-harvesting",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Energy harvesting",
+        "url": "https://en.wikipedia.org/w/index.php?title=Energy_harvesting&oldid=1388270392"
+      }
+    ]
   },
   {
     "source": "electric-car",
     "target": "regenerative-braking",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Regenerative braking",
+        "url": "https://en.wikipedia.org/w/index.php?title=Regenerative_braking&oldid=1387186183#History"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "thermoelectric",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Thermoelectric generator",
+        "url": "https://en.wikipedia.org/w/index.php?title=Thermoelectric_generator&oldid=1390975996#History"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "piezoelectric-gen",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Electricity",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electricity&oldid=1391184323#Electrical_phenomena_in_nature"
+      }
+    ]
   },
   {
     "source": "stone-tools",
     "target": "saw",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Saw",
+        "url": "https://en.wikipedia.org/w/index.php?title=Saw&oldid=1390541639#Ancient_history"
+      }
+    ]
   },
   {
     "source": "stone-tools",
     "target": "drill",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Stone tool",
+        "url": "https://en.wikipedia.org/w/index.php?title=Stone_tool&oldid=1385829873#Expansion_to_the_New_World"
+      }
+    ]
   },
   {
     "source": "saw",
     "target": "bandsaw",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Bandsaw",
+        "url": "https://en.wikipedia.org/w/index.php?title=Bandsaw&oldid=1376528078"
+      }
+    ]
   },
   {
     "source": "saw",
     "target": "circular-saw",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Circular saw",
+        "url": "https://en.wikipedia.org/w/index.php?title=Circular_saw&oldid=1381143804#History"
+      }
+    ]
   },
   {
     "source": "saw",
     "target": "chainsaw",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Chainsaw",
+        "url": "https://en.wikipedia.org/w/index.php?title=Chainsaw&oldid=1391819631"
+      }
+    ]
   },
   {
     "source": "drill",
     "target": "drill-press",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Drill press",
+        "url": "https://en.wikipedia.org/w/index.php?title=Drill_press&oldid=1379951570"
+      }
+    ]
   },
   {
     "source": "cutting",
     "target": "plane",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Plane (tool)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Plane_(tool)&oldid=1378379297"
+      }
+    ]
   },
   {
     "source": "hammers",
@@ -2103,19 +3609,37 @@
     "source": "chisels",
     "target": "file",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "File (tool)",
+        "url": "https://en.wikipedia.org/w/index.php?title=File_(tool)&oldid=1387088898#History"
+      }
+    ]
   },
   {
     "source": "metallurgy",
     "target": "bellows",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Bellows",
+        "url": "https://en.wikipedia.org/w/index.php?title=Bellows&oldid=1362504594#Metallurgy"
+      }
+    ]
   },
   {
     "source": "metallurgy",
     "target": "anvil",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Anvil",
+        "url": "https://en.wikipedia.org/w/index.php?title=Anvil&oldid=1392858748"
+      }
+    ]
   },
   {
     "source": "metallurgy",
@@ -2133,13 +3657,25 @@
     "source": "trip-hammer",
     "target": "power-hammer",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Power hammer",
+        "url": "https://en.wikipedia.org/w/index.php?title=Power_hammer&oldid=1389340067#Design_and_operation"
+      }
+    ]
   },
   {
     "source": "lathe",
     "target": "screw-cutter",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Screw-cutting lathe",
+        "url": "https://en.wikipedia.org/w/index.php?title=Screw-cutting_lathe&oldid=1380852442#History"
+      }
+    ]
   },
   {
     "source": "screw-cutter",
@@ -2151,43 +3687,85 @@
     "source": "machine-tools",
     "target": "milling-machine",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Machine tool",
+        "url": "https://en.wikipedia.org/w/index.php?title=Machine_tool&oldid=1388588976#History"
+      }
+    ]
   },
   {
     "source": "machine-tools",
     "target": "grinder",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Grinding machine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Grinding_machine&oldid=1371207021"
+      }
+    ]
   },
   {
     "source": "machine-tools",
     "target": "shaper",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Shaper",
+        "url": "https://en.wikipedia.org/w/index.php?title=Shaper&oldid=1378296128"
+      }
+    ]
   },
   {
     "source": "machine-tools",
     "target": "planer",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Planer (metalworking)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Planer_(metalworking)&oldid=1314166556"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "cnc-machine",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Computer numerical control",
+        "url": "https://en.wikipedia.org/w/index.php?title=Computer_numerical_control&oldid=1392816829"
+      }
+    ]
   },
   {
     "source": "cnc-machine",
     "target": "cnc-mill",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Computer numerical control",
+        "url": "https://en.wikipedia.org/w/index.php?title=Computer_numerical_control&oldid=1392816829#2000s"
+      }
+    ]
   },
   {
     "source": "cnc-machine",
     "target": "cnc-lathe",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Metal lathe",
+        "url": "https://en.wikipedia.org/w/index.php?title=Metal_lathe&oldid=1387090007#CNC_lathe_%2F_CNC_turning_center"
+      }
+    ]
   },
   {
     "source": "electricity",
@@ -2199,7 +3777,13 @@
     "source": "plasma-torch",
     "target": "plasma-cutter",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Plasma torch",
+        "url": "https://en.wikipedia.org/w/index.php?title=Plasma_torch&oldid=1392836080"
+      }
+    ]
   },
   {
     "source": "drill-press",
@@ -2223,7 +3807,13 @@
     "source": "lever",
     "target": "hydraulic-press",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Hydraulic press",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hydraulic_press&oldid=1372779595"
+      }
+    ]
   },
   {
     "source": "lever",
@@ -2235,13 +3825,25 @@
     "source": "precision",
     "target": "caliper",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Calipers",
+        "url": "https://en.wikipedia.org/w/index.php?title=Calipers&oldid=1386940311#Vernier_caliper"
+      }
+    ]
   },
   {
     "source": "precision",
     "target": "micrometer",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Micrometer (device)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Micrometer_(device)&oldid=1383763912"
+      }
+    ]
   },
   {
     "source": "caliper",
@@ -2271,13 +3873,25 @@
     "source": "screw",
     "target": "screwdriver",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Screwdriver",
+        "url": "https://en.wikipedia.org/w/index.php?title=Screwdriver&oldid=1391060716"
+      }
+    ]
   },
   {
     "source": "screw",
     "target": "wrench",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Wrench",
+        "url": "https://en.wikipedia.org/w/index.php?title=Wrench&oldid=1391998897#History"
+      }
+    ]
   },
   {
     "source": "hammers",
@@ -2295,13 +3909,25 @@
     "source": "screw",
     "target": "nail",
     "type": "backlink",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Nail (fastener)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Nail_(fastener)&oldid=1389027072#Types"
+      }
+    ]
   },
   {
     "source": "metallurgy",
     "target": "nail",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Nail (fastener)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Nail_(fastener)&oldid=1389027072#Hand_wrought"
+      }
+    ]
   },
   {
     "source": "metallurgy",
@@ -2313,31 +3939,61 @@
     "source": "screw",
     "target": "bolt",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Bolt (fastener)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Bolt_(fastener)&oldid=1378925020#Bolts_vs._screws"
+      }
+    ]
   },
   {
     "source": "wheel",
     "target": "bearing",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Rolling-element bearing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Rolling-element_bearing&oldid=1380703192#Tapered_roller"
+      }
+    ]
   },
   {
     "source": "bearing",
     "target": "ball-bearing",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Ball bearing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Ball_bearing&oldid=1392888146"
+      }
+    ]
   },
   {
     "source": "metallurgy",
     "target": "spring",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Spring (device)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Spring_(device)&oldid=1392754796"
+      }
+    ]
   },
   {
     "source": "wheel",
     "target": "cam",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Cam (mechanism)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Cam_(mechanism)&oldid=1380657553"
+      }
+    ]
   },
   {
     "source": "wheel",
@@ -2349,13 +4005,25 @@
     "source": "steam",
     "target": "piston",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Steam engine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Steam_engine&oldid=1390693587"
+      }
+    ]
   },
   {
     "source": "piston",
     "target": "combustion",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Piston",
+        "url": "https://en.wikipedia.org/w/index.php?title=Piston&oldid=1391735551#Internal_combustion_engines"
+      }
+    ]
   },
   {
     "source": "water-wheel",
@@ -2367,25 +4035,49 @@
     "source": "pump",
     "target": "bellows-pump",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Bellows",
+        "url": "https://en.wikipedia.org/w/index.php?title=Bellows&oldid=1362504594#Inflatables"
+      }
+    ]
   },
   {
     "source": "pump",
     "target": "centrifugal-pump",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Pump",
+        "url": "https://en.wikipedia.org/w/index.php?title=Pump&oldid=1386949253#Positive-displacement_pump_behavior_and_safety"
+      }
+    ]
   },
   {
     "source": "pump",
     "target": "vacuum-pump",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Vacuum pump",
+        "url": "https://en.wikipedia.org/w/index.php?title=Vacuum_pump&oldid=1389421931"
+      }
+    ]
   },
   {
     "source": "vacuum-pump",
     "target": "compressor",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Compressor",
+        "url": "https://en.wikipedia.org/w/index.php?title=Compressor&oldid=1390190406#Rotary_vane_compressors"
+      }
+    ]
   },
   {
     "source": "steam",
@@ -2397,13 +4089,25 @@
     "source": "electric-motor",
     "target": "conveyor",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Conveyor belt",
+        "url": "https://en.wikipedia.org/w/index.php?title=Conveyor_belt&oldid=1373776099#Overview"
+      }
+    ]
   },
   {
     "source": "conveyor",
     "target": "assembly-line",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Assembly line",
+        "url": "https://en.wikipedia.org/w/index.php?title=Assembly_line&oldid=1389565134#20th_century"
+      }
+    ]
   },
   {
     "source": "assembly-line",
@@ -2421,19 +4125,37 @@
     "source": "medicine",
     "target": "surgery",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Surgery",
+        "url": "https://en.wikipedia.org/w/index.php?title=Surgery&oldid=1388388690"
+      }
+    ]
   },
   {
     "source": "surgery",
     "target": "anesthesia",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Anesthesia",
+        "url": "https://en.wikipedia.org/w/index.php?title=Anesthesia&oldid=1392599356#History"
+      }
+    ]
   },
   {
     "source": "germ-theory",
     "target": "antiseptic",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Antiseptic",
+        "url": "https://en.wikipedia.org/w/index.php?title=Antiseptic&oldid=1371544045#Surgery"
+      }
+    ]
   },
   {
     "source": "antiseptic",
@@ -2463,13 +4185,25 @@
     "source": "medicine",
     "target": "ventilator",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Ventilator",
+        "url": "https://en.wikipedia.org/w/index.php?title=Ventilator&oldid=1386101231"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "defibrillator",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Defibrillation",
+        "url": "https://en.wikipedia.org/w/index.php?title=Defibrillation&oldid=1388775698#Interface"
+      }
+    ]
   },
   {
     "source": "electricity",
@@ -2487,19 +4221,37 @@
     "source": "medicine",
     "target": "endoscope",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Endoscope",
+        "url": "https://en.wikipedia.org/w/index.php?title=Endoscope&oldid=1390264564#Rod-lens_endoscopes"
+      }
+    ]
   },
   {
     "source": "medicine",
     "target": "stethoscope",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Stethoscope",
+        "url": "https://en.wikipedia.org/w/index.php?title=Stethoscope&oldid=1386184227#Binaural_devices"
+      }
+    ]
   },
   {
     "source": "medicine",
     "target": "thermometer",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Thermometer",
+        "url": "https://en.wikipedia.org/w/index.php?title=Thermometer&oldid=1390949319"
+      }
+    ]
   },
   {
     "source": "medicine",
@@ -2511,13 +4263,25 @@
     "source": "x-ray",
     "target": "ct-scan",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "CT scan",
+        "url": "https://en.wikipedia.org/w/index.php?title=CT_scan&oldid=1391396392"
+      }
+    ]
   },
   {
     "source": "mri",
     "target": "fmri",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Functional magnetic resonance imaging",
+        "url": "https://en.wikipedia.org/w/index.php?title=Functional_magnetic_resonance_imaging&oldid=1371654883#Overview"
+      }
+    ]
   },
   {
     "source": "x-ray",
@@ -2541,13 +4305,25 @@
     "source": "prosthetics",
     "target": "bionics",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Bionics",
+        "url": "https://en.wikipedia.org/w/index.php?title=Bionics&oldid=1385820230#In_medicine"
+      }
+    ]
   },
   {
     "source": "surgery",
     "target": "organ-transplant",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Surgery",
+        "url": "https://en.wikipedia.org/w/index.php?title=Surgery&oldid=1388388690#Types_of_surgery"
+      }
+    ]
   },
   {
     "source": "medicine",
@@ -2559,25 +4335,49 @@
     "source": "genetics",
     "target": "pcr",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Polymerase chain reaction",
+        "url": "https://en.wikipedia.org/w/index.php?title=Polymerase_chain_reaction&oldid=1391059972"
+      }
+    ]
   },
   {
     "source": "pcr",
     "target": "dna-sequencing",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Polymerase chain reaction",
+        "url": "https://en.wikipedia.org/w/index.php?title=Polymerase_chain_reaction&oldid=1391059972#Selective_DNA_isolation"
+      }
+    ]
   },
   {
     "source": "pcr",
     "target": "dna-fingerprinting",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "DNA profiling",
+        "url": "https://en.wikipedia.org/w/index.php?title=DNA_profiling&oldid=1388251220#Profiling_applications"
+      }
+    ]
   },
   {
     "source": "genetics",
     "target": "gel-electrophoresis",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Gel electrophoresis",
+        "url": "https://en.wikipedia.org/w/index.php?title=Gel_electrophoresis&oldid=1384859108#Applications"
+      }
+    ]
   },
   {
     "source": "microscope",
@@ -2601,25 +4401,49 @@
     "source": "culture-media",
     "target": "petri-dish",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Petri dish",
+        "url": "https://en.wikipedia.org/w/index.php?title=Petri_dish&oldid=1389242181"
+      }
+    ]
   },
   {
     "source": "culture-media",
     "target": "agar",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Growth medium",
+        "url": "https://en.wikipedia.org/w/index.php?title=Growth_medium&oldid=1390676905"
+      }
+    ]
   },
   {
     "source": "genetics",
     "target": "recombinant-dna",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Genetics",
+        "url": "https://en.wikipedia.org/w/index.php?title=Genetics&oldid=1392230736#Research_methods"
+      }
+    ]
   },
   {
     "source": "recombinant-dna",
     "target": "plasmid",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Plasmid",
+        "url": "https://en.wikipedia.org/w/index.php?title=Plasmid&oldid=1389714574"
+      }
+    ]
   },
   {
     "source": "recombinant-dna",
@@ -2637,67 +4461,133 @@
     "source": "genome-editing",
     "target": "crispr",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "CRISPR",
+        "url": "https://en.wikipedia.org/w/index.php?title=CRISPR&oldid=1389644556"
+      }
+    ]
   },
   {
     "source": "genome-editing",
     "target": "talen",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Transcription activator-like effector nuclease",
+        "url": "https://en.wikipedia.org/w/index.php?title=Transcription_activator-like_effector_nuclease&oldid=1378209321"
+      }
+    ]
   },
   {
     "source": "genome-editing",
     "target": "zinc-finger",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Zinc-finger nuclease",
+        "url": "https://en.wikipedia.org/w/index.php?title=Zinc-finger_nuclease&oldid=1389594693"
+      }
+    ]
   },
   {
     "source": "medicine",
     "target": "aspirin",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Medicine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Medicine&oldid=1392195747#Modern"
+      }
+    ]
   },
   {
     "source": "medicine",
     "target": "morphine",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Morphine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Morphine&oldid=1392278953#Illicit"
+      }
+    ]
   },
   {
     "source": "medicine",
     "target": "quinine",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Quinine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Quinine&oldid=1390940062#History"
+      }
+    ]
   },
   {
     "source": "genetics",
     "target": "insulin-drug",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Insulin (medication)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Insulin_(medication)&oldid=1385111008#Principles"
+      }
+    ]
   },
   {
     "source": "x-ray",
     "target": "radiotherapy",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "X-ray",
+        "url": "https://en.wikipedia.org/w/index.php?title=X-ray&oldid=1392954163#Twentieth_century_and_beyond"
+      }
+    ]
   },
   {
     "source": "medicine",
     "target": "chemotherapy",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Chemotherapy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Chemotherapy&oldid=1389038304#Use_in_animals"
+      }
+    ]
   },
   {
     "source": "chemotherapy",
     "target": "targeted-therapy",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Chemotherapy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Chemotherapy&oldid=1389038304"
+      }
+    ]
   },
   {
     "source": "genetics",
     "target": "monoclonal-antibody",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Monoclonal antibody",
+        "url": "https://en.wikipedia.org/w/index.php?title=Monoclonal_antibody&oldid=1392623885#Novel_mAb_development_technology"
+      }
+    ]
   },
   {
     "source": "medicine",
@@ -2727,43 +4617,85 @@
     "source": "breeding",
     "target": "artificial-insemination",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Artificial insemination",
+        "url": "https://en.wikipedia.org/w/index.php?title=Artificial_insemination&oldid=1392038649#Species"
+      }
+    ]
   },
   {
     "source": "ivf",
     "target": "surrogacy",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "In vitro fertilisation",
+        "url": "https://en.wikipedia.org/w/index.php?title=In_vitro_fertilisation&oldid=1392671008"
+      }
+    ]
   },
   {
     "source": "genetics",
     "target": "prenatal-testing",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Prenatal testing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Prenatal_testing&oldid=1392652916#In_Europe"
+      }
+    ]
   },
   {
     "source": "genetics",
     "target": "gmo",
     "type": "forward",
-    "weight": 10
+    "weight": 10,
+    "refs": [
+      {
+        "title": "Genetically modified organism",
+        "url": "https://en.wikipedia.org/w/index.php?title=Genetically_modified_organism&oldid=1390391774"
+      }
+    ]
   },
   {
     "source": "gmo",
     "target": "bt-cotton",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Bt cotton",
+        "url": "https://en.wikipedia.org/w/index.php?title=Bt_cotton&oldid=1389089681"
+      }
+    ]
   },
   {
     "source": "gmo",
     "target": "golden-rice",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Genetically modified organism",
+        "url": "https://en.wikipedia.org/w/index.php?title=Genetically_modified_organism&oldid=1390391774#History"
+      }
+    ]
   },
   {
     "source": "agriculture",
     "target": "greenhouse",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Agriculture",
+        "url": "https://en.wikipedia.org/w/index.php?title=Agriculture&oldid=1391458829#Plastic_pollution"
+      }
+    ]
   },
   {
     "source": "agriculture",
@@ -2775,73 +4707,145 @@
     "source": "vertical-farming",
     "target": "aquaponics",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Vertical farming",
+        "url": "https://en.wikipedia.org/w/index.php?title=Vertical_farming&oldid=1389731283"
+      }
+    ]
   },
   {
     "source": "vertical-farming",
     "target": "aeroponics",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Vertical farming",
+        "url": "https://en.wikipedia.org/w/index.php?title=Vertical_farming&oldid=1389731283"
+      }
+    ]
   },
   {
     "source": "irrigation",
     "target": "drip-irrigation",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Drip irrigation",
+        "url": "https://en.wikipedia.org/w/index.php?title=Drip_irrigation&oldid=1391183065"
+      }
+    ]
   },
   {
     "source": "agriculture",
     "target": "crop-rotation",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Agriculture",
+        "url": "https://en.wikipedia.org/w/index.php?title=Agriculture&oldid=1391458829#Revolution"
+      }
+    ]
   },
   {
     "source": "agriculture",
     "target": "fertilizer",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Agriculture",
+        "url": "https://en.wikipedia.org/w/index.php?title=Agriculture&oldid=1391458829"
+      }
+    ]
   },
   {
     "source": "agriculture",
     "target": "pesticide",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Agriculture",
+        "url": "https://en.wikipedia.org/w/index.php?title=Agriculture&oldid=1391458829"
+      }
+    ]
   },
   {
     "source": "pesticide",
     "target": "herbicide",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Pesticide",
+        "url": "https://en.wikipedia.org/w/index.php?title=Pesticide&oldid=1382190886#Classifications"
+      }
+    ]
   },
   {
     "source": "combustion",
     "target": "tractor",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Tractor",
+        "url": "https://en.wikipedia.org/w/index.php?title=Tractor&oldid=1391691263#Fuel"
+      }
+    ]
   },
   {
     "source": "agriculture",
     "target": "combine-harvester",
     "type": "forward",
-    "weight": 9
+    "weight": 9,
+    "refs": [
+      {
+        "title": "Combine harvester",
+        "url": "https://en.wikipedia.org/w/index.php?title=Combine_harvester&oldid=1391918917"
+      }
+    ]
   },
   {
     "source": "agriculture",
     "target": "seed-drill",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Seed drill",
+        "url": "https://en.wikipedia.org/w/index.php?title=Seed_drill&oldid=1391011098"
+      }
+    ]
   },
   {
     "source": "agriculture",
     "target": "mechanical-reaper",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Reaper",
+        "url": "https://en.wikipedia.org/w/index.php?title=Reaper&oldid=1377523767"
+      }
+    ]
   },
   {
     "source": "agriculture",
     "target": "threshing-machine",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Threshing machine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Threshing_machine&oldid=1391061575"
+      }
+    ]
   },
   {
     "source": "metallurgy",
@@ -2865,13 +4869,25 @@
     "source": "refrigeration",
     "target": "freeze-drying",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Freeze drying",
+        "url": "https://en.wikipedia.org/w/index.php?title=Freeze_drying&oldid=1389187669#History"
+      }
+    ]
   },
   {
     "source": "nuclear",
     "target": "food-irradiation",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Food irradiation",
+        "url": "https://en.wikipedia.org/w/index.php?title=Food_irradiation&oldid=1388021225#Gamma_irradiation"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -2895,7 +4911,13 @@
     "source": "semiconductors",
     "target": "solar",
     "type": "forward",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Semiconductor",
+        "url": "https://en.wikipedia.org/w/index.php?title=Semiconductor&oldid=1387658601"
+      }
+    ]
   },
   {
     "source": "blast-furnace",
@@ -2913,13 +4935,25 @@
     "source": "heat-treatment",
     "target": "annealing",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Annealing (materials science)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Annealing_(materials_science)&oldid=1387225721"
+      }
+    ]
   },
   {
     "source": "tempering",
     "target": "heat-treatment",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Tempering (metallurgy)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Tempering_(metallurgy)&oldid=1388469900#Introduction"
+      }
+    ]
   },
   {
     "source": "candle",
@@ -2937,7 +4971,13 @@
     "source": "soldering",
     "target": "brazier",
     "type": "backlink",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Soldering",
+        "url": "https://en.wikipedia.org/w/index.php?title=Soldering&oldid=1391097063#Stained_glass_soldering"
+      }
+    ]
   },
   {
     "source": "windmill",
@@ -2949,25 +4989,49 @@
     "source": "tidal-power",
     "target": "tidal-mill",
     "type": "backlink",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Tide mill",
+        "url": "https://en.wikipedia.org/w/index.php?title=Tide_mill&oldid=1352559950#Modern_examples"
+      }
+    ]
   },
   {
     "source": "water-wheel",
     "target": "tidal-mill",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Tide mill",
+        "url": "https://en.wikipedia.org/w/index.php?title=Tide_mill&oldid=1352559950#Early_history"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "wave-energy",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Wave power",
+        "url": "https://en.wikipedia.org/w/index.php?title=Wave_power&oldid=1383568731"
+      }
+    ]
   },
   {
     "source": "grid",
     "target": "wave-energy",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Wave power",
+        "url": "https://en.wikipedia.org/w/index.php?title=Wave_power&oldid=1383568731"
+      }
+    ]
   },
   {
     "source": "thermal-storage",
@@ -2979,19 +5043,37 @@
     "source": "solar-thermal",
     "target": "thermal-storage",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Thermal energy storage",
+        "url": "https://en.wikipedia.org/w/index.php?title=Thermal_energy_storage&oldid=1390143729#Molten_salt_technology"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "thermal-storage",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Thermal energy storage",
+        "url": "https://en.wikipedia.org/w/index.php?title=Thermal_energy_storage&oldid=1390143729#Electric_thermal_storage"
+      }
+    ]
   },
   {
     "source": "thermal-storage",
     "target": "compressed-air-storage",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Compressed-air energy storage",
+        "url": "https://en.wikipedia.org/w/index.php?title=Compressed-air_energy_storage&oldid=1391907856#Adiabatic"
+      }
+    ]
   },
   {
     "source": "pumped-hydro",
@@ -3003,13 +5085,25 @@
     "source": "electricity",
     "target": "cogeneration",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Cogeneration",
+        "url": "https://en.wikipedia.org/w/index.php?title=Cogeneration&oldid=1390974369"
+      }
+    ]
   },
   {
     "source": "grid",
     "target": "cogeneration",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Cogeneration",
+        "url": "https://en.wikipedia.org/w/index.php?title=Cogeneration&oldid=1390974369#MicroCHP"
+      }
+    ]
   },
   {
     "source": "combustion",
@@ -3021,7 +5115,13 @@
     "source": "generator",
     "target": "mhd-generator",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Electric generator",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electric_generator&oldid=1393042016"
+      }
+    ]
   },
   {
     "source": "thermoelectric",
@@ -3051,7 +5151,13 @@
     "source": "slide-rule",
     "target": "mechanical-calculator",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Mechanical calculator",
+        "url": "https://en.wikipedia.org/w/index.php?title=Mechanical_calculator&oldid=1392304598"
+      }
+    ]
   },
   {
     "source": "printing",
@@ -3063,7 +5169,13 @@
     "source": "mechanical-calculator",
     "target": "difference-engine",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Difference engine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Difference_engine&oldid=1389257408"
+      }
+    ]
   },
   {
     "source": "tabulating-machine",
@@ -3075,79 +5187,157 @@
     "source": "difference-engine",
     "target": "analytical-engine",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Difference engine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Difference_engine&oldid=1389257408#Charles_Babbage's_difference_engines"
+      }
+    ]
   },
   {
     "source": "eniac",
     "target": "computing",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "ENIAC",
+        "url": "https://en.wikipedia.org/w/index.php?title=ENIAC&oldid=1392977256"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "univac",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "UNIVAC",
+        "url": "https://en.wikipedia.org/w/index.php?title=UNIVAC&oldid=1392207727"
+      }
+    ]
   },
   {
     "source": "transistor",
     "target": "univac",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "UNIVAC",
+        "url": "https://en.wikipedia.org/w/index.php?title=UNIVAC&oldid=1392207727#Models"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "mainframe",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Mainframe computer",
+        "url": "https://en.wikipedia.org/w/index.php?title=Mainframe_computer&oldid=1391111891"
+      }
+    ]
   },
   {
     "source": "transistor",
     "target": "mainframe",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Mainframe computer",
+        "url": "https://en.wikipedia.org/w/index.php?title=Mainframe_computer&oldid=1391111891#Design"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "minicomputer",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Minicomputer",
+        "url": "https://en.wikipedia.org/w/index.php?title=Minicomputer&oldid=1390119351"
+      }
+    ]
   },
   {
     "source": "transistor",
     "target": "minicomputer",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Minicomputer",
+        "url": "https://en.wikipedia.org/w/index.php?title=Minicomputer&oldid=1390119351#Definition"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "microprocessor",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Microprocessor",
+        "url": "https://en.wikipedia.org/w/index.php?title=Microprocessor&oldid=1389955236#History"
+      }
+    ]
   },
   {
     "source": "transistor",
     "target": "microprocessor",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Microprocessor",
+        "url": "https://en.wikipedia.org/w/index.php?title=Microprocessor&oldid=1389955236#History"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "personal-computer",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Computing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Computing&oldid=1391615232#Computer_engineering"
+      }
+    ]
   },
   {
     "source": "transistor",
     "target": "personal-computer",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Personal computer",
+        "url": "https://en.wikipedia.org/w/index.php?title=Personal_computer&oldid=1392883357#1960s"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "workstation",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Workstation",
+        "url": "https://en.wikipedia.org/w/index.php?title=Workstation&oldid=1391563444"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3159,7 +5349,13 @@
     "source": "computing",
     "target": "laptop",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Laptop",
+        "url": "https://en.wikipedia.org/w/index.php?title=Laptop&oldid=1392234639"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3171,7 +5367,13 @@
     "source": "computing",
     "target": "tablet",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Tablet computer",
+        "url": "https://en.wikipedia.org/w/index.php?title=Tablet_computer&oldid=1392970458#Fictional_and_prototype_tablets"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3183,43 +5385,85 @@
     "source": "computing",
     "target": "cpu",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Central processing unit",
+        "url": "https://en.wikipedia.org/w/index.php?title=Central_processing_unit&oldid=1392566768#History"
+      }
+    ]
   },
   {
     "source": "transistor",
     "target": "cpu",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Central processing unit",
+        "url": "https://en.wikipedia.org/w/index.php?title=Central_processing_unit&oldid=1392566768#Transistor_CPUs"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "ram",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Random-access memory",
+        "url": "https://en.wikipedia.org/w/index.php?title=Random-access_memory&oldid=1392433255"
+      }
+    ]
   },
   {
     "source": "transistor",
     "target": "ram",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Random-access memory",
+        "url": "https://en.wikipedia.org/w/index.php?title=Random-access_memory&oldid=1392433255"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "rom",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Read-only memory",
+        "url": "https://en.wikipedia.org/w/index.php?title=Read-only_memory&oldid=1386487293"
+      }
+    ]
   },
   {
     "source": "transistor",
     "target": "rom",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Read-only memory",
+        "url": "https://en.wikipedia.org/w/index.php?title=Read-only_memory&oldid=1386487293#Solid-state_ROM"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "ssd",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Solid-state drive",
+        "url": "https://en.wikipedia.org/w/index.php?title=Solid-state_drive&oldid=1391067481"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3231,7 +5475,13 @@
     "source": "computing",
     "target": "hdd",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Hard disk drive",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hard_disk_drive&oldid=1391493511"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3243,7 +5493,13 @@
     "source": "computing",
     "target": "floppy-disk",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Floppy disk",
+        "url": "https://en.wikipedia.org/w/index.php?title=Floppy_disk&oldid=1392918512#5%C2%BC-inch"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3255,7 +5511,13 @@
     "source": "computing",
     "target": "cd",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Compact disc",
+        "url": "https://en.wikipedia.org/w/index.php?title=Compact_disc&oldid=1392537252#CD-ROM"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3267,7 +5529,13 @@
     "source": "computing",
     "target": "dvd",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "DVD",
+        "url": "https://en.wikipedia.org/w/index.php?title=DVD&oldid=1392242916"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3285,7 +5553,13 @@
     "source": "computing",
     "target": "pci",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Peripheral Component Interconnect",
+        "url": "https://en.wikipedia.org/w/index.php?title=Peripheral_Component_Interconnect&oldid=1392088128"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3303,7 +5577,13 @@
     "source": "computing",
     "target": "network-card",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Network interface controller",
+        "url": "https://en.wikipedia.org/w/index.php?title=Network_interface_controller&oldid=1386179912"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3315,7 +5595,13 @@
     "source": "computing",
     "target": "modem",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Modem",
+        "url": "https://en.wikipedia.org/w/index.php?title=Modem&oldid=1392153636#Overall_history"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3327,7 +5613,13 @@
     "source": "computing",
     "target": "router-network",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Router (computing)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Router_(computing)&oldid=1393003071"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3339,7 +5631,13 @@
     "source": "computing",
     "target": "switch",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Network switch",
+        "url": "https://en.wikipedia.org/w/index.php?title=Network_switch&oldid=1379912286"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3351,7 +5649,13 @@
     "source": "computing",
     "target": "ethernet",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Ethernet",
+        "url": "https://en.wikipedia.org/w/index.php?title=Ethernet&oldid=1392539512#Shared_medium"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3363,19 +5667,37 @@
     "source": "internet",
     "target": "ethernet",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Internet",
+        "url": "https://en.wikipedia.org/w/index.php?title=Internet&oldid=1392900574#Internet_Protocol_Suite"
+      }
+    ]
   },
   {
     "source": "internet",
     "target": "wifi",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Wi-Fi",
+        "url": "https://en.wikipedia.org/w/index.php?title=Wi-Fi&oldid=1392276285"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "tcp-ip",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Computing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Computing&oldid=1391615232#Computer_networks"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3387,7 +5709,13 @@
     "source": "internet",
     "target": "tcp-ip",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Internet protocol suite",
+        "url": "https://en.wikipedia.org/w/index.php?title=Internet_protocol_suite&oldid=1388386634"
+      }
+    ]
   },
   {
     "source": "computing",
@@ -3405,13 +5733,25 @@
     "source": "internet",
     "target": "http",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "HTTP",
+        "url": "https://en.wikipedia.org/w/index.php?title=HTTP&oldid=1387502762"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "html",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "HTML",
+        "url": "https://en.wikipedia.org/w/index.php?title=HTML&oldid=1392337703#Delivery"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3423,7 +5763,13 @@
     "source": "internet",
     "target": "html",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Internet",
+        "url": "https://en.wikipedia.org/w/index.php?title=Internet&oldid=1392900574#1990s"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3459,7 +5805,13 @@
     "source": "computing",
     "target": "java",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Computing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Computing&oldid=1391615232#Computer_programmer"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3471,13 +5823,25 @@
     "source": "internet",
     "target": "java",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Java (programming language)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Java_(programming_language)&oldid=1392059605#Class_libraries"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "python",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Computing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Computing&oldid=1391615232#Computer_programmer"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3495,7 +5859,13 @@
     "source": "computing",
     "target": "c-language",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "C (programming language)",
+        "url": "https://en.wikipedia.org/w/index.php?title=C_(programming_language)&oldid=1392692750"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3507,7 +5877,13 @@
     "source": "computing",
     "target": "cpp",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Computing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Computing&oldid=1391615232#Computer_programmer"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3519,7 +5895,13 @@
     "source": "computing",
     "target": "fortran",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Fortran",
+        "url": "https://en.wikipedia.org/w/index.php?title=Fortran&oldid=1387795512"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3531,7 +5913,13 @@
     "source": "computing",
     "target": "cobol",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "COBOL",
+        "url": "https://en.wikipedia.org/w/index.php?title=COBOL&oldid=1391644238"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3543,7 +5931,13 @@
     "source": "computing",
     "target": "assembly",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Assembly language",
+        "url": "https://en.wikipedia.org/w/index.php?title=Assembly_language&oldid=1388786589"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3555,7 +5949,13 @@
     "source": "computing",
     "target": "compiler",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Compiler",
+        "url": "https://en.wikipedia.org/w/index.php?title=Compiler&oldid=1385866687"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3567,7 +5967,13 @@
     "source": "computing",
     "target": "interpreter",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Interpreter (computing)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Interpreter_(computing)&oldid=1388404846"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3579,19 +5985,37 @@
     "source": "computing",
     "target": "operating-system",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Operating system",
+        "url": "https://en.wikipedia.org/w/index.php?title=Operating_system&oldid=1392281177"
+      }
+    ]
   },
   {
     "source": "transistor",
     "target": "operating-system",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Operating system",
+        "url": "https://en.wikipedia.org/w/index.php?title=Operating_system&oldid=1392281177#History"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "unix",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Unix",
+        "url": "https://en.wikipedia.org/w/index.php?title=Unix&oldid=1388678696"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3603,7 +6027,13 @@
     "source": "computing",
     "target": "linux",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Linux",
+        "url": "https://en.wikipedia.org/w/index.php?title=Linux&oldid=1392541307#Hardware_support"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3621,7 +6051,13 @@
     "source": "computing",
     "target": "windows",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Microsoft Windows",
+        "url": "https://en.wikipedia.org/w/index.php?title=Microsoft_Windows&oldid=1391920437"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3663,7 +6099,13 @@
     "source": "smartphone",
     "target": "android",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Android (operating system)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Android_(operating_system)&oldid=1392152848"
+      }
+    ]
   },
   {
     "source": "internet",
@@ -3717,7 +6159,13 @@
     "source": "computing",
     "target": "distributed-database",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Distributed database",
+        "url": "https://en.wikipedia.org/w/index.php?title=Distributed_database&oldid=1346899132"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3729,7 +6177,13 @@
     "source": "computing",
     "target": "data-warehouse",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Data warehouse",
+        "url": "https://en.wikipedia.org/w/index.php?title=Data_warehouse&oldid=1388076774"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3777,7 +6231,13 @@
     "source": "computing",
     "target": "api",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "API",
+        "url": "https://en.wikipedia.org/w/index.php?title=API&oldid=1391287618"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3789,13 +6249,25 @@
     "source": "internet",
     "target": "rest",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "REST",
+        "url": "https://en.wikipedia.org/w/index.php?title=REST&oldid=1380036165"
+      }
+    ]
   },
   {
     "source": "www",
     "target": "rest",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "REST",
+        "url": "https://en.wikipedia.org/w/index.php?title=REST&oldid=1380036165"
+      }
+    ]
   },
   {
     "source": "internet",
@@ -3813,13 +6285,25 @@
     "source": "internet",
     "target": "xml",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "XML",
+        "url": "https://en.wikipedia.org/w/index.php?title=XML&oldid=1391247579"
+      }
+    ]
   },
   {
     "source": "internet",
     "target": "json-format",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "JSON",
+        "url": "https://en.wikipedia.org/w/index.php?title=JSON&oldid=1388817954#History"
+      }
+    ]
   },
   {
     "source": "www",
@@ -3831,7 +6315,13 @@
     "source": "computing",
     "target": "regex",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Regular expression",
+        "url": "https://en.wikipedia.org/w/index.php?title=Regular_expression&oldid=1393028638#History"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3855,7 +6345,13 @@
     "source": "computing",
     "target": "version-control",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Version control",
+        "url": "https://en.wikipedia.org/w/index.php?title=Version_control&oldid=1390247309"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3873,7 +6369,13 @@
     "source": "computing",
     "target": "ide",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Integrated development environment",
+        "url": "https://en.wikipedia.org/w/index.php?title=Integrated_development_environment&oldid=1392910185#History"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3891,13 +6393,25 @@
     "source": "computing",
     "target": "debugger",
     "type": "backlink",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Debugger",
+        "url": "https://en.wikipedia.org/w/index.php?title=Debugger&oldid=1368345456"
+      }
+    ]
   },
   {
     "source": "computing",
     "target": "profiler",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Profiling (computer programming)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Profiling_(computer_programming)&oldid=1388845393"
+      }
+    ]
   },
   {
     "source": "transistor",
@@ -3915,7 +6429,13 @@
     "source": "parchment",
     "target": "paper",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Parchment",
+        "url": "https://en.wikipedia.org/w/index.php?title=Parchment&oldid=1392661054#History_"
+      }
+    ]
   },
   {
     "source": "portland-cement",
@@ -3927,67 +6447,133 @@
     "source": "plastics",
     "target": "nylon",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Plastic",
+        "url": "https://en.wikipedia.org/w/index.php?title=Plastic&oldid=1386973607#Amorphous_and_crystalline_plastics"
+      }
+    ]
   },
   {
     "source": "plastics",
     "target": "polyester",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Plastic",
+        "url": "https://en.wikipedia.org/w/index.php?title=Plastic&oldid=1386973607#Classifications"
+      }
+    ]
   },
   {
     "source": "plastics",
     "target": "teflon",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Plastic",
+        "url": "https://en.wikipedia.org/w/index.php?title=Plastic&oldid=1386973607#High-performance_plastics"
+      }
+    ]
   },
   {
     "source": "plastics",
     "target": "silicone",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Plastic",
+        "url": "https://en.wikipedia.org/w/index.php?title=Plastic&oldid=1386973607#Engineering_plastics"
+      }
+    ]
   },
   {
     "source": "plastics",
     "target": "epoxy",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Plastic",
+        "url": "https://en.wikipedia.org/w/index.php?title=Plastic&oldid=1386973607#History"
+      }
+    ]
   },
   {
     "source": "plastics",
     "target": "polycarbonate",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Plastic",
+        "url": "https://en.wikipedia.org/w/index.php?title=Plastic&oldid=1386973607#History"
+      }
+    ]
   },
   {
     "source": "plastics",
     "target": "composite-material",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Composite material",
+        "url": "https://en.wikipedia.org/w/index.php?title=Composite_material&oldid=1390515278#History"
+      }
+    ]
   },
   {
     "source": "glass-fiber",
     "target": "composite-material",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Glass fiber",
+        "url": "https://en.wikipedia.org/w/index.php?title=Glass_fiber&oldid=1383703393#Glass-reinforced_plastic_(fiberglass)"
+      }
+    ]
   },
   {
     "source": "plastics",
     "target": "laminate",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Lamination",
+        "url": "https://en.wikipedia.org/w/index.php?title=Lamination&oldid=1391713741"
+      }
+    ]
   },
   {
     "source": "chipboard",
     "target": "laminate",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Particle board",
+        "url": "https://en.wikipedia.org/w/index.php?title=Particle_board&oldid=1384633411#Manufacturing"
+      }
+    ]
   },
   {
     "source": "plastics",
     "target": "bio-plastic",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Bioplastic",
+        "url": "https://en.wikipedia.org/w/index.php?title=Bioplastic&oldid=1376121572"
+      }
+    ]
   },
   {
     "source": "monarchy",
@@ -4023,7 +6609,13 @@
     "source": "magna-carta",
     "target": "parliament",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Parliament",
+        "url": "https://en.wikipedia.org/w/index.php?title=Parliament&oldid=1392014041#Magna_Carta_and_the_model_parliament"
+      }
+    ]
   },
   {
     "source": "money",
@@ -4035,7 +6627,13 @@
     "source": "stock-exchange",
     "target": "stock-market",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Stock exchange",
+        "url": "https://en.wikipedia.org/w/index.php?title=Stock_exchange&oldid=1391083749"
+      }
+    ]
   },
   {
     "source": "corporations",
@@ -4065,7 +6663,13 @@
     "source": "derivatives",
     "target": "options",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Derivative (finance)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Derivative_(finance)&oldid=1390871833"
+      }
+    ]
   },
   {
     "source": "credit-card",
@@ -4077,13 +6681,25 @@
     "source": "atm",
     "target": "debit-card",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Debit card",
+        "url": "https://en.wikipedia.org/w/index.php?title=Debit_card&oldid=1392620371#India"
+      }
+    ]
   },
   {
     "source": "credit-card",
     "target": "atm",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "ATM",
+        "url": "https://en.wikipedia.org/w/index.php?title=ATM&oldid=1392859838#Invention"
+      }
+    ]
   },
   {
     "source": "credit-card",
@@ -4101,7 +6717,13 @@
     "source": "courier",
     "target": "postal-service",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Mail",
+        "url": "https://en.wikipedia.org/w/index.php?title=Mail&oldid=1391924030#History"
+      }
+    ]
   },
   {
     "source": "monarchy",
@@ -4119,7 +6741,13 @@
     "source": "joint-stock-company",
     "target": "corporations",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Joint-stock company",
+        "url": "https://en.wikipedia.org/w/index.php?title=Joint-stock_company&oldid=1392802656#Europe"
+      }
+    ]
   },
   {
     "source": "joint-stock-company",
@@ -4137,13 +6765,25 @@
     "source": "observatory",
     "target": "almanac",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Astronomical Almanac",
+        "url": "https://en.wikipedia.org/w/index.php?title=Astronomical_Almanac&oldid=1390715181"
+      }
+    ]
   },
   {
     "source": "telescope",
     "target": "refracting-telescope",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Telescope",
+        "url": "https://en.wikipedia.org/w/index.php?title=Telescope&oldid=1387365661"
+      }
+    ]
   },
   {
     "source": "microscope",
@@ -4155,13 +6795,25 @@
     "source": "refracting-telescope",
     "target": "reflecting-telescope",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Reflecting telescope",
+        "url": "https://en.wikipedia.org/w/index.php?title=Reflecting_telescope&oldid=1387707989"
+      }
+    ]
   },
   {
     "source": "telescope",
     "target": "reflecting-telescope",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Telescope",
+        "url": "https://en.wikipedia.org/w/index.php?title=Telescope&oldid=1387365661"
+      }
+    ]
   },
   {
     "source": "radio-telescope",
@@ -4179,7 +6831,13 @@
     "source": "gamma-ray-telescope",
     "target": "space-telescope",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Gamma-ray astronomy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Gamma-ray_astronomy&oldid=1370504980"
+      }
+    ]
   },
   {
     "source": "x-ray-telescope",
@@ -4197,67 +6855,133 @@
     "source": "redshift",
     "target": "exoplanet",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Redshift",
+        "url": "https://en.wikipedia.org/w/index.php?title=Redshift&oldid=1391753302#Local_observations"
+      }
+    ]
   },
   {
     "source": "redshift",
     "target": "dark-matter",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Dark matter",
+        "url": "https://en.wikipedia.org/w/index.php?title=Dark_matter&oldid=1392984313#Galaxy_clustering"
+      }
+    ]
   },
   {
     "source": "redshift",
     "target": "dark-energy",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Dark energy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Dark_energy&oldid=1392948950#Supernovae"
+      }
+    ]
   },
   {
     "source": "cosmic-background",
     "target": "cosmic-inflation",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Cosmic microwave background",
+        "url": "https://en.wikipedia.org/w/index.php?title=Cosmic_microwave_background&oldid=1390010918#Precision_cosmology"
+      }
+    ]
   },
   {
     "source": "mercury-program",
     "target": "apollo-program",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Apollo program",
+        "url": "https://en.wikipedia.org/w/index.php?title=Apollo_program&oldid=1392317635#Origin_and_spacecraft_feasibility_studies"
+      }
+    ]
   },
   {
     "source": "gemini-program",
     "target": "apollo-program",
     "type": "backlink",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Apollo program",
+        "url": "https://en.wikipedia.org/w/index.php?title=Apollo_program&oldid=1392317635#Science_and_engineering"
+      }
+    ]
   },
   {
     "source": "rocketry",
     "target": "apollo-program",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Rocket",
+        "url": "https://en.wikipedia.org/w/index.php?title=Rocket&oldid=1390227773#Types"
+      }
+    ]
   },
   {
     "source": "rocketry",
     "target": "moon-landing",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Moon landing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Moon_landing&oldid=1392658830#US_strategy"
+      }
+    ]
   },
   {
     "source": "satellites",
     "target": "moon-landing",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Moon landing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Moon_landing&oldid=1392658830#Political_background"
+      }
+    ]
   },
   {
     "source": "radar",
     "target": "moon-landing",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Moon landing",
+        "url": "https://en.wikipedia.org/w/index.php?title=Moon_landing&oldid=1392658830#U.S._uncrewed_soft_landings_(1966%E2%80%931968)"
+      }
+    ]
   },
   {
     "source": "satellites",
     "target": "iss",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Satellite",
+        "url": "https://en.wikipedia.org/w/index.php?title=Satellite&oldid=1386159109#Later_Satellite_Development"
+      }
+    ]
   },
   {
     "source": "gps",
@@ -4269,25 +6993,49 @@
     "source": "space-stations",
     "target": "iss",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Space station",
+        "url": "https://en.wikipedia.org/w/index.php?title=Space_station&oldid=1392122067"
+      }
+    ]
   },
   {
     "source": "satellites",
     "target": "mir",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Mir",
+        "url": "https://en.wikipedia.org/w/index.php?title=Mir&oldid=1383148255"
+      }
+    ]
   },
   {
     "source": "space-stations",
     "target": "mir",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Mir",
+        "url": "https://en.wikipedia.org/w/index.php?title=Mir&oldid=1383148255"
+      }
+    ]
   },
   {
     "source": "rocketry",
     "target": "skylab",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Skylab",
+        "url": "https://en.wikipedia.org/w/index.php?title=Skylab&oldid=1389788943#Completion_and_launch"
+      }
+    ]
   },
   {
     "source": "satellites",
@@ -4299,31 +7047,61 @@
     "source": "space-stations",
     "target": "skylab",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Skylab",
+        "url": "https://en.wikipedia.org/w/index.php?title=Skylab&oldid=1389788943"
+      }
+    ]
   },
   {
     "source": "mercury-program",
     "target": "gemini-program",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Project Mercury",
+        "url": "https://en.wikipedia.org/w/index.php?title=Project_Mercury&oldid=1387486935"
+      }
+    ]
   },
   {
     "source": "rocketry",
     "target": "mercury-program",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Project Mercury",
+        "url": "https://en.wikipedia.org/w/index.php?title=Project_Mercury&oldid=1387486935#Launch_escape_system_testing"
+      }
+    ]
   },
   {
     "source": "rocketry",
     "target": "gemini-program",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Rocket",
+        "url": "https://en.wikipedia.org/w/index.php?title=Rocket&oldid=1390227773#History"
+      }
+    ]
   },
   {
     "source": "rocketry",
     "target": "soyuz",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Rocket",
+        "url": "https://en.wikipedia.org/w/index.php?title=Rocket&oldid=1390227773#History"
+      }
+    ]
   },
   {
     "source": "satellites",
@@ -4335,7 +7113,13 @@
     "source": "radar",
     "target": "soyuz",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Soyuz (spacecraft)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Soyuz_(spacecraft)&oldid=1391698573#First_generation"
+      }
+    ]
   },
   {
     "source": "gps",
@@ -4347,7 +7131,13 @@
     "source": "space-stations",
     "target": "dragon-capsule",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "SpaceX Dragon",
+        "url": "https://en.wikipedia.org/w/index.php?title=SpaceX_Dragon&oldid=1384605963"
+      }
+    ]
   },
   {
     "source": "gps",
@@ -4359,13 +7149,25 @@
     "source": "space-stations",
     "target": "orion",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Orion (spacecraft)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Orion_(spacecraft)&oldid=1384562674#Orion_Crew_Exploration_Vehicle_(CEV)"
+      }
+    ]
   },
   {
     "source": "curiosity-rover",
     "target": "perseverance-rover",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Perseverance (rover)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Perseverance_(rover)&oldid=1387930988#Design"
+      }
+    ]
   },
   {
     "source": "satellites",
@@ -4395,7 +7197,13 @@
     "source": "radio-telescope",
     "target": "event-horizon-telescope",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Event Horizon Telescope",
+        "url": "https://en.wikipedia.org/w/index.php?title=Event_Horizon_Telescope&oldid=1385628535"
+      }
+    ]
   },
   {
     "source": "dark-matter",
@@ -4407,7 +7215,13 @@
     "source": "ion-thruster",
     "target": "hall-thruster",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Hall-effect thruster",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hall-effect_thruster&oldid=1382744725"
+      }
+    ]
   },
   {
     "source": "rocketry",
@@ -4419,7 +7233,13 @@
     "source": "satellites",
     "target": "ion-thruster",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Ion thruster",
+        "url": "https://en.wikipedia.org/w/index.php?title=Ion_thruster&oldid=1392760590"
+      }
+    ]
   },
   {
     "source": "rocketry",
@@ -4431,7 +7251,13 @@
     "source": "satellites",
     "target": "hall-thruster",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Hall-effect thruster",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hall-effect_thruster&oldid=1382744725"
+      }
+    ]
   },
   {
     "source": "turing-test",
@@ -4443,7 +7269,13 @@
     "source": "turing-test",
     "target": "symbolic-ai",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Turing test",
+        "url": "https://en.wikipedia.org/w/index.php?title=Turing_test&oldid=1391900590#Attempts"
+      }
+    ]
   },
   {
     "source": "dartmouth-conference",
@@ -4455,7 +7287,13 @@
     "source": "symbolic-ai",
     "target": "lisp",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Symbolic artificial intelligence",
+        "url": "https://en.wikipedia.org/w/index.php?title=Symbolic_artificial_intelligence&oldid=1386359906#The_second_AI_winter%2C_1988%E2%80%931993"
+      }
+    ]
   },
   {
     "source": "dartmouth-conference",
@@ -4467,7 +7305,13 @@
     "source": "symbolic-ai",
     "target": "prolog",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Symbolic artificial intelligence",
+        "url": "https://en.wikipedia.org/w/index.php?title=Symbolic_artificial_intelligence&oldid=1386359906#Modeling_formal_reasoning_with_logic%3A_the_%22neats%22"
+      }
+    ]
   },
   {
     "source": "turing-test",
@@ -4479,19 +7323,37 @@
     "source": "dartmouth-conference",
     "target": "expert-system",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Dartmouth workshop",
+        "url": "https://en.wikipedia.org/w/index.php?title=Dartmouth_workshop&oldid=1386331308#Event_and_aftermath"
+      }
+    ]
   },
   {
     "source": "symbolic-ai",
     "target": "expert-system",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Symbolic artificial intelligence",
+        "url": "https://en.wikipedia.org/w/index.php?title=Symbolic_artificial_intelligence&oldid=1386359906"
+      }
+    ]
   },
   {
     "source": "cnn",
     "target": "dropout",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Convolutional neural network",
+        "url": "https://en.wikipedia.org/w/index.php?title=Convolutional_neural_network&oldid=1391265376#Dropout"
+      }
+    ]
   },
   {
     "source": "cnn",
@@ -4503,37 +7365,73 @@
     "source": "cnn",
     "target": "resnet",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Residual neural network",
+        "url": "https://en.wikipedia.org/w/index.php?title=Residual_neural_network&oldid=1388571318#Basic_block"
+      }
+    ]
   },
   {
     "source": "cnn",
     "target": "alexnet",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "AlexNet",
+        "url": "https://en.wikipedia.org/w/index.php?title=AlexNet&oldid=1392403751"
+      }
+    ]
   },
   {
     "source": "cnn",
     "target": "vgg",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "VGGNet",
+        "url": "https://en.wikipedia.org/w/index.php?title=VGGNet&oldid=1388601977"
+      }
+    ]
   },
   {
     "source": "cnn",
     "target": "inception",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Inception (deep learning architecture)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Inception_(deep_learning_architecture)&oldid=1388590136"
+      }
+    ]
   },
   {
     "source": "diffusion-models",
     "target": "stable-diffusion",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Stable Diffusion",
+        "url": "https://en.wikipedia.org/w/index.php?title=Stable_Diffusion&oldid=1391275243#Development"
+      }
+    ]
   },
   {
     "source": "diffusion-models",
     "target": "dall-e",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "DALL-E",
+        "url": "https://en.wikipedia.org/w/index.php?title=DALL-E&oldid=1392745065#DALL-E_2"
+      }
+    ]
   },
   {
     "source": "diffusion-models",
@@ -4545,7 +7443,13 @@
     "source": "cnn",
     "target": "tpu",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Tensor Processing Unit",
+        "url": "https://en.wikipedia.org/w/index.php?title=Tensor_Processing_Unit&oldid=1389755239#Comparison_of_TPUs_and_GPUs"
+      }
+    ]
   },
   {
     "source": "neuromorphic",
@@ -4557,7 +7461,13 @@
     "source": "cnn",
     "target": "ai-accelerator",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Neural processing unit",
+        "url": "https://en.wikipedia.org/w/index.php?title=Neural_processing_unit&oldid=1390339323#Consumer_devices"
+      }
+    ]
   },
   {
     "source": "cnn",
@@ -4575,19 +7485,37 @@
     "source": "zero-shot-learning",
     "target": "few-shot-learning",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Few-shot learning",
+        "url": "https://en.wikipedia.org/w/index.php?title=Few-shot_learning&oldid=1388336536"
+      }
+    ]
   },
   {
     "source": "robotics",
     "target": "3d-printing",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "3D printing",
+        "url": "https://en.wikipedia.org/w/index.php?title=3D_printing&oldid=1391050425#Replicating_historic_buildings_and_architectural_structures"
+      }
+    ]
   },
   {
     "source": "laser",
     "target": "3d-printing",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Laser",
+        "url": "https://en.wikipedia.org/w/index.php?title=Laser&oldid=1392939558#Uses"
+      }
+    ]
   },
   {
     "source": "binary-code",
@@ -4605,7 +7533,13 @@
     "source": "alphago",
     "target": "agi",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "AlphaGo",
+        "url": "https://en.wikipedia.org/w/index.php?title=AlphaGo&oldid=1390497878#AI_community"
+      }
+    ]
   },
   {
     "source": "automl",
@@ -4629,13 +7563,25 @@
     "source": "mars-rover",
     "target": "curiosity-rover",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Mars rover",
+        "url": "https://en.wikipedia.org/w/index.php?title=Mars_rover&oldid=1392249385"
+      }
+    ]
   },
   {
     "source": "mars-rover",
     "target": "perseverance-rover",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Perseverance (rover)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Perseverance_(rover)&oldid=1387930988"
+      }
+    ]
   },
   {
     "source": "satellites",
@@ -4647,13 +7593,25 @@
     "source": "stock-market",
     "target": "stock-exchange",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Stock exchange",
+        "url": "https://en.wikipedia.org/w/index.php?title=Stock_exchange&oldid=1391083749"
+      }
+    ]
   },
   {
     "source": "human-rights",
     "target": "bill-of-rights",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Human rights",
+        "url": "https://en.wikipedia.org/w/index.php?title=Human_rights&oldid=1392009283#History"
+      }
+    ]
   },
   {
     "source": "furnace",
@@ -4665,7 +7623,13 @@
     "source": "forge",
     "target": "tempering",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Tempering (metallurgy)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Tempering_(metallurgy)&oldid=1388469900#Blacksmithing"
+      }
+    ]
   },
   {
     "source": "fire",
@@ -4683,7 +7647,13 @@
     "source": "pyrometallurgy",
     "target": "metallurgy",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Pyrometallurgy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Pyrometallurgy&oldid=1344336927"
+      }
+    ]
   },
   {
     "source": "fire",
@@ -4695,49 +7665,97 @@
     "source": "electricity",
     "target": "alternator",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Alternator",
+        "url": "https://en.wikipedia.org/w/index.php?title=Alternator&oldid=1392917272#Diesel%E2%80%93electric_locomotive_alternators"
+      }
+    ]
   },
   {
     "source": "grid",
     "target": "alternator",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Alternator",
+        "url": "https://en.wikipedia.org/w/index.php?title=Alternator&oldid=1392917272"
+      }
+    ]
   },
   {
     "source": "turbine",
     "target": "steam-turbine",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Turbine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Turbine&oldid=1388525986"
+      }
+    ]
   },
   {
     "source": "turbine",
     "target": "gas-turbine",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Turbine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Turbine&oldid=1388525986"
+      }
+    ]
   },
   {
     "source": "steam-turbine",
     "target": "gas-turbine",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Steam turbine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Steam_turbine&oldid=1388810475#Current_usage"
+      }
+    ]
   },
   {
     "source": "nuclear",
     "target": "hydrogen-economy",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Nuclear power",
+        "url": "https://en.wikipedia.org/w/index.php?title=Nuclear_power&oldid=1391272320#Production"
+      }
+    ]
   },
   {
     "source": "solar",
     "target": "hydrogen-economy",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Hydrogen economy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Hydrogen_economy&oldid=1392522050#Origins"
+      }
+    ]
   },
   {
     "source": "batteries",
     "target": "fuel-cell",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Electric battery",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electric_battery&oldid=1392592984#Composition"
+      }
+    ]
   },
   {
     "source": "flow-battery",
@@ -4749,25 +7767,49 @@
     "source": "lead-acid-battery",
     "target": "flow-battery",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Flow battery",
+        "url": "https://en.wikipedia.org/w/index.php?title=Flow_battery&oldid=1393025573#Hybrid"
+      }
+    ]
   },
   {
     "source": "hydro-turbine",
     "target": "pumped-hydro",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Water turbine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Water_turbine&oldid=1391928805#Pumped-storage_hydroelectricity"
+      }
+    ]
   },
   {
     "source": "solar",
     "target": "concentrated-solar",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Concentrated solar power",
+        "url": "https://en.wikipedia.org/w/index.php?title=Concentrated_solar_power&oldid=1389722348"
+      }
+    ]
   },
   {
     "source": "nuclear",
     "target": "tokamak",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Nuclear power",
+        "url": "https://en.wikipedia.org/w/index.php?title=Nuclear_power&oldid=1391272320#Fusion"
+      }
+    ]
   },
   {
     "source": "nuclear",
@@ -4779,13 +7821,25 @@
     "source": "electricity",
     "target": "inverter",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Power inverter",
+        "url": "https://en.wikipedia.org/w/index.php?title=Power_inverter&oldid=1390789158#DC_power_source_usage"
+      }
+    ]
   },
   {
     "source": "grid",
     "target": "inverter",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Power inverter",
+        "url": "https://en.wikipedia.org/w/index.php?title=Power_inverter&oldid=1390789158#Power_grid"
+      }
+    ]
   },
   {
     "source": "grid",
@@ -4809,7 +7863,13 @@
     "source": "thermoelectric",
     "target": "generator",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Thermoelectric generator",
+        "url": "https://en.wikipedia.org/w/index.php?title=Thermoelectric_generator&oldid=1390975996#History"
+      }
+    ]
   },
   {
     "source": "batteries",
@@ -4833,7 +7893,13 @@
     "source": "file",
     "target": "plane",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "File (tool)",
+        "url": "https://en.wikipedia.org/w/index.php?title=File_(tool)&oldid=1387088898#Types"
+      }
+    ]
   },
   {
     "source": "bellows",
@@ -4863,7 +7929,13 @@
     "source": "drill-press",
     "target": "milling-machine",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Milling (machining)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Milling_(machining)&oldid=1391901807#Vertical"
+      }
+    ]
   },
   {
     "source": "stone-tools",
@@ -4911,13 +7983,25 @@
     "source": "turret-lathe",
     "target": "cnc-lathe",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Metal lathe",
+        "url": "https://en.wikipedia.org/w/index.php?title=Metal_lathe&oldid=1387090007#Gang-tool_lathe"
+      }
+    ]
   },
   {
     "source": "cnc-machine",
     "target": "plasma-cutter",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Plasma cutting",
+        "url": "https://en.wikipedia.org/w/index.php?title=Plasma_cutting&oldid=1384076540"
+      }
+    ]
   },
   {
     "source": "drill-press",
@@ -4947,13 +8031,25 @@
     "source": "screw-press",
     "target": "screw",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Screw",
+        "url": "https://en.wikipedia.org/w/index.php?title=Screw&oldid=1392861825#History"
+      }
+    ]
   },
   {
     "source": "machine-tools",
     "target": "micrometer",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Micrometer (device)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Micrometer_(device)&oldid=1383763912#History"
+      }
+    ]
   },
   {
     "source": "micrometer",
@@ -4977,13 +8073,25 @@
     "source": "spring",
     "target": "valve",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Valve",
+        "url": "https://en.wikipedia.org/w/index.php?title=Valve&oldid=1386388935#Spring"
+      }
+    ]
   },
   {
     "source": "cam",
     "target": "trip-hammer",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Trip hammer",
+        "url": "https://en.wikipedia.org/w/index.php?title=Trip_hammer&oldid=1376455399"
+      }
+    ]
   },
   {
     "source": "crankshaft",
@@ -5019,7 +8127,13 @@
     "source": "dna-sequencing",
     "target": "dna-fingerprinting",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "DNA profiling",
+        "url": "https://en.wikipedia.org/w/index.php?title=DNA_profiling&oldid=1388251220#Profiling_applications"
+      }
+    ]
   },
   {
     "source": "dna-sequencing",
@@ -5067,79 +8181,157 @@
     "source": "plastics",
     "target": "fiberglass",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Fiberglass",
+        "url": "https://en.wikipedia.org/w/index.php?title=Fiberglass&oldid=1391155743"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "transistor",
     "type": "accelerates",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Electricity",
+        "url": "https://en.wikipedia.org/w/index.php?title=Electricity&oldid=1391184323"
+      }
+    ]
   },
   {
     "source": "electricity",
     "target": "led",
     "type": "accelerates",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Light-emitting diode",
+        "url": "https://en.wikipedia.org/w/index.php?title=Light-emitting_diode&oldid=1392965592"
+      }
+    ]
   },
   {
     "source": "internet",
     "target": "e-commerce",
     "type": "accelerates",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "E-commerce",
+        "url": "https://en.wikipedia.org/w/index.php?title=E-commerce&oldid=1391651064"
+      }
+    ]
   },
   {
     "source": "internet",
     "target": "social-media",
     "type": "accelerates",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Internet",
+        "url": "https://en.wikipedia.org/w/index.php?title=Internet&oldid=1392900574#Applications_and_services"
+      }
+    ]
   },
   {
     "source": "metallurgy",
     "target": "steel",
     "type": "accelerates",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Steel",
+        "url": "https://en.wikipedia.org/w/index.php?title=Steel&oldid=1390769447#Origins_and_production"
+      }
+    ]
   },
   {
     "source": "metallurgy",
     "target": "iron",
     "type": "accelerates",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Iron",
+        "url": "https://en.wikipedia.org/w/index.php?title=Iron&oldid=1392980686"
+      }
+    ]
   },
   {
     "source": "metallurgy",
     "target": "copper",
     "type": "accelerates",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Copper",
+        "url": "https://en.wikipedia.org/w/index.php?title=Copper&oldid=1392030211#Recycling"
+      }
+    ]
   },
   {
     "source": "nuclear",
     "target": "radiotherapy",
     "type": "accelerates",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Radiation therapy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Radiation_therapy&oldid=1392252453#History"
+      }
+    ]
   },
   {
     "source": "laser",
     "target": "cd",
     "type": "accelerates",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Compact disc",
+        "url": "https://en.wikipedia.org/w/index.php?title=Compact_disc&oldid=1392537252#Physical_details"
+      }
+    ]
   },
   {
     "source": "laser",
     "target": "dvd",
     "type": "accelerates",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "DVD",
+        "url": "https://en.wikipedia.org/w/index.php?title=DVD&oldid=1392242916#Dual-layer_discs"
+      }
+    ]
   },
   {
     "source": "laser",
     "target": "fiber-optics",
     "type": "accelerates",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Optical fiber",
+        "url": "https://en.wikipedia.org/w/index.php?title=Optical_fiber&oldid=1392727132#Principle_of_operation"
+      }
+    ]
   },
   {
     "source": "rocketry",
     "target": "space-stations",
     "type": "accelerates",
-    "weight": 8
+    "weight": 8,
+    "refs": [
+      {
+        "title": "Space station",
+        "url": "https://en.wikipedia.org/w/index.php?title=Space_station&oldid=1392122067#Mir"
+      }
+    ]
   },
   {
     "source": "cooking",
@@ -5169,13 +8361,25 @@
     "source": "printing",
     "target": "punch-cards",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Punched card",
+        "url": "https://en.wikipedia.org/w/index.php?title=Punched_card&oldid=1391429787#20th_century"
+      }
+    ]
   },
   {
     "source": "data-warehouse",
     "target": "big-data",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Big data",
+        "url": "https://en.wikipedia.org/w/index.php?title=Big_data&oldid=1391263811#Technology"
+      }
+    ]
   },
   {
     "source": "augmented-reality",
@@ -5205,13 +8409,25 @@
     "source": "markets",
     "target": "currency",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Market (economics)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Market_(economics)&oldid=1390057514#Financial_markets"
+      }
+    ]
   },
   {
     "source": "markets",
     "target": "globalism",
     "type": "forward",
-    "weight": 6
+    "weight": 6,
+    "refs": [
+      {
+        "title": "Globalism",
+        "url": "https://en.wikipedia.org/w/index.php?title=Globalism&oldid=1391838995#Definition"
+      }
+    ]
   },
   {
     "source": "hearth",
@@ -5247,7 +8463,13 @@
     "source": "turbine",
     "target": "wind-turbine",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Turbine",
+        "url": "https://en.wikipedia.org/w/index.php?title=Turbine&oldid=1388525986#Theory_of_operation"
+      }
+    ]
   },
   {
     "source": "nickel-cadmium-battery",
@@ -5259,13 +8481,25 @@
     "source": "fission",
     "target": "nuclear-reactor",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Nuclear reactor",
+        "url": "https://en.wikipedia.org/w/index.php?title=Nuclear_reactor&oldid=1391272348"
+      }
+    ]
   },
   {
     "source": "power-plant",
     "target": "geothermal-plant",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Geothermal power",
+        "url": "https://en.wikipedia.org/w/index.php?title=Geothermal_power&oldid=1377407524"
+      }
+    ]
   },
   {
     "source": "cnc-mill",
@@ -5283,7 +8517,13 @@
     "source": "nail",
     "target": "nail-gun",
     "type": "forward",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Nail gun",
+        "url": "https://en.wikipedia.org/w/index.php?title=Nail_gun&oldid=1393011528"
+      }
+    ]
   },
   {
     "source": "personal-computer",
@@ -5295,19 +8535,37 @@
     "source": "concrete",
     "target": "lighthouse",
     "type": "accelerates",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Lighthouse",
+        "url": "https://en.wikipedia.org/w/index.php?title=Lighthouse&oldid=1393002398#Modern_construction"
+      }
+    ]
   },
   {
     "source": "cotton",
     "target": "bt-cotton",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Bt cotton",
+        "url": "https://en.wikipedia.org/w/index.php?title=Bt_cotton&oldid=1389089681"
+      }
+    ]
   },
   {
     "source": "composite-material",
     "target": "carbon-fiber",
     "type": "forward",
-    "weight": 5
+    "weight": 5,
+    "refs": [
+      {
+        "title": "Carbon fibers",
+        "url": "https://en.wikipedia.org/w/index.php?title=Carbon_fibers&oldid=1387094601#Composite_materials"
+      }
+    ]
   },
   {
     "source": "router-network",
@@ -5325,13 +8583,25 @@
     "source": "breeder-reactor",
     "target": "fission",
     "type": "backlink",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Breeder reactor",
+        "url": "https://en.wikipedia.org/w/index.php?title=Breeder_reactor&oldid=1391264201"
+      }
+    ]
   },
   {
     "source": "chemotherapy",
     "target": "medicine",
     "type": "backlink",
-    "weight": 7
+    "weight": 7,
+    "refs": [
+      {
+        "title": "Chemotherapy",
+        "url": "https://en.wikipedia.org/w/index.php?title=Chemotherapy&oldid=1389038304#Use_in_animals"
+      }
+    ]
   },
   {
     "source": "radiotherapy",

@@ -46,7 +46,7 @@ Navigate the network with your webcam. Turn it on under ⚙️ View Settings →
 - **890 connections** showing how they influenced each other
 - **9 clusters** (information, biology, energy and more)
 
-This data is a work in progress. 116 innovations have no date yet, and connections don't cite sources. Treat paths as a starting point for research, not as proof of historical cause. `npm run check:data -- --verbose` lists what needs review.
+This data is a work in progress. 116 innovations have no date yet. 545 of the 890 connections link to a Wikipedia article that describes the relationship; the other 345 have no source. A source shows the two are related, not that one caused the other. Treat paths as a starting point for research, not as proof of historical cause. `npm run check:data -- --verbose` lists what needs review.
 
 ---
 
@@ -282,7 +282,8 @@ All changes are validated before being applied.
     "source": "node_id",
     "target": "node_id",
     "type": "forward" | "accelerates" | "backlink",
-    "weight": 7 // 1-10, how strong the influence is
+    "weight": 7, // 1-10, how strong the influence is
+    "refs": [{ "title": "Article name", "url": "https://..." }] // optional: sources for this connection
   }
 ]
 ```

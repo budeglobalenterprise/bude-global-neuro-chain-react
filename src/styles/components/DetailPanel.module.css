@@ -150,6 +150,12 @@
     color: #ccc;
 }
 
+.link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
 .tagLink {
     cursor: pointer;
     font-family: inherit;

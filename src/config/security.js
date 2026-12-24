@@ -67,6 +67,11 @@ export const validateDataSchema = (data, schemaType) => {
         if (!['forward', 'accelerates', 'backlink'].includes(edge?.type)) {
           errors.push(`Edge ${i}: type must be 'forward', 'accelerates' or 'backlink'`);
         }
+        // refs become clickable links, so only https is allowed
+        const refs = edge?.refs ?? [];
+        if (!Array.isArray(refs) || !refs.every((r) => r?.title && /^https:\/\//.test(r.url))) {
+          errors.push(`Edge ${i}: refs must be a list of { title, url } with https urls`);
+        }
       });
       break;
 

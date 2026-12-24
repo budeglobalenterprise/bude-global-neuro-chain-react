@@ -1,6 +1,7 @@
 // Checks src/data. Structural problems fail the run; content that needs a human is only reported.
 // Usage: npm run check:data [-- --verbose]
 import { readFileSync } from 'node:fs';
+import { validateDataSchema } from '../src/config/security.js';
 
 const load = (name) => JSON.parse(readFileSync(new URL(`../src/data/${name}.json`, import.meta.url), 'utf8'));
 const [nodes, edges, clusters] = ['nodes', 'edges', 'clusters'].map(load);
@@ -19,6 +20,7 @@ const errors = {
   'self-link': edges.filter((e) => e.source === e.target).map(name),
   'duplicate link': duplicates(edges.map(name)),
   'unknown link type': edges.filter((e) => !types.includes(e.type)).map(name),
+  'invalid source on a link': validateDataSchema(edges, 'edges').errors.filter((e) => e.includes('refs')),
 };
 
 const review = {
@@ -29,6 +31,8 @@ const review = {
   'effect dated before its cause': edges
     .filter((e) => e.type !== 'backlink' && byId.get(e.source)?.year > byId.get(e.target)?.year)
     .map((e) => `${e.source} (${byId.get(e.source).year}) -> ${e.target} (${byId.get(e.target).year})`),
+  'link without a source': edges.filter((e) => !e.refs?.length).map(name),
+  'ambiguous description': nodes.filter((n) => /^.{0,80}\b(may refer to\b|refers? to:)/i.test(n.description || '')).map((n) => n.id),
   'shared label': duplicates(nodes.map((n) => n.label.toLowerCase())),
 };
 

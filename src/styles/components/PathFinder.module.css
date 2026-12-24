@@ -58,9 +58,7 @@
   padding: 0;
 }
 
-.steps li + li::before {
-  content: "↓";
-  display: block;
+.arrow {
   text-align: center;
   color: #00ffff;
   line-height: 1.4;
