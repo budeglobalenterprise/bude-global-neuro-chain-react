@@ -55,8 +55,8 @@
       "Thermal",
       "Chemical"
     ],
-    "description": "Warm, WARM, or Warmth may refer to:A somewhat high temperature; heat\nKindness",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Warm"
+    "description": "In thermodynamics, heat is defined as energy in transfer between a body and its surroundings, other than through thermodynamic work or through transfer of matter. Rather than by mechanical or other effects in the surroundings, thermodynamic work is defined through changes in the system's macroscopic state variables, in conjugate pairs such as pressure and volume, or magnetisation and magnetic field strength.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Heat"
   },
   {
     "id": "light",
@@ -264,8 +264,8 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "description": "Precision, precise or precisely may refer to:",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Precision"
+    "description": "Precision engineering is a subdiscipline of electrical engineering, software engineering, electronics engineering, mechanical engineering, and optical engineering concerned with designing machines, fixtures, and other structures that have exceptionally low tolerances, are repeatable, and are stable over time. These approaches have applications in machine tools, MEMS, NEMS, optoelectronics design, and many other fields.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Precision_engineering"
   },
   {
     "id": "machine-tools",
@@ -468,8 +468,8 @@
       "Power",
       "Infrastructure"
     ],
-    "description": "Power Grid is the English-language version of the second edition of the multiplayer German-style board game Funkenschlag, designed by Friedemann Friese and first released in 2004. Power Grid was released by Rio Grande Games.",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Power_Grid"
+    "description": "An electrical grid (or electricity network) is an interconnected network for electricity delivery from producers to consumers. Electrical grids consist of power stations, electrical substations to step voltage up or down, electric power transmission to carry power over long distances, and finally electric power distribution to customers.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Electrical_grid"
   },
   {
     "id": "combustion",
@@ -540,8 +540,8 @@
       "Power",
       "Infrastructure"
     ],
-    "description": "Fusion, or synthesis, is the process of combining two or more distinct entities into a new whole.",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Fusion"
+    "description": "Fusion power is a potential method of electric power generation from heat released by nuclear fusion reactions. In fusion, two light atomic nuclei combine to form a heavier nucleus and release energy.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Fusion_power"
   },
   {
     "id": "batteries",
@@ -558,8 +558,8 @@
       "Power",
       "Infrastructure"
     ],
-    "description": "Battery or batterie most often refers to:Electric battery, a device that provides electrical power\nBattery (crime), a crime involving unlawful physical contact",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Battery"
+    "description": "An electric battery is a source of electric power consisting of one or more electrochemical cells with external connections for powering electrical devices. When a battery is supplying power, its positive terminal is the cathode and its negative terminal is the anode.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Electric_battery"
   },
   {
     "id": "wind-power",
@@ -1496,8 +1496,8 @@
       "Society",
       "Organization"
     ],
-    "description": "Market may refer to:Market (economics), system in which parties engage in transactions according to supply and demand\nMarket economy\nMarketplace, a physical marketplace or public market\nMarketing, the act of satisfying and retaining customers",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Market"
+    "description": "In economics, a market is any structure that allows buyers and sellers to exchange goods, services and information. The exchange of goods or services, either with money or without it, is a transaction.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Market_(economics)"
   },
   {
     "id": "corporations",
@@ -1550,8 +1550,8 @@
       "Society",
       "Organization"
     ],
-    "description": "The contemporary national legal systems are generally based on one of four major legal traditions: civil law, common law, customary law, religious law or combinations of these. However, the legal system of each country is shaped by its unique history and so incorporates individual variations. The science that studies law at the level of legal systems is called comparative law.",
-    "wikiUrl": "https://en.wikipedia.org/wiki/List_of_national_legal_systems"
+    "description": "Law is a set of rules that are created and enforced by governmental or societal institutions to regulate behavior, with its precise definition a matter of longstanding debate. It has been variously described as a science and as the art of justice.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Law"
   },
   {
     "id": "universities",
@@ -1679,8 +1679,8 @@
       "Aerospace",
       "Astronomy"
     ],
-    "description": "Rocketry may refer to:",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Rocketry"
+    "description": "A rocket is an elongated flying vehicle that uses a rocket engine to accelerate without using any surrounding air. A rocket engine produces thrust by reaction to exhaust expelled at high speed.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Rocket"
   },
   {
     "id": "satellites",
@@ -1826,8 +1826,8 @@
       "Artificial Intelligence",
       "Cognitive Science"
     ],
-    "description": "AGI most often refers to:Artificial general intelligence, an artificial intelligence paradigm",
-    "wikiUrl": "https://en.wikipedia.org/wiki/AGI"
+    "description": "Artificial general intelligence (AGI) is a hypothetical type of artificial intelligence that can match or exceed the cognitive versatility and proficiency of humans. Unlike artificial narrow intelligence (ANI), whose ability is confined to well‑defined tasks, an AGI system can generalise knowledge, transfer skills between domains, and solve novel problems without task‑specific reprogramming.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Artificial_general_intelligence"
   },
   {
     "id": "quantum-computing",
@@ -2083,8 +2083,8 @@
       "Digital",
       "Communication"
     ],
-    "description": "A mouse is a small rodent. Characteristically, mice are known to have a pointed snout, small rounded ears, a body-length scaly tail, and a high breeding rate. The best known mouse species is the common house mouse. Mice are also popular as pets. In some places, certain kinds of field mice are locally common. They are known to invade homes for food and shelter.",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Mouse"
+    "description": "A computer mouse (plural mice; rarely mouses) is a hand-held pointing device that detects two-dimensional motion relative to a surface. This motion is typically translated into the motion of the pointer (called a cursor) on a display, which allows a smooth control of the graphical user interface of a computer.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Computer_mouse"
   },
   {
     "id": "hypertext",
@@ -2258,8 +2258,8 @@
       "Digital",
       "Communication"
     ],
-    "description": "Dao, Dão or DAO may refer to:",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Dao_(disambiguation)"
+    "description": "A decentralized autonomous organization (DAO) is a software system for organization of other computer programs handled through a decentralized ledger technology like a blockchain. These systems are used most commonly to handle voting and finances, among other processes.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Decentralized_autonomous_organization"
   },
   {
     "id": "nft",
@@ -2404,8 +2404,8 @@
       "Digital",
       "Communication"
     ],
-    "description": "A container is any receptacle or enclosure for holding a product used in storage, packaging, and transportation, including shipping.\nThings kept inside of a container are protected on several sides by being inside of its structure. The term is most frequently applied to devices made from materials that are durable and are often partly or completely rigid.",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Container"
+    "description": "In software engineering, containerization is operating-system-level virtualization or application-level virtualization over multiple resources so that software applications can run in isolated user spaces called containers in any cloud or non-cloud environment, regardless of type or vendor. The term \"container\" has different meanings in different contexts, and it is important to ensure that the intended definition aligns with the audience's understanding.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Containerization_(computing)"
   },
   {
     "id": "perceptron",
@@ -2439,8 +2439,8 @@
       "Artificial Intelligence",
       "Cognitive Science"
     ],
-    "description": "\n\nA neural network is a group of interconnected units called neurons that send signals to one another. Neurons can be either biological cells or mathematical models. While individual neurons are simple, many of them together in a network can perform complex tasks. There are two main types of neural networks.In neuroscience, a biological neural network is a physical structure found in brains and complex nervous systems – a population of nerve cells connected by synapses.\nIn machine learning, an artificial neural network is a mathematical model used to approximate nonlinear functions. Artificial neural networks are used to solve artificial intelligence problems.",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Neural_network"
+    "description": "In machine learning, a neural network (NN) or artificial neural network (ANN) is a computational model inspired by the structure and functions of biological neural networks. A neural network consists of connected units or nodes called artificial neurons, which loosely model the neurons in the brain.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)"
   },
   {
     "id": "backpropagation",
@@ -2473,9 +2473,9 @@
       "Artificial Intelligence",
       "Cognitive Science"
     ],
-    "description": "The Cable News Network (CNN) is an American multinational news media company and the flagship namesake property of CNN Worldwide, a division of Warner Bros. Discovery (WBD). Founded on June 1, 1980, by American media proprietor Ted Turner and Reese Schonfeld as a 24-hour cable news channel and headquartered in Atlanta, Georgia, CNN is the first television channel to provide 24-hour news coverage and the first all-news television channel in the United States.",
+    "description": "A convolutional neural network (CNN) is a type of feedforward neural network that learns features via filter (or kernel) optimization. This type of deep learning network has been applied to process and make predictions from many different types of data including text, images and audio.",
     "year": 1980,
-    "wikiUrl": "https://en.wikipedia.org/wiki/CNN"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Convolutional_neural_network"
   },
   {
     "id": "rnn",
@@ -2491,8 +2491,8 @@
       "Artificial Intelligence",
       "Cognitive Science"
     ],
-    "description": "RNN or rnn may refer to:Random neural network, a mathematical representation of an interconnected network of neurons or cells which exchange spiking signals\nRecurrent neural network, a class of artificial neural networks where connections between nodes form a directed graph along a temporal sequence\nrnn (software)\nRecursive neural network, a kind of deep neural network created by applying the same set of weights recursively over a structured input\nWRNN-TV, branded as Regional News Network, a television station licensed to New Rochelle, New York, United States\nRassd News Network, Egypt\nReserva Natural Nacional, national park in Colombia\nIATA code for Bornholm Airport, Denmark\nrnn, ISO 639-3 code for the Roon language",
-    "wikiUrl": "https://en.wikipedia.org/wiki/RNN"
+    "description": "In artificial neural networks, recurrent neural networks (RNNs) are designed for processing sequential data, such as text, speech, and time series, where the order of elements is important. Unlike feedforward neural networks, which process inputs independently, RNNs utilize recurrent connections, where the output of a neuron at one time step is fed back as input to the network at the next time step.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Recurrent_neural_network"
   },
   {
     "id": "transformers",
@@ -2508,9 +2508,9 @@
       "Artificial Intelligence",
       "Cognitive Science"
     ],
-    "description": "Transformers is a Japanese-American media franchise produced by American toy company Hasbro and Japanese toy company Takara Tomy. It primarily follows the heroic Autobots and the villainous Decepticons, two alien robot factions at war that can transform into other forms, such as vehicles and animals. The franchise encompasses toys, animation, comic books, video games and films. As of 2011, it generated more than ¥2 trillion in revenue, making it one of the highest-grossing media franchises of all time.",
+    "description": "In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which input data such as text, images, or audio is converted to a sequence of numerical representations called tokens, and each token is converted into a vector through an embedding layer. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished.",
     "year": 2011,
-    "wikiUrl": "https://en.wikipedia.org/wiki/Transformers"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
   },
   {
     "id": "attention-mechanism",
@@ -2544,8 +2544,8 @@
       "Artificial Intelligence",
       "Cognitive Science"
     ],
-    "description": "Gans may refer to:Gans, Oklahoma, town\nGans, Pennsylvania, community\nGans, Gironde, commune of the Gironde department, France",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Gans"
+    "description": "A generative adversarial network (GAN) is a class of machine learning frameworks and a prominent framework for approaching generative AI. The concept was initially developed by Ian Goodfellow and his colleagues at Université de Montréal in June 2014. In a GAN, two neural networks compete with each other in the form of a zero-sum game, where one agent's gain is another agent's loss.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Generative_adversarial_network"
   },
   {
     "id": "alphago",
@@ -2614,8 +2614,8 @@
       "Artificial Intelligence",
       "Cognitive Science"
     ],
-    "description": "NLP commonly refers to:Natural language processing, a field of computer science and linguistics\nNeuro-linguistic programming, a pseudoscientific method aimed at modifying human behavior",
-    "wikiUrl": "https://en.wikipedia.org/wiki/NLP"
+    "description": "Natural language processing (NLP) is the processing of natural language information by a computer. NLP is an intersectional subfield of computational linguistics and computer science, and is closely associated with artificial intelligence.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Natural_language_processing"
   },
   {
     "id": "speech-recognition",
@@ -3065,8 +3065,8 @@
       "Power",
       "Infrastructure"
     ],
-    "description": "Geothermal is related to energy and may refer to:Geothermal energy, useful energy generated and stored in the Earth\nGeothermal activity, the range of natural phenomena at or near the surface, associated with release of the Earth's internal heat.\nEarth's internal heat budget, accounting of the flo...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Geothermal"
+    "description": "Geothermal energy is thermal energy extracted from the Earth's crust. It combines energy from the planet's formation and from radioactive decay.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Geothermal_energy"
   },
   {
     "id": "tidal-power",
@@ -3205,8 +3205,8 @@
       "Power",
       "Infrastructure"
     ],
-    "description": "Carbon capture may refer to:Carbon capture and storage, in which carbon dioxide is captured at industrial facilities and power plants\nDirect air capture, where carbon dioxide is captured directly from air\n\n",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Carbon_capture"
+    "description": "Carbon capture and storage (CCS) is a process by which carbon dioxide (CO2) from industrial installations or natural sources is separated before it is released into the atmosphere, then transported to a long-term storage location. The CO2 is captured from a large point source, such as a natural gas processing plant and is typically stored in a deep geological formation.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Carbon_capture_and_storage"
   },
   {
     "id": "space-suit",
@@ -3242,7 +3242,7 @@
       "Astronomy"
     ],
     "description": "A lunar lander is a space vehicle designed to land on the Moon.",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Lunar_lander_(disambiguation)"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Lunar_lander"
   },
   {
     "id": "mars-rover",
@@ -3276,8 +3276,8 @@
       "Aerospace",
       "Astronomy"
     ],
-    "description": "Voyager may refer to:",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Voyager"
+    "description": "The Voyager program is an American scientific program that employs two interstellar probes, Voyager 1 and Voyager 2. They were launched in 1977 to take advantage of a favorable planetary alignment to explore the two gas giants Jupiter and Saturn and potentially also the ice giants, Uranus and Neptune—to fly near them while collecting data for transmission back to Earth.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Voyager_program"
   },
   {
     "id": "hubble",
@@ -3312,8 +3312,8 @@
       "Aerospace",
       "Astronomy"
     ],
-    "description": "James, Jim or Jimmy Webb may refer to:",
-    "wikiUrl": "https://en.wikipedia.org/wiki/James_Webb"
+    "description": "The James Webb Space Telescope (JWST) is a space telescope designed to conduct infrared astronomy. It is the largest telescope in space, and is equipped with high-resolution and high-sensitivity instruments, allowing it to view objects too old, distant, or faint for the Hubble Space Telescope.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
   },
   {
     "id": "space-shuttle",
@@ -3504,8 +3504,8 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "description": "Drone or The Drones may refer to:",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Drone"
+    "description": "An unmanned aerial vehicle or uncrewed aerial vehicle (UAV), also known as unmanned aircraft system or uncrewed aircraft system (UAS) or , commonly known as an aerial drone or a drone, is an aircraft with no human pilot, crew, or passengers on board, which instead is either autonomous or controlled remotely. UAVs were originally developed through the twentieth century for military missions too \"dull, dirty or dangerous\" for humans, and by the twenty-first had become essential assets to most militaries.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle"
   },
   {
     "id": "autonomous-vehicles",
@@ -3539,8 +3539,8 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "description": "An exoskeleton is a skeleton that is on the exterior of an animal in the form of hardened integument, which both supports the body's shape and protects the internal organs, in contrast to an internal endoskeleton which is enclosed underneath other soft tissues. Some large, hard and non-flexible p...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Exoskeleton"
+    "description": "An exoskeleton is a wearable device that augments, enables, assists, or enhances motion, posture, or physical activity through mechanical interaction with and force applied to the user's body. Other common or usual names for a wearable exoskeleton include exo, exo technology, assistive exoskeleton, and human augmentation exoskeleton.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Exoskeleton_(human)"
   },
   {
     "id": "paper",
@@ -3807,8 +3807,8 @@
       "Society",
       "Organization"
     ],
-    "description": "Social security may refer to:Social security, the general notion of a society ensuring basic needs are met\nSocial Security System (Philippines)\nSouth African Social Security Agency, an agency of the South African government\nSocial Security, the United States retirement and disability program\nSoci...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Social_Security"
+    "description": "Welfare spending is a type of government support intended to ensure that members of a society can meet basic human needs such as food and shelter. Social security may either be synonymous with welfare, or refer specifically to social insurance programs which provide support only to those who have previously contributed (e.g.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Welfare_spending"
   },
   {
     "id": "universal-healthcare",
@@ -4003,8 +4003,8 @@
       "Thermal",
       "Chemical"
     ],
-    "description": "Furnace may refer to:",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Furnace"
+    "description": "A metallurgical furnace is an industrial furnace used to heat, melt, or otherwise process metals. Furnaces have been a central piece of equipment throughout the history of metallurgy; processing metals with heat is even its own engineering specialty known as pyrometallurgy.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Metallurgical_furnace"
   },
   {
     "id": "blast-furnace",
@@ -4077,8 +4077,8 @@
       "Thermal",
       "Chemical"
     ],
-    "description": "Temper, tempered or tempering may refer to:",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Temper"
+    "description": "Tempering is a process of heat treating, which is used to increase the toughness of iron-based alloys.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Tempering_(metallurgy)"
   },
   {
     "id": "annealing",
@@ -4095,8 +4095,8 @@
       "Thermal",
       "Chemical"
     ],
-    "description": "Annealing may refer to:Annealing (biology), in genetics\nAnnealing (glass), heating a piece of glass to remove stress\nAnnealing, a heat treatment that alters the microstructure of a material\nQuantum annealing, a method for solving combinatorial optimisation problems and ground states of glassy sys...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Annealing"
+    "description": "In metallurgy and materials science, annealing is a heat treatment that alters the physical and sometimes chemical properties of a material to increase its ductility and reduce its hardness, making it more workable.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Annealing_(materials_science)"
   },
   {
     "id": "case-hardening",
@@ -4132,8 +4132,8 @@
       "Thermal",
       "Chemical"
     ],
-    "description": "Coke usually refers to:Coke (fuel), a coal-based fuel\nClipping of Coca-Cola, a brand of soft drink\nThe Coca-Cola Company\nSlang term for cocaine, an illicit drug",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Coke"
+    "description": "Coke is a grey, hard, and porous coal-based fuel with a high carbon content. It is made by heating coal or petroleum in the absence of air.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Coke_(fuel)"
   },
   {
     "id": "gas-lighting",
@@ -4755,8 +4755,8 @@
       "Power",
       "Infrastructure"
     ],
-    "description": "Generator may refer to:Signal generator, electronic devices that generate repeating or non-repeating electronic signals\nElectric generator, a device that converts mechanical energy to electrical energy.\nTidal stream generator, a machine that extracts energy from moving masses of water\nGenerator, ...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Generator"
+    "description": "In electricity generation, a generator, also called an electric generator, electrical generator, and electromagnetic generator is an electromechanical device that converts mechanical energy to electrical energy for use in an external circuit. In most generators which are rotating machines, a source of kinetic energy rotates the generator's shaft, and the generator produces an electric current at its output terminals which flows through an external circuit, powering electrical loads.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Electric_generator"
   },
   {
     "id": "turbine",
@@ -5465,8 +5465,8 @@
       "Power",
       "Infrastructure"
     ],
-    "description": "Fuse or FUSE may refer to:",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Fuse"
+    "description": "In electronics and electrical engineering, a fuse is an electrical safety device that operates to provide overcurrent protection of an electrical circuit. Its essential component is a metal wire or strip that melts when too much current flows through it, thereby stopping or interrupting the current.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Fuse_(electrical)"
   },
   {
     "id": "capacitor",
@@ -5762,8 +5762,8 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "description": "Plane most often refers to:Aero- or airplane, a powered, fixed-wing aircraft\nPlane (geometry), a flat, 2-dimensional surface\nPlane (mathematics), generalizations of a geometrical plane",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Plane"
+    "description": "A hand plane is a tool for shaping wood using muscle power to force the cutting iron (blade) over the wood surface. Some rotary power planers are motorized power tools used for similar tasks, but are less suitable for fine-scale planing, where a hand plane is used.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Plane_(tool)"
   },
   {
     "id": "file",
@@ -5780,8 +5780,8 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "description": "File or filing may refer to:",
-    "wikiUrl": "https://en.wikipedia.org/wiki/File"
+    "description": "A file is a tool used to remove fine amounts of material from a workpiece. It is common in woodworking, metalworking, and other similar trade and hobby tasks.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/File_(tool)"
   },
   {
     "id": "vise",
@@ -5816,7 +5816,7 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "wikiUrl": "https://en.wikipedia.org/wiki/Clamp"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Clamp_(tool)"
   },
   {
     "id": "bellows",
@@ -5980,8 +5980,8 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "description": "Grinder may refer to:",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Grinder"
+    "description": "A grinding machine, often shortened to grinder, is any of various power tools or machine tools used for grinding. It is a type of material removal using an abrasive wheel as the cutting tool.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Grinding_machine"
   },
   {
     "id": "shaper",
@@ -6016,8 +6016,8 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "description": "The term planer may refer to several types of carpentry tools, woodworking machines or metalworking machine tools.Plane (tool), a hand tool used to produce flat surfaces by shaving the surface of the wood\nThickness planer or thicknesser, a woodworking machine for making boards of even thickness\nP...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Planer"
+    "description": "A planer is a type of metalworking machine tool that uses linear relative motion between the workpiece and a single-point cutting tool to cut the work piece. A planer is similar to a shaper, save for its larger size and stationary cutting tool.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Planer_(metalworking)"
   },
   {
     "id": "screw-cutter",
@@ -6088,7 +6088,8 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "description": "Computer numerical control (CNC) or CNC machining is the automated control of machine tools by a computer. It is an evolution of numerical control (NC), where machine tools are directly managed by data storage media such as punched cards or punched tape. Because CNC allows for easier programming,..."
+    "description": "Milling is the process of machining using rotary cutters by advancing a workpiece into the cutter. This may be done by varying directions on one or several axes, cutter head speed, and pressure.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Milling_(machining)"
   },
   {
     "id": "cnc-lathe",
@@ -6122,8 +6123,8 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "description": "EDM or E-DM may refer to:",
-    "wikiUrl": "https://en.wikipedia.org/wiki/EDM"
+    "description": "Electrical discharge machining (EDM), also sometimes known as spark machining or spark eroding, is a metal cutting process whereby a desired shape is obtained by using electrical discharges (sparks). Material is removed from the work piece by a series of rapidly recurring current discharges between two electrodes, separated by a dielectric liquid and subject to an electric voltage.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Electrical_discharge_machining"
   },
   {
     "id": "waterjet",
@@ -6141,8 +6142,8 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "description": "Water jet may refer to:A jet of water under pressure, like in an ornamental fountain or drain cleaner\nPump-jet, a marine propulsion mechanism for jetskis and other types of boats\nWater jet cutter, a tool for cutting and the machining of engineering materials\nWater-jet printer, a printer that make...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Water_jet"
+    "description": "A water jet cutter, also known as a water jet or waterjet, is an industrial tool capable of cutting a wide variety of materials using an extremely high-pressure jet of water, or a mixture of water and an abrasive substance. The term abrasive jet refers specifically to the use of a mixture of water and an abrasive to cut hard materials such as metal, stone or glass, while the terms pure waterjet and water-only cutting refer to waterjet cutting without the use of added abrasives, often used for softer materials such as wood or rubber.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Water_jet_cutter"
   },
   {
     "id": "plasma-cutter",
@@ -6233,8 +6234,8 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "description": "Jigsaw may refer to:Jigsaw (tool), a reciprocating saw that can cut irregular curves\nJigsaw puzzle, a tiling puzzle that requires the assembly of interlocking pieces",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Jigsaw"
+    "description": "A jigsaw is a reciprocating saw that can cut irregular curves, such as stenciled designs, in wood, metal, or other materials. Jigsaws first emerged in the 19th century and employed a treadle to operate the blade, which was thin and under tension, being secured at both ends to an oscillating frame.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Jigsaw_(tool)"
   },
   {
     "id": "router",
@@ -6251,8 +6252,8 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "description": "Router may refer to:Router (computing), a computer networking device\nRouter (woodworking), a rotating cutting tool\nRouter plane, a woodworking hand plane\nJourney planner, a specialized search engine for optimal routes between locations\nMichael Router, Catholic bishop in Ireland\nThe Routers, 1960s...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Router"
+    "description": "The router is a power tool with a flat base and a rotating bit extending past the base. The spindle may be driven by an electric motor or by a pneumatic motor.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Router_(woodworking)"
   },
   {
     "id": "sander",
@@ -6378,8 +6379,8 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "description": "Micrometer can mean:Micrometer (device), used for accurate measurements by means of a calibrated screw\nMicrometre, a millionth of a metre\n\n",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Micrometer"
+    "description": "A micrometer, sometimes known as a micrometer screw gauge (MSG), is a device incorporating a calibrated screw for accurate measurement of the size of components. It is widely used in mechanical engineering, machining, metrology and most mechanical trades, along with other dimensional instruments such as dial, vernier, and digital calipers.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Micrometer_(device)"
   },
   {
     "id": "vernier-scale",
@@ -6434,8 +6435,8 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "description": "In geometry, a square is a regular quadrilateral. It has four straight sides of equal length and four equal angles. Squares are special cases of rectangles, which have four equal angles, and of rhombuses, which have four equal sides. As with all rectangles, a square's angles are right angles, mak...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Square"
+    "description": "A square is a tool used for marking and referencing a 90° angle, though mitre squares are used for 45° angles. Squares see common use in woodworking, metalworking, construction and technical drawing.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Square_(tool)"
   },
   {
     "id": "protractor",
@@ -6485,7 +6486,8 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "description": "Divide or Divider may refer to:"
+    "description": "A compass, also commonly known as a pair of compasses, is a technical drawing instrument that can be used for inscribing circles or arcs. As dividers, it can also be used as a tool to mark out distances, in particular, on maps.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Compass_(drawing_tool)"
   },
   {
     "id": "screwdriver",
@@ -6572,7 +6574,7 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "wikiUrl": "https://en.wikipedia.org/wiki/Nail"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Nail_(fastener)"
   },
   {
     "id": "rivet",
@@ -6605,8 +6607,8 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "description": "Bolt or bolts may refer to:",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Bolt"
+    "description": "A bolt is an externally helical threaded fastener capable of being tightened or released by a twisting force (torque) to a matching nut. The bolt has an external male thread requiring a matching nut with a preformed female thread.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Bolt_(fastener)"
   },
   {
     "id": "bearing",
@@ -6658,7 +6660,8 @@
       "Mechanical",
       "Manufacturing"
     ],
-    "description": "Spring(s) may refer to:"
+    "description": "A spring is a device consisting of an elastic but largely rigid material (typically metal) bent or molded into a form (especially a coil) that can return into shape after being compressed, extended or twisted. Springs can store energy when compressed, when extended, and/or when twisted.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Spring_(device)"
   },
   {
     "id": "cam",
@@ -6977,7 +6980,8 @@
       "Life Science",
       "Health"
     ],
-    "description": "Dialysis may refer to:Dialysis (chemistry), a process of separating molecules in solution\nElectrodialysis, used to transport salt ions from one solution to another through an ion-exchange membrane under the influence of an applied electric potential.\nKidney dialysis is the process of removing water, solutes and toxins from the blood of individuals with compromised kidney function, primary types of which are:\nHemodialysis\nPeritoneal dialysis\nHemofiltration\nLiver dialysis, a detoxification treatment for liver failure.\nDialysis (fly), a genus of insects in the family Xylophagidae\n\n"
+    "description": "Kidney dialysis is the process of removing excess water, solutes, and toxins from the blood in people whose kidneys can no longer perform these functions naturally. Along with kidney transplantation, it is a type of renal replacement therapy.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Kidney_dialysis"
   },
   {
     "id": "ventilator",
@@ -8433,8 +8437,8 @@
       "Digital",
       "Communication"
     ],
-    "description": "HDD may refer to:H. D. Deve Gowda,, former prime minister of India\nHard disk drive, an electro-mechanical data storage device\nHand Drawn Dracula, a record label\nHead-down display\nHeating degree day\nHigh definition display\nHonorary Doctor of Divinity\nHorizontal Directional Drilling\nHyderabad Airpo...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/HDD"
+    "description": "A hard disk drive (HDD), hard disk, hard drive, or fixed disk is an electro-mechanical computer data storage device that stores and retrieves digital data using magnetic storage with one or more rigid rapidly rotating platters coated with magnetic material. The platters are paired with magnetic heads, usually arranged on a moving actuator arm, which read and write data to the platter surfaces.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Hard_disk_drive"
   },
   {
     "id": "floppy-disk",
@@ -8574,7 +8578,8 @@
       "Digital",
       "Communication"
     ],
-    "description": "The Network Railcard is a discount card introduced in 1986 by British Rail, upon the creation of their Network SouthEast sector in parts of Southern England."
+    "description": "A network interface controller (NIC, also known as a network interface card, network adapter, LAN adapter and physical network interface) is a computer hardware component that connects a computer to a computer network. Early network interface controllers were commonly implemented on expansion cards that plugged into a computer bus.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Network_interface_controller"
   },
   {
     "id": "modem",
@@ -8608,8 +8613,8 @@
       "Digital",
       "Communication"
     ],
-    "description": "Router may refer to:Router (computing), a computer networking device\nRouter (woodworking), a rotating cutting tool\nRouter plane, a woodworking hand plane\nJourney planner, a specialized search engine for optimal routes between locations\nMichael Router, Catholic bishop in Ireland\nThe Routers, 1960s...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Router"
+    "description": "A router is a computer and networking device that forwards data packets between computer networks, including internetworks such as the global Internet. Routers perform the traffic directing functions on the Internet.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Router_(computing)"
   },
   {
     "id": "switch",
@@ -8696,8 +8701,8 @@
       "Digital",
       "Communication"
     ],
-    "description": "NFC often refers to:National Football Conference, a part of the United States National Football League\nNear-field communication, a set of communication protocols for electronic devices",
-    "wikiUrl": "https://en.wikipedia.org/wiki/NFC"
+    "description": "Near-field communication (NFC) is a set of communication protocols that enables communication between two electronic devices over a distance of 4 cm (1+1⁄2 in) or less. NFC offers a low-speed connection through a simple setup that can be used for the bootstrapping of capable wireless connections.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Near-field_communication"
   },
   {
     "id": "tcp-ip",
@@ -8800,7 +8805,8 @@
       "Digital",
       "Communication"
     ],
-    "description": "Java is one of the Greater Sunda Islands in the South East Asian country of Indonesia. It is bordered by the Indian Ocean to the south and the Java Sea to the north. With a population of 156.9 million people in mid 2024, projected to have risen to 158 million by mid-2025, Java is the world's most populous island, home to approximately 56% of the Indonesian population while constituting only 7% of its land area. Indonesia's capital city, Jakarta, is on Java's northwestern coast."
+    "description": "Java is a high-level, general-purpose, memory-safe, object-oriented programming language. It is intended to let programmers write once, run anywhere (WORA), meaning that compiled Java code can run on all platforms that support Java without the need to recompile.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Java_(programming_language)"
   },
   {
     "id": "python",
@@ -8817,7 +8823,7 @@
       "Digital",
       "Communication"
     ],
-    "wikiUrl": "https://en.wikipedia.org/wiki/Python"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Python_(programming_language)"
   },
   {
     "id": "c-language",
@@ -8834,8 +8840,8 @@
       "Digital",
       "Communication"
     ],
-    "description": "C, or c, is the third letter of the Latin alphabet, used in the modern English alphabet, the alphabets of other western European languages and others worldwide. Its name in English is cee, plural cees.",
-    "wikiUrl": "https://en.wikipedia.org/wiki/C"
+    "description": "C is a general-purpose programming language created in 1972 by Dennis Ritchie. By design, C gives programmers relatively direct access to the features of typical CPU architectures, customized for the target instruction set.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/C_(programming_language)"
   },
   {
     "id": "cpp",
@@ -8951,8 +8957,8 @@
       "Digital",
       "Communication"
     ],
-    "description": "Interpretation is translation from a spoken or signed language into another language, usually in real time to facilitate live communication. It is distinguished from the translation of a written text, which can be more deliberative and make use of external resources and tools.",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Language_interpretation"
+    "description": "In computing, an interpreter is software that executes source code without first compiling it to machine code. An interpreted runtime environment differs from one that processes CPU-native executable code which requires translating source code before executing it.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Interpreter_(computing)"
   },
   {
     "id": "operating-system",
@@ -9469,8 +9475,8 @@
       "Chemistry",
       "Physics"
     ],
-    "description": "Tanning may refer to:Tanning (leather), treating animal skins to produce leather\nSun tanning, using the sun to darken pale skin\nIndoor tanning, the use of artificial light in place of the sun\nSunless tanning, application of a stain or dye to the skin.\nPhysical punishment, metaphorically, such as ...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Tanning"
+    "description": "Tanning, or hide tanning, is the process of treating skins and hides of animals to produce leather. A tannery is the place where the skins are processed.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Tanning_(leather)"
   },
   {
     "id": "papyrus",
@@ -9620,8 +9626,8 @@
       "Chemistry",
       "Physics"
     ],
-    "description": "Mortar may refer to:Mortar (weapon), an indirect-fire infantry weapon\nMortar (masonry), a material used to fill the gaps between blocks and bind them together\nMortar and pestle, a tool pair used to crush or grind\nMortar, Bihar, a village in India\nThe Manby mortar, an invention for rescuing shipwr...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Mortar"
+    "description": "Mortar is a workable paste which hardens to bind building blocks such as stones, bricks, and concrete masonry units, to fill and seal the irregular gaps between them, spread the weight of them evenly, and sometimes to add decorative colours or patterns to masonry walls. In its broadest sense, mortar includes pitch, asphalt, and soft clay, as those used between bricks, as well as cement mortar.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Mortar_(masonry)"
   },
   {
     "id": "cement",
@@ -10302,7 +10308,8 @@
       "Chemistry",
       "Physics"
     ],
-    "description": "Chipboard may refer to:Particle board, a type of engineered wood known as chipboard in some countries"
+    "description": "Particle board, also known as particleboard or chipboard, is an engineered wood product, belonging to the wood-based panels, manufactured from wood chips and a synthetic, mostly formaldehyde-based resin or other suitable binder, which is pressed under a hot press, batch- or continuous-type, and produced. Particle board is often confused with oriented strand board (OSB, also known as flakeboard, or waferboard), a different type of fiberboard that uses machined wood flakes and offers more strength.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Particle_board"
   },
   {
     "id": "bio-plastic",
@@ -10537,7 +10544,8 @@
       "Society",
       "Organization"
     ],
-    "description": "Option strategies are the simultaneous, and often mixed, buying or selling of one or more options that differ in one or more of the options' variables. Call options, simply known as Calls, give the buyer a right to buy a particular stock at that option's strike price. Opposite to that are Put opt..."
+    "description": "In finance, an option is a contract which conveys to its owner, the holder, the right, but not the obligation, to buy or sell a specific quantity of an underlying asset or instrument at a specified strike price on or before a specified date, depending on the style of the option. Options are typically acquired by purchase, as a form of compensation, or as part of a complex financial transaction.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Option_(finance)"
   },
   {
     "id": "derivatives",
@@ -10911,8 +10919,8 @@
       "Society",
       "Organization"
     ],
-    "description": "A journal, from the Old French journal, may refer to:Bullet journal, a method of personal organization\nDiary, a record of personal secretive thoughts and as open book to personal therapy or used to feel connected to oneself. A record of what happened over the course of a day or other period\nDaybo...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Journal"
+    "description": "An academic journal or scholarly journal is a periodical publication in which scholarship relating to a particular academic discipline is published. They serve as permanent and transparent forums for the dissemination, scrutiny, and discussion of research.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Academic_journal"
   },
   {
     "id": "peer-review",
@@ -11001,8 +11009,8 @@
       "Society",
       "Organization"
     ],
-    "description": "Franchise may refer to:",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Franchise"
+    "description": "Franchising is a business practice where a company licenses its business model to another company. It can involve the franchisor licensing some or part of its knowhow, procedures, intellectual property and other rights to sell its branded products and services to a franchisee.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Franchising"
   },
   {
     "id": "limited-liability",
@@ -11197,8 +11205,8 @@
       "Aerospace",
       "Astronomy"
     ],
-    "description": "Quadrant may refer to:",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Quadrant"
+    "description": "A quadrant is an instrument used to measure angles up to 90°. Different versions of this instrument could be used to calculate various readings, such as longitude, latitude, and time of day.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Quadrant_(instrument)"
   },
   {
     "id": "chronometer",
@@ -11215,8 +11223,8 @@
       "Aerospace",
       "Astronomy"
     ],
-    "description": "Chronometer is a name for certain types of clock. It may refer to:Chronomètre of Loulié, a precursor to the metronome\nChronometer watch, a highly accurate watch\nMarine chronometer, a timekeeper used for marine navigation, as in\nLongitude by chronometer\nObservatory chronometer, a device certified ...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Chronometer"
+    "description": "A marine chronometer is a precision timepiece that is carried on a ship and employed in the determination of the ship's position by celestial navigation. It is used to determine longitude by comparing Greenwich Mean Time (GMT) and the time at the current location found from observations of celestial bodies.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Marine_chronometer"
   },
   {
     "id": "almanac",
@@ -11617,7 +11625,8 @@
       "Aerospace",
       "Astronomy"
     ],
-    "description": "The Mercury Program is an American musical group composed of Dave Lebleu on drums, Sander Travisano on bass guitar, Tom Reno on guitar, and Whit Travisano on vibraphone and piano."
+    "description": "Project Mercury was the first human spaceflight program of the United States, running from 1958 through 1963. An early highlight of the Space Race, its goal was to put a man into Earth orbit and return him safely, ideally before the Soviet Union.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Project_Mercury"
   },
   {
     "id": "gemini-program",
@@ -11653,7 +11662,7 @@
       "Aerospace",
       "Astronomy"
     ],
-    "wikiUrl": "https://en.wikipedia.org/wiki/Soyuz"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Soyuz_(spacecraft)"
   },
   {
     "id": "dragon-capsule",
@@ -11688,7 +11697,7 @@
       "Aerospace",
       "Astronomy"
     ],
-    "wikiUrl": "https://en.wikipedia.org/wiki/Orion"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Orion_(spacecraft)"
   },
   {
     "id": "curiosity-rover",
@@ -11759,8 +11768,8 @@
       "Aerospace",
       "Astronomy"
     ],
-    "description": "Cassini may refer to:",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Cassini"
+    "description": "Cassini–Huygens, commonly called Cassini, was a joint space-research mission by NASA, the European Space Agency (ESA), and the Italian Space Agency (ASI) to send a space probe to study the planet Saturn and its system, including its rings and natural satellites. The Flagship-class robotic spacecraft comprised both NASA's Cassini space probe and ESA's Huygens lander, which landed on Saturn's largest moon, Titan.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens"
   },
   {
     "id": "juno",
@@ -11777,7 +11786,8 @@
       "Aerospace",
       "Astronomy"
     ],
-    "description": "Juno commonly refers to:Juno (mythology), the Roman goddess of marriage and queen of the gods\nJuno (film), the 2007 film"
+    "description": "Juno is a NASA space probe orbiting the planet Jupiter. Built by Lockheed Martin and operated by NASA's Jet Propulsion Laboratory, the spacecraft was launched from Cape Canaveral Air Force Station on August 5, 2011, 16:25:00 UTC, as part of the New Frontiers program.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Juno_(spacecraft)"
   },
   {
     "id": "new-horizons",
@@ -11832,8 +11842,8 @@
       "Aerospace",
       "Astronomy"
     ],
-    "description": "Johannes Kepler was a German astronomer, mathematician, astrologer, natural philosopher and writer on music. He is a key figure in the 17th-century Scientific Revolution, best known for his laws of planetary motion, and his books Astronomia nova, Harmonice Mundi, and Epitome Astronomiae Copernica...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+    "description": "The Kepler space telescope was a space telescope launched by NASA in 2009 to discover Earth-sized planets orbiting other stars. Named after astronomer Johannes Kepler (who, ironically, was convinced that planetary systems did not exist around any of the stars) the spacecraft was launched into an Earth-trailing heliocentric orbit.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Kepler_space_telescope"
   },
   {
     "id": "tess",
@@ -12091,8 +12101,8 @@
       "Artificial Intelligence",
       "Cognitive Science"
     ],
-    "description": "The Dartmouth Conference is the longest continuous bilateral dialogue between American and Soviet representatives. The first Dartmouth Conference took place at Dartmouth College in 1961. Subsequent conferences were held through 1990. They were revived in 2014 and continue today. Task forces begun...",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Dartmouth_Conference"
+    "description": "The Dartmouth Summer Research Project on Artificial Intelligence was a 1956 summer workshop widely considered to be the founding event of artificial intelligence as a field. The workshop has been referred to as \"the Constitutional Convention of AI\".",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Dartmouth_workshop"
   },
   {
     "id": "symbolic-ai",
@@ -12236,8 +12246,8 @@
       "Artificial Intelligence",
       "Cognitive Science"
     ],
-    "description": "Dropout or drop out may refer to:Dropping out, prematurely leaving school, college or university",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Dropout"
+    "description": "Dropout is a regularization technique for reducing overfitting in artificial neural networks by preventing complex co-adaptations on training data. The technique consists of randomly setting the inputs and/or outputs of neurons to zero.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Dropout_(neural_networks)"
   },
   {
     "id": "batch-normalization",
@@ -12308,7 +12318,8 @@
       "Artificial Intelligence",
       "Cognitive Science"
     ],
-    "description": "VGG may refer to:Volgograd Oblast\nVan de Graaff generator\nVerkehrsgesellschaft GörlitzVisual Geometry Group, an academic group focused on computer vision at Oxford University\nA deep convolutional network for object recognition developed and trained by this group.\n\n"
+    "description": "The VGGNets are a series of convolutional neural networks (CNNs) developed by the Visual Geometry Group (VGG) at the University of Oxford. The VGG family includes various configurations with different depths, denoted by the letter \"VGG\" followed by the number of weight layers.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/VGGNet"
   },
   {
     "id": "inception",
@@ -12325,8 +12336,8 @@
       "Artificial Intelligence",
       "Cognitive Science"
     ],
-    "description": "Inception is a 2010 science fiction action film written and directed by Christopher Nolan, who also produced it with Emma Thomas, his wife. The film stars Leonardo DiCaprio as a professional thief who steals information by infiltrating the subconscious of his targets. He is offered a chance to have his criminal history erased as payment for the implantation of another person's idea into a target's subconscious. The ensemble cast includes Ken Watanabe, Joseph Gordon-Levitt, Marion Cotillard, Elliot Page, Tom Hardy, Cillian Murphy, Tom Berenger, Dileep Rao, and Michael Caine.",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Inception"
+    "description": "Inception is a family of convolutional neural network (CNN) for computer vision, introduced by researchers at Google in 2014 as GoogLeNet (later renamed Inception v1).",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Inception_(deep_learning_architecture)"
   },
   {
     "id": "bert",
@@ -12343,7 +12354,8 @@
       "Artificial Intelligence",
       "Cognitive Science"
     ],
-    "description": "Bert or BERT may refer to:"
+    "description": "Bidirectional encoder representations from transformers (BERT) is a language model introduced in October 2018 by researchers at Google. It learns to represent text as a sequence of vectors using self-supervised learning.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/BERT_(language_model)"
   },
   {
     "id": "gpt",
@@ -12445,7 +12457,8 @@
       "Artificial Intelligence",
       "Cognitive Science"
     ],
-    "description": "TPU or tpu may refer to:"
+    "description": "The Tensor Processing Unit (TPU) is a neural processing unit (NPU) application-specific integrated circuit (ASIC) developed by Google for neural network machine learning. Tensorflow, Jax, and PyTorch are supported frameworks for TPU. Google began using TPUs internally in 2015, and in 2018 made them available for third-party use, both as part of its cloud infrastructure and by offering a smaller version of the chip for sale.",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Tensor_Processing_Unit"
   },
   {
     "id": "ai-accelerator",
