@@ -15,6 +15,8 @@ const Footer = React.memo(() => {
         
         <a href="https://budeglobal.in" target="_blank" rel="noopener noreferrer" className={styles.link}>Website</a>
         <span className={styles.separator}>•</span>
+        <a href="https://starter.budeglobal.in/" target="_blank" rel="noopener noreferrer" className={styles.link}>FastAPI Supabase Starter</a>
+        <span className={styles.separator}>•</span>
         <a href="mailto:contact@budeglobal.in" className={styles.link}>Contact</a>
 
         <span className={styles.divider}>|</span>

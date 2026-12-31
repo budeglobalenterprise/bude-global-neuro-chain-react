@@ -1,6 +1,9 @@
 import { defineConfig } from 'vitest/config';
 import react from '@vitejs/plugin-react-swc';
 
+// A PC with NODE_ENV=production set would load React without its test helpers.
+process.env.NODE_ENV = 'test';
+
 export default defineConfig({
   plugins: [react()],
   test: {
