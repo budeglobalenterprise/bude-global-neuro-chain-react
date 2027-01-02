@@ -5,14 +5,14 @@ English | [தமிழ்](./i18n/README_TA.md) | [हिन्दी](./i18n/R
 > **From Primitive Fire to Universal Intelligence: The Neural Blueprint of Human Ingenuity**
 > **Innovation Network Visualization Platform**
 
-[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://reactjs.org/) [![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite)](https://vitejs.dev/) [![License: GPL](https://img.shields.io/badge/License-GPL--3.0-yellow.svg)](LICENSE) [![Live Demo](https://img.shields.io/badge/Demo-Live-00C853)](https://invent.budeglobal.in/) [![Open Source](https://img.shields.io/badge/Open%20Source-❤-red)](https://github.com/budeglobalenterprise/bude-global-neuro-chain-react) [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen)](https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/issues) [![Good First Issues](https://img.shields.io/badge/Good%20First%20Issues-Available-blue)](https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/issues?q=is%3Aissue+label%3A%22good+first+issue%22)
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://reactjs.org/) [![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite)](https://vitejs.dev/) [![License: GPL](https://img.shields.io/badge/License-GPL--3.0-yellow.svg)](LICENSE) [![Live Demo](https://img.shields.io/badge/Demo-Live-00C853)](https://invent.budeglobal.in/) [![Open Source](https://img.shields.io/badge/Open%20Source-❤-red)](https://github.com/budeglobal/bude-global-neuro-chain-react) [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen)](https://github.com/budeglobal/bude-global-neuro-chain-react/issues) [![Good First Issues](https://img.shields.io/badge/Good%20First%20Issues-Available-blue)](https://github.com/budeglobal/bude-global-neuro-chain-react/issues?q=is%3Aissue+label%3A%22good+first+issue%22)
 
 <p align="center">
-  <a href="https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/stargazers">
-    <img src="https://img.shields.io/github/stars/budeglobalenterprise/bude-global-neuro-chain-react?style=social" alt="GitHub stars">
+  <a href="https://github.com/budeglobal/bude-global-neuro-chain-react/stargazers">
+    <img src="https://img.shields.io/github/stars/budeglobal/bude-global-neuro-chain-react?style=social" alt="GitHub stars">
   </a>
-  <a href="https://github.com/budeglobalenterprise/bude-global-neuro-chain-react/network">
-    <img src="https://img.shields.io/github/forks/budeglobalenterprise/bude-global-neuro-chain-react?style=social" alt="GitHub forks">
+  <a href="https://github.com/budeglobal/bude-global-neuro-chain-react/network">
+    <img src="https://img.shields.io/github/forks/budeglobal/bude-global-neuro-chain-react?style=social" alt="GitHub forks">
   </a>
 </p>
 
@@ -154,7 +154,7 @@ This project makes those relationships visible. It's for anyone curious about ho
 
 ```bash
 # Clone the repository
-git clone https://github.com/budeglobalenterprise/bude-global-neuro-chain-react.git
+git clone https://github.com/budeglobal/bude-global-neuro-chain-react.git
 cd bude-global-neuro-chain-react
 
 # Install dependencies
